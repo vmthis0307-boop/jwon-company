@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JWON Company — Lean B2B &amp; Automation Software</title>
+  <meta name="description" content="JWON Company builds lightweight B2B and automation software — starting with AccountQuote, per-account pricing and quote-to-order for WooCommerce." />
+  <link rel="icon" type="image/png" href="assets/jwon-logo.png" />
+  <style>
+    :root {
+      --ink: #0f172a;
+      --ink-secondary: #475569;
+      --ink-muted: #64748b;
+      --bg: #ffffff;
+      --bg-subtle: #f8fafc;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    /* Header */
+    nav {
+      border-bottom: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.96);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: -0.01em;
+    }
+    .brand img {
+      width: 30px;
+      height: 30px;
+      object-fit: contain;
+    }
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      align-items: center;
+      font-size: 14px;
+    }
+    .nav-links a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .nav-links a:hover { color: var(--ink); }
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-outline {
+      background: #ffffff;
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+    .btn-outline:hover { border-color: #94a3b8; }
+    .btn-disabled {
+      background: #f1f5f9;
+      color: var(--ink-muted);
+      border: 1px solid var(--border);
+      cursor: default;
+    }
+    .btn-disabled:hover { border-color: var(--border); }
+    /* Hero */
+    .hero {
+      padding: 88px 0 76px;
+      border-bottom: 1px solid var(--border);
+    }
+    .eyebrow {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-size: clamp(32px, 4.5vw, 48px);
+      line-height: 1.16;
+      letter-spacing: -0.025em;
+      margin: 0 0 20px;
+      max-width: 740px;
+    }
+    .hero p {
+      font-size: 18px;
+      color: var(--ink-secondary);
+      max-width: 620px;
+      margin: 0 0 32px;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    /* Sections */
+    section { padding: 72px 0; }
+    .section-subtle {
+      background: var(--bg-subtle);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .section-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+      margin-bottom: 10px;
+    }
+    h2 {
+      font-size: 28px;
+      letter-spacing: -0.02em;
+      margin: 0 0 14px;
+    }
+    .lead {
+      color: var(--ink-secondary);
+      font-size: 16px;
+      max-width: 620px;
+      margin: 0 0 40px;
+    }
+    /* Product Card */
+    .product-box {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+    .product-head {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    .product-head img {
+      width: 56px;
+      height: 56px;
+      border-radius: 12px;
+    }
+    .product-head h3 {
+      margin: 0;
+      font-size: 22px;
+      letter-spacing: -0.015em;
+    }
+    .product-head span {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+    .feature-list {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0 28px;
+      display: grid;
+      gap: 10px;
+    }
+    .feature-list li {
+      font-size: 15px;
+      color: var(--ink-secondary);
+      padding-left: 20px;
+      position: relative;
+    }
+    .feature-list li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .pricing-panel {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px;
+    }
+    .tier {
+      padding-bottom: 18px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .tier:last-child { padding-bottom: 0; margin-bottom: 0; border-bottom: 0; }
+    .tier-title { font-weight: 700; font-size: 15px; }
+    .tier-price { font-size: 26px; font-weight: 800; margin: 4px 0; letter-spacing: -0.02em; }
+    .tier-price small { font-size: 13px; font-weight: 500; color: var(--ink-muted); }
+    .tier-desc { font-size: 13px; color: var(--ink-secondary); margin: 0 0 12px; }
+    /* Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: #ffffff;
+    }
+    th, td {
+      padding: 14px 18px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+    }
+    th {
+      background: var(--bg-subtle);
+      font-weight: 600;
+      color: var(--ink);
+    }
+    tr.ours td {
+      background: #f0f6ff;
+      font-weight: 600;
+    }
+    /* Grid 3 */
+    .principles {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .principle {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px;
+      background: #ffffff;
+    }
+    .principle h3 { font-size: 16px; margin: 0 0 8px; }
+    .principle p { font-size: 14px; color: var(--ink-secondary); margin: 0; }
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 40px 0;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    @media (max-width: 800px) {
+      .product-box, .principles { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="wrap nav-inner">
+      <a class="brand" href="#">
+        <img src="assets/jwon-logo.png" alt="JWON Company logo" />
+        <span>JWON Company</span>
+      </a>
+      <div class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#compare">Comparison</a>
+        <a href="#about">About</a>
+        <a class="btn btn-primary" href="#products">View AccountQuote</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow">JWON Company · Lean tools that do one B2B job cleanly.</div>
+      <h1>Focused B2B software without the enterprise bloat.</h1>
+      <p>
+        We build lightweight, reliable tools that solve one commercial workflow cleanly—starting with per-account B2B pricing and quote-to-order for WooCommerce.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#products">Explore AccountQuote</a>
+        <a class="btn btn-outline" href="#about">How we build</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="products" class="section-subtle">
+    <div class="wrap">
+      <div class="section-label">Flagship Product</div>
+      <h2>AccountQuote for WooCommerce</h2>
+      <p class="lead">Keep your retail checkout untouched while giving B2B buyers per-account discounts and a clean quote-to-order pipeline.</p>
+
+      <div class="product-box">
+        <div>
+          <div class="product-head">
+            <img src="assets/accountquote-icon.png" alt="AccountQuote icon" />
+            <div>
+              <h3>AccountQuote</h3>
+              <span>WordPress &amp; WooCommerce Plugin · Free Core + Pro Add-on</span>
+            </div>
+          </div>
+          <p style="color: var(--ink-secondary); margin: 0;">
+            Most stores either stitch together conflicting role-pricing and quote plugins, or pay $199–$299/yr for heavy wholesale suites. AccountQuote keeps pricing and quotes in one clean pipeline.
+          </p>
+          <ul class="feature-list">
+            <li><strong>Free Core (0.1.0):</strong> Per-account discounts (0–90%), quote request form &amp; shortcode, quote-only mode, email notifications.</li>
+            <li><strong>Pro Add-on:</strong> 1-click Quote-to-Order conversion with locked pricing &amp; duplicate protection.</li>
+            <li><strong>Branded PDF Quotes:</strong> Clean client-ready PDF quotations with your company terms.</li>
+            <li><strong>Zero Migration:</strong> Upgrade from Free to Pro without moving database tables or losing quotes.</li>
+          </ul>
+          <div class="hero-actions">
+            <span class="btn btn-disabled" aria-disabled="true">Pro — checkout opening soon</span>
+            <span class="btn btn-disabled" aria-disabled="true">Free Core — coming to WordPress.org</span>
+          </div>
+        </div>
+
+        <div class="pricing-panel">
+          <div class="tier">
+            <div class="tier-title">Free Core</div>
+            <div class="tier-price">$0 <small>forever</small></div>
+            <p class="tier-desc">Per-account discounts &amp; quote intake form on WordPress.org.</p>
+            <span class="btn btn-disabled" style="width:100%; text-align:center;" aria-disabled="true">Download coming soon</span>
+          </div>
+          <div class="tier">
+            <div class="tier-title">Pro · 1 Site</div>
+            <div class="tier-price">$49 <small>/ year</small></div>
+            <p class="tier-desc">1-click Quote-to-Order, Branded PDFs, Role &amp; Quantity Tiers. 14-day refund.</p>
+            <span class="btn btn-disabled" style="width:100%; text-align:center;" aria-disabled="true">Checkout coming soon</span>
+          </div>
+          <div class="tier">
+            <div class="tier-title">Pro · 5 Sites</div>
+            <div class="tier-price">$99 <small>/ year</small></div>
+            <p class="tier-desc">For agencies and multi-store operators. 14-day refund.</p>
+            <span class="btn btn-disabled" style="width:100%; text-align:center;" aria-disabled="true">Checkout coming soon</span>
+          </div>
+          <p class="tier-desc" style="margin-top:16px;">Paid checkout and the free WordPress.org download are not open yet. Questions meanwhile: <a href="https://github.com/vmthis0307-boop/jwon-company/issues">GitHub Issues</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare">
+    <div class="wrap">
+      <div class="section-label">Market Comparison</div>
+      <h2>Honest pricing vs. WooCommerce B2B alternatives</h2>
+      <p class="lead">Public 1-site annual pricing compared as of December 2026.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Plugin</th>
+            <th>1-Site / Year</th>
+            <th>Free Core</th>
+            <th>What You Get</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="ours">
+            <td>AccountQuote Pro</td>
+            <td>$49</td>
+            <td>Yes</td>
+            <td>Per-account discounts + 1-click Quote-to-Order + PDFs + Tiers</td>
+          </tr>
+          <tr>
+            <td>WebToffee Request a Quote</td>
+            <td>$69</td>
+            <td>No</td>
+            <td>Quote requests &amp; PDFs (no per-account discounts)</td>
+          </tr>
+          <tr>
+            <td>WholesaleX</td>
+            <td>$97.20</td>
+            <td>Yes</td>
+            <td>All-in-one wholesale suite</td>
+          </tr>
+          <tr>
+            <td>B2BKing</td>
+            <td>$199</td>
+            <td>Yes</td>
+            <td>Full enterprise wholesale suite</td>
+          </tr>
+          <tr>
+            <td>Wholesale Suite (Bundle)</td>
+            <td>$299</td>
+            <td>Yes (Lite)</td>
+            <td>Multi-plugin wholesale bundle</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="about" class="section-subtle">
+    <div class="wrap">
+      <div class="section-label">About JWON Company</div>
+      <h2>Built for clarity, speed, and low maintenance</h2>
+      <p class="lead">Every product we ship follows three simple engineering and support rules.</p>
+      <div class="principles">
+        <div class="principle">
+          <h3>One Job, Done Cleanly</h3>
+          <p>We avoid bloated all-in-one dashboards. Each plugin or utility solves one clear operational bottleneck without slowing down your store.</p>
+        </div>
+        <div class="principle">
+          <h3>Try Free Before Paying</h3>
+          <p>Core workflows are available free so you can verify compatibility on staging before upgrading to Pro automation.</p>
+        </div>
+        <div class="principle">
+          <h3>14-Day Refund Policy</h3>
+          <p>Every paid license includes a straightforward 14-day no-questions-asked refund window and direct email support.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div style="display:flex; align-items:center; gap:10px;">
+        <img src="assets/jwon-logo.png" alt="JWON Company" style="width:20px; height:20px;" />
+        <span><strong>JWON Company</strong> · Lean tools that do one B2B job cleanly.</span>
+      </div>
+      <div>Support &amp; Inquiries via <a href="https://github.com/vmthis0307-boop/jwon-company/issues" style="color: inherit;">GitHub Issues</a> · 14-day money-back guarantee</div>
+    </div>
+  </footer>
+</body>
+</html>
