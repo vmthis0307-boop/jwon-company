@@ -279,6 +279,24 @@
     .tier-price { font-size: 26px; font-weight: 800; margin: 4px 0; letter-spacing: -0.02em; }
     .tier-price small { font-size: 13px; font-weight: 500; color: var(--ink-muted); }
     .tier-desc { font-size: 13px; color: var(--ink-secondary); margin: 0 0 12px; }
+    .tier-price .vat {
+      display: block;
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-top: 2px;
+      letter-spacing: 0;
+    }
+    .pricing-mor {
+      font-size: 12px;
+      line-height: 1.55;
+      color: var(--ink-muted);
+      margin: 14px 0 0;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .vat-inline { font-size: 11px; font-weight: 500; color: var(--ink-muted); white-space: nowrap; }
+    .footer-note { margin: 16px 0 0; font-size: 12px; line-height: 1.55; color: var(--ink-muted); }
     /* Table */
     .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
     table {
@@ -428,20 +446,21 @@
           </div>
           <div class="tier">
             <div class="tier-title" data-i18n="tier2.title">Pro · 1 Site</div>
-            <div class="tier-price">$49 <small data-i18n="tier2.small">/ year</small></div>
-            <p class="tier-desc" data-i18n="tier2.desc">1-click Quote-to-Order, Branded PDFs, Role &amp; Quantity Tiers. 14-day refund.</p>
+            <div class="tier-price">$49 <small data-i18n="tier2.small">/ year</small><small class="vat" data-i18n="pricing.vat">excl. VAT</small></div>
+            <p class="tier-desc" data-i18n="tier2.desc">1-click Quote-to-Order, branded PDF quotes, quote status &amp; expiry tracking. 14-day refund policy (per Freemius terms).</p>
             <span class="btn btn-disabled" style="width:100%; text-align:center;" aria-disabled="true" data-i18n="tier2.cta">Checkout coming soon</span>
           </div>
           <div class="tier">
             <div class="tier-title" data-i18n="tier3.title">Pro · 5 Sites</div>
-            <div class="tier-price">$99 <small data-i18n="tier3.small">/ year</small></div>
-            <p class="tier-desc" data-i18n="tier3.desc">For agencies and multi-store operators. 14-day refund.</p>
+            <div class="tier-price">$99 <small data-i18n="tier3.small">/ year</small><small class="vat" data-i18n="pricing.vat">excl. VAT</small></div>
+            <p class="tier-desc" data-i18n="tier3.desc">For agencies and multi-store operators. 14-day refund policy (per Freemius terms).</p>
             <span class="btn btn-disabled" style="width:100%; text-align:center;" aria-disabled="true" data-i18n="tier3.cta">Checkout coming soon</span>
           </div>
           <p class="tier-desc" style="margin-top:16px;">
             <span data-i18n="pricing.note1">Paid checkout and the free WordPress.org download are not open yet. Questions meanwhile:</span>
             <a href="https://github.com/vmthis0307-boop/jwon-company/issues">GitHub Issues</a><span data-i18n="pricing.note2">.</span>
           </p>
+          <p class="pricing-mor" data-i18n="pricing.mor">Payments, tax and invoices will be handled by Freemius, our Merchant of Record, once checkout opens. VAT is added at checkout.</p>
         </div>
       </div>
     </div>
@@ -451,7 +470,7 @@
     <div class="wrap">
       <div class="section-label" data-i18n="compare.label">Market Comparison</div>
       <h2 data-i18n="compare.h2">Honest pricing vs. WooCommerce B2B alternatives</h2>
-      <p class="lead" data-i18n="compare.lead">Public 1-site annual pricing compared as of December 2026.</p>
+      <p class="lead" data-i18n="compare.lead">Public 1-site annual prices in USD, excl. tax, as of December 2026.</p>
       <div class="table-scroll">
         <table>
           <thead>
@@ -465,9 +484,9 @@
           <tbody>
             <tr class="ours">
               <td>AccountQuote Pro</td>
-              <td>$49</td>
+              <td>$49 <small class="vat-inline" data-i18n="pricing.vat">excl. VAT</small></td>
               <td data-i18n="compare.yes">Yes</td>
-              <td data-i18n="compare.d1">Per-account discounts + 1-click Quote-to-Order + PDFs + Tiers</td>
+              <td data-i18n="compare.d1">Per-account discounts + 1-click Quote-to-Order + branded PDF quotes</td>
             </tr>
             <tr>
               <td>WebToffee Request a Quote</td>
@@ -515,7 +534,7 @@
         </div>
         <div class="principle">
           <h3 data-i18n="about.p3h">14-Day Refund Policy</h3>
-          <p data-i18n="about.p3b">Every paid license includes a straightforward 14-day no-questions-asked refund window and direct support through GitHub Issues.</p>
+          <p data-i18n="about.p3b">Every paid license includes a 14-day refund window under the Freemius refund policy and direct support through GitHub Issues.</p>
         </div>
       </div>
     </div>
@@ -527,7 +546,10 @@
         <img src="assets/jwon-logo.png" alt="JWON Company" style="width:20px; height:20px;" />
         <span><strong>JWON Company</strong> · <span data-i18n="footer.slogan">Lean tools that do one B2B job cleanly.</span></span>
       </div>
-      <div><span data-i18n="footer.support1">Support &amp; Inquiries via</span> <a href="https://github.com/vmthis0307-boop/jwon-company/issues" style="color: inherit;">GitHub Issues</a> <span data-i18n="footer.support2">· 14-day money-back guarantee</span></div>
+      <div><span data-i18n="footer.support1">Support &amp; Inquiries via</span> <a href="https://github.com/vmthis0307-boop/jwon-company/issues" style="color: inherit;">GitHub Issues</a> <span data-i18n="footer.support2">· 14-day refund policy (per Freemius terms)</span></div>
+    </div>
+    <div class="wrap">
+      <p class="footer-note" data-i18n="footer.mor">Payments, tax and invoices are handled by Freemius (Merchant of Record). VAT is added at checkout.</p>
     </div>
   </footer>
 
@@ -570,17 +592,19 @@
         "tier1.cta": "Download coming soon",
         "tier2.title": "Pro · 1 Site",
         "tier2.small": "/ year",
-        "tier2.desc": "1-click Quote-to-Order, Branded PDFs, Role & Quantity Tiers. 14-day refund.",
+        "tier2.desc": "1-click Quote-to-Order, branded PDF quotes, quote status & expiry tracking. 14-day refund policy (per Freemius terms).",
         "tier2.cta": "Checkout coming soon",
         "tier3.title": "Pro · 5 Sites",
         "tier3.small": "/ year",
-        "tier3.desc": "For agencies and multi-store operators. 14-day refund.",
+        "tier3.desc": "For agencies and multi-store operators. 14-day refund policy (per Freemius terms).",
         "tier3.cta": "Checkout coming soon",
         "pricing.note1": "Paid checkout and the free WordPress.org download are not open yet. Questions meanwhile:",
         "pricing.note2": ".",
+        "pricing.vat": "excl. VAT",
+        "pricing.mor": "Payments, tax and invoices will be handled by Freemius, our Merchant of Record, once checkout opens. VAT is added at checkout.",
         "compare.label": "Market Comparison",
         "compare.h2": "Honest pricing vs. WooCommerce B2B alternatives",
-        "compare.lead": "Public 1-site annual pricing compared as of December 2026.",
+        "compare.lead": "Public 1-site annual prices in USD, excl. tax, as of December 2026.",
         "compare.th1": "Plugin",
         "compare.th2": "1-Site / Year",
         "compare.th3": "Free Core",
@@ -588,7 +612,7 @@
         "compare.yes": "Yes",
         "compare.no": "No",
         "compare.yesLite": "Yes (Lite)",
-        "compare.d1": "Per-account discounts + 1-click Quote-to-Order + PDFs + Tiers",
+        "compare.d1": "Per-account discounts + 1-click Quote-to-Order + branded PDF quotes",
         "compare.d2": "Quote requests & PDFs (no per-account discounts)",
         "compare.d3": "All-in-one wholesale suite",
         "compare.d4": "Full enterprise wholesale suite",
@@ -601,10 +625,11 @@
         "about.p2h": "Try Free Before Paying",
         "about.p2b": "Core workflows are available free so you can verify compatibility on staging before upgrading to Pro automation.",
         "about.p3h": "14-Day Refund Policy",
-        "about.p3b": "Every paid license includes a straightforward 14-day no-questions-asked refund window and direct support through GitHub Issues.",
+        "about.p3b": "Every paid license includes a 14-day refund window under the Freemius refund policy and direct support through GitHub Issues.",
         "footer.slogan": "Lean tools that do one B2B job cleanly.",
         "footer.support1": "Support & Inquiries via",
-        "footer.support2": "· 14-day money-back guarantee"
+        "footer.support2": "· 14-day refund policy (per Freemius terms)",
+        "footer.mor": "Payments, tax and invoices are handled by Freemius (Merchant of Record). VAT is added at checkout."
       },
 
       ko: {
@@ -641,17 +666,19 @@
         "tier1.cta": "다운로드 준비 중",
         "tier2.title": "Pro · 1사이트",
         "tier2.small": "/ 년",
-        "tier2.desc": "원클릭 견적–주문, 브랜드 PDF, 역할·수량별 가격. 14일 환불.",
+        "tier2.desc": "원클릭 견적–주문 전환, 브랜드 PDF 견적서, 견적 상태·만료 관리. 14일 환불 정책(Freemius 약관 기준).",
         "tier2.cta": "결제 준비 중",
         "tier3.title": "Pro · 5사이트",
         "tier3.small": "/ 년",
-        "tier3.desc": "에이전시와 다중 스토어 운영자를 위한 플랜. 14일 환불.",
+        "tier3.desc": "에이전시와 다중 스토어 운영자를 위한 플랜. 14일 환불 정책(Freemius 약관 기준).",
         "tier3.cta": "결제 준비 중",
         "pricing.note1": "유료 결제와 WordPress.org 무료 다운로드는 아직 열리지 않았습니다. 문의는",
         "pricing.note2": "로 남겨 주세요.",
+        "pricing.vat": "부가세 별도",
+        "pricing.mor": "결제가 열리면 결제·세금·인보이스는 판매 대행사(Merchant of Record)인 Freemius가 처리하며, 부가세는 결제 시 추가됩니다.",
         "compare.label": "시장 비교",
         "compare.h2": "솔직한 가격, WooCommerce B2B 대안과 비교",
-        "compare.lead": "2026년 12월 기준, 공개된 1사이트 연간 가격 비교.",
+        "compare.lead": "2026년 12월 기준, 공개된 1사이트 연간 가격(미국 달러, 부가세 별도).",
         "compare.th1": "플러그인",
         "compare.th2": "1사이트 / 연",
         "compare.th3": "무료 Core",
@@ -659,7 +686,7 @@
         "compare.yes": "예",
         "compare.no": "아니요",
         "compare.yesLite": "예(Lite)",
-        "compare.d1": "계정별 할인 + 원클릭 견적–주문 + PDF + 가격 티어",
+        "compare.d1": "계정별 할인 + 원클릭 견적–주문 + 브랜드 PDF 견적서",
         "compare.d2": "견적 요청 및 PDF (계정별 할인 미지원)",
         "compare.d3": "올인원 도매 패키지",
         "compare.d4": "엔터프라이즈급 도매 패키지 전체",
@@ -672,10 +699,11 @@
         "about.p2h": "먼저 무료로 확인",
         "about.p2b": "핵심 기능은 무료로 제공되므로, Pro 자동화로 업그레이드하기 전에 스테이징 사이트에서 호환성을 확인할 수 있습니다.",
         "about.p3h": "14일 환불 정책",
-        "about.p3b": "모든 유료 라이선스에는 사유를 묻지 않는 14일 환불 기간과 GitHub Issues를 통한 직접 지원이 포함됩니다.",
+        "about.p3b": "모든 유료 라이선스에는 Freemius 환불 정책에 따른 14일 환불 기간과 GitHub Issues를 통한 직접 지원이 포함됩니다.",
         "footer.slogan": "B2B 업무 하나를 제대로 해결하는 군더더기 없는 도구.",
         "footer.support1": "지원 및 문의:",
-        "footer.support2": "· 14일 환불 보장"
+        "footer.support2": "· 14일 환불 정책(Freemius 약관 기준)",
+        "footer.mor": "결제·세금·인보이스는 판매 대행사(Merchant of Record)인 Freemius가 처리하며, 부가세는 결제 시 추가됩니다."
       },
 
       ja: {
@@ -712,17 +740,19 @@
         "tier1.cta": "ダウンロード近日公開",
         "tier2.title": "Pro · 1サイト",
         "tier2.small": "/ 年",
-        "tier2.desc": "ワンクリック見積〜受注、ブランドPDF、ロール・数量別の料金設定。14日間返金保証。",
+        "tier2.desc": "ワンクリック見積〜受注、ブランドPDF見積書、見積のステータス・有効期限管理。14日間返金ポリシー(Freemius規約に準拠)。",
         "tier2.cta": "決済近日公開",
         "tier3.title": "Pro · 5サイト",
         "tier3.small": "/ 年",
-        "tier3.desc": "代理店・複数店舗の運営者向け。14日間返金保証。",
+        "tier3.desc": "代理店・複数店舗の運営者向け。14日間返金ポリシー(Freemius規約に準拠)。",
         "tier3.cta": "決済近日公開",
         "pricing.note1": "有料決済とWordPress.orgでの無料ダウンロードはまだ公開していません。お問い合わせは",
         "pricing.note2": "までお願いします。",
+        "pricing.vat": "税別",
+        "pricing.mor": "決済開始後、支払い・税金・請求書はMerchant of Record(Freemius)を通じて処理され、付加価値税は決済時に加算されます。",
         "compare.label": "市場比較",
         "compare.h2": "WooCommerceのB2B代替製品との、正直な価格比較",
-        "compare.lead": "2026年12月時点で公開されている1サイトあたりの年間価格で比較。",
+        "compare.lead": "2026年12月時点で公開されている1サイトあたりの年間価格(米ドル・税別)。",
         "compare.th1": "プラグイン",
         "compare.th2": "1サイト / 年",
         "compare.th3": "無料Core",
@@ -730,7 +760,7 @@
         "compare.yes": "対応",
         "compare.no": "非対応",
         "compare.yesLite": "対応(Lite)",
-        "compare.d1": "アカウント別割引 + ワンクリック見積〜受注 + PDF + 料金ティア",
+        "compare.d1": "アカウント別割引 + ワンクリック見積〜受注 + ブランドPDF見積書",
         "compare.d2": "見積依頼とPDF(アカウント別割引なし)",
         "compare.d3": "オールインワンの卸売スイート",
         "compare.d4": "エンタープライズ向け卸売スイート一式",
@@ -742,11 +772,12 @@
         "about.p1b": "肥大化したオールインワンダッシュボードは採用しません。各プラグインとツールは、ストアの速度を落とすことなく、一つの運用上のボトルネックを解決します。",
         "about.p2h": "まず無料でお試しください",
         "about.p2b": "主要なワークフローは無料でご利用いただけます。Proの自動化へアップグレードする前に、ステージング環境で互換性をご確認いただけます。",
-        "about.p3h": "14日間返金保証",
-        "about.p3b": "すべての有料ライセンスには、理由を問わない14日間の返金期間と、GitHub Issuesを通じた直接サポートが付きます。",
+        "about.p3h": "14日間返金ポリシー",
+        "about.p3b": "すべての有料ライセンスには、Freemiusの返金ポリシーに基づく14日間の返金期間と、GitHub Issuesを通じた直接サポートが付きます。",
         "footer.slogan": "B2Bの一つの業務を、確実にこなす無駄のないツール。",
         "footer.support1": "サポート・お問い合わせ:",
-        "footer.support2": "· 14日間返金保証"
+        "footer.support2": "· 14日間返金ポリシー(Freemius規約に準拠)",
+        "footer.mor": "支払い・税金・請求書はMerchant of Record(Freemius)が処理し、付加価値税は決済時に加算されます。"
       },
 
       es: {
@@ -783,17 +814,19 @@
         "tier1.cta": "Descarga próximamente",
         "tier2.title": "Pro · 1 sitio",
         "tier2.small": "/ año",
-        "tier2.desc": "Presupuesto a pedido en un clic, PDF con su marca y tramos por rol y cantidad. Reembolso de 14 días.",
+        "tier2.desc": "Presupuesto a pedido en un clic, PDF con su marca y control de estado y caducidad de presupuestos. Política de reembolso de 14 días (según los términos de Freemius).",
         "tier2.cta": "Pago próximamente",
         "tier3.title": "Pro · 5 sitios",
         "tier3.small": "/ año",
-        "tier3.desc": "Para agencias y operadores con varias tiendas. Reembolso de 14 días.",
+        "tier3.desc": "Para agencias y operadores con varias tiendas. Política de reembolso de 14 días (según los términos de Freemius).",
         "tier3.cta": "Pago próximamente",
         "pricing.note1": "El pago de los planes y la descarga gratuita de WordPress.org aún no están disponibles. Mientras tanto, puede escribirnos en",
         "pricing.note2": "y le responderemos.",
+        "pricing.vat": "sin IVA",
+        "pricing.mor": "Los pagos, impuestos y facturas se gestionarán a través de Freemius (Merchant of Record) cuando se abra el pago; el IVA se añade en el momento de la compra.",
         "compare.label": "Comparativa de mercado",
         "compare.h2": "Precios transparentes frente a las alternativas B2B de WooCommerce",
-        "compare.lead": "Precios anuales públicos por sitio, comparados a diciembre de 2026.",
+        "compare.lead": "Precios anuales públicos por sitio en USD, sin impuestos, a diciembre de 2026.",
         "compare.th1": "Plugin",
         "compare.th2": "1 sitio / año",
         "compare.th3": "Core gratuito",
@@ -801,7 +834,7 @@
         "compare.yes": "Sí",
         "compare.no": "No",
         "compare.yesLite": "Sí (Lite)",
-        "compare.d1": "Descuentos por cuenta + presupuesto a pedido en un clic + PDF + tramos",
+        "compare.d1": "Descuentos por cuenta + presupuesto a pedido en un clic + PDF con su marca",
         "compare.d2": "Solicitudes de presupuesto y PDF (sin descuentos por cuenta)",
         "compare.d3": "Suite mayorista todo en uno",
         "compare.d4": "Suite mayorista empresarial completa",
@@ -814,10 +847,11 @@
         "about.p2h": "Pruébelo gratis antes de pagar",
         "about.p2b": "Los flujos principales están disponibles de forma gratuita para que verifique la compatibilidad en su entorno de pruebas antes de pasar a la automatización Pro.",
         "about.p3h": "Política de reembolso de 14 días",
-        "about.p3b": "Toda licencia de pago incluye un plazo de reembolso de 14 días sin preguntas y soporte directo a través de GitHub Issues.",
+        "about.p3b": "Toda licencia de pago incluye un plazo de reembolso de 14 días conforme a la política de reembolsos de Freemius y soporte directo a través de GitHub Issues.",
         "footer.slogan": "Herramientas ágiles que resuelven una tarea B2B con precisión.",
         "footer.support1": "Soporte y consultas:",
-        "footer.support2": "· Garantía de devolución de 14 días"
+        "footer.support2": "· Política de reembolso de 14 días (según términos de Freemius)",
+        "footer.mor": "Los pagos, impuestos y facturas son gestionados por Freemius (Merchant of Record); el IVA se añade en el momento de la compra."
       },
 
       de: {
@@ -854,17 +888,19 @@
         "tier1.cta": "Download in Kürze",
         "tier2.title": "Pro · 1 Website",
         "tier2.small": "/ Jahr",
-        "tier2.desc": "Angebot zu Auftrag in einem Klick, PDFs im eigenen Branding, Staffelpreise nach Rolle und Menge. 14 Tage Rückgabe.",
+        "tier2.desc": "Angebot zu Auftrag in einem Klick, PDFs im eigenen Branding, Status- und Fristenverwaltung für Angebote. 14 Tage Rückgabe (gemäß Freemius-Bedingungen).",
         "tier2.cta": "Checkout in Kürze",
         "tier3.title": "Pro · 5 Websites",
         "tier3.small": "/ Jahr",
-        "tier3.desc": "Für Agenturen und Betreiber mehrerer Shops. 14 Tage Rückgabe.",
+        "tier3.desc": "Für Agenturen und Betreiber mehrerer Shops. 14 Tage Rückgabe (gemäß Freemius-Bedingungen).",
         "tier3.cta": "Checkout in Kürze",
         "pricing.note1": "Der kostenpflichtige Checkout und der kostenlose Download bei WordPress.org sind noch nicht verfügbar. Fragen richten Sie bis dahin gern an",
         "pricing.note2": ".",
+        "pricing.vat": "zzgl. MwSt.",
+        "pricing.mor": "Zahlung, Steuern und Rechnungen werden nach Eröffnung des Checkouts über Freemius (Merchant of Record) abgewickelt; die Umsatzsteuer wird beim Checkout hinzugefügt.",
         "compare.label": "Marktvergleich",
         "compare.h2": "Transparente Preise im Vergleich zu WooCommerce-B2B-Alternativen",
-        "compare.lead": "Öffentliche Jahrespreise für eine Website, Stand Dezember 2026.",
+        "compare.lead": "Öffentliche Jahrespreise pro Website in USD, zzgl. Steuern, Stand Dezember 2026.",
         "compare.th1": "Plugin",
         "compare.th2": "1 Website / Jahr",
         "compare.th3": "Kostenloser Core",
@@ -872,7 +908,7 @@
         "compare.yes": "Ja",
         "compare.no": "Nein",
         "compare.yesLite": "Ja (Lite)",
-        "compare.d1": "Kontoindividuelle Rabatte + Angebot zu Auftrag in einem Klick + PDFs + Staffelpreise",
+        "compare.d1": "Kontoindividuelle Rabatte + Angebot zu Auftrag in einem Klick + PDF-Angebote im eigenen Branding",
         "compare.d2": "Angebotsanfragen und PDFs (keine kontoindividuellen Rabatte)",
         "compare.d3": "All-in-One-Großhandels-Suite",
         "compare.d4": "Vollständige Enterprise-Großhandels-Suite",
@@ -885,10 +921,11 @@
         "about.p2h": "Erst kostenlos testen",
         "about.p2b": "Die Kernabläufe sind kostenlos verfügbar, damit Sie die Kompatibilität in einer Staging-Umgebung prüfen können, bevor Sie auf die Pro-Automatisierung umsteigen.",
         "about.p3h": "14 Tage Rückgaberecht",
-        "about.p3b": "Jede kostenpflichtige Lizenz umfasst eine unkomplizierte Rückgabefrist von 14 Tagen ohne Angabe von Gründen sowie direkten Support über GitHub Issues.",
+        "about.p3b": "Jede kostenpflichtige Lizenz umfasst eine Rückgabefrist von 14 Tagen gemäß der Freemius-Rückgaberichtlinie sowie direkten Support über GitHub Issues.",
         "footer.slogan": "Schlanke Werkzeuge, die eine B2B-Aufgabe sauber erledigen.",
         "footer.support1": "Support und Anfragen über",
-        "footer.support2": "· 14 Tage Geld-zurück-Garantie"
+        "footer.support2": "· 14 Tage Rückgabe (gemäß Freemius-Bedingungen)",
+        "footer.mor": "Zahlung, Steuern und Rechnungen werden über Freemius (Merchant of Record) abgewickelt; die Umsatzsteuer wird beim Checkout hinzugefügt."
       }
     };
 
