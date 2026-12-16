@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AccountQuote for WooCommerce — Per-Account B2B Pricing &amp; Quote-to-Order | JWON Company</title>
+  <meta name="description" content="AccountQuote for WooCommerce: per-account B2B discounts and quote requests in a free core plugin, plus a Pro add-on for 1-click quote-to-order, a shipping confirmation guard, PDF quotes, per-account fixed pricing and CSV export." />
+  <link rel="icon" type="image/png" href="assets/jwon-logo.png" />
+  <link rel="canonical" href="https://vmthis0307-boop.github.io/jwon-company/accountquote.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="JWON Company" />
+  <meta property="og:title" content="AccountQuote for WooCommerce — Per-Account B2B Pricing &amp; Quote-to-Order" />
+  <meta property="og:description" content="Per-account B2B pricing and quote-to-order for WooCommerce. Free Core on WordPress.org; Pro add-on for 1-click quote-to-order, PDF quotes, per-account fixed pricing and CSV export." />
+  <meta property="og:url" content="https://vmthis0307-boop.github.io/jwon-company/accountquote.html" />
+  <meta property="og:image" content="https://vmthis0307-boop.github.io/jwon-company/assets/hero-banner.png" />
+  <meta property="og:image:width" content="1536" />
+  <meta property="og:image:height" content="1024" />
+  <meta property="og:image:alt" content="AccountQuote for WooCommerce — quote document illustration" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AccountQuote for WooCommerce — Per-Account B2B Pricing &amp; Quote-to-Order" />
+  <meta name="twitter:description" content="Per-account B2B pricing and quote-to-order for WooCommerce. Free Core plus a Pro add-on for 1-click quote-to-order, PDF quotes, per-account fixed pricing and CSV export." />
+  <meta name="twitter:image" content="https://vmthis0307-boop.github.io/jwon-company/assets/hero-banner.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "AccountQuote for WooCommerce",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "WordPress / WooCommerce",
+    "description": "WordPress and WooCommerce plugin for per-account B2B pricing and quote-to-order. Free Core adds per-account discounts and a quote request form; the Pro add-on adds 1-click quote-to-order, PDF quotes, per-account fixed pricing and CSV export.",
+    "url": "https://vmthis0307-boop.github.io/jwon-company/accountquote.html",
+    "inLanguage": "en",
+    "publisher": {
+      "@type": "Organization",
+      "name": "JWON Company",
+      "url": "https://vmthis0307-boop.github.io/jwon-company/"
+    },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Free Core",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "Free Core plugin: per-account discounts and quote request form, distributed on WordPress.org.",
+        "url": "https://vmthis0307-boop.github.io/jwon-company/accountquote.html#pricing"
+      },
+      {
+        "@type": "Offer",
+        "name": "Pro · 1 Site",
+        "price": "49",
+        "priceCurrency": "USD",
+        "description": "Annual Pro license for 1 site, excl. VAT. Payments, tax and invoices are handled by Freemius (Merchant of Record) once checkout opens.",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "49",
+          "priceCurrency": "USD",
+          "valueAddedTaxIncluded": false
+        },
+        "url": "https://vmthis0307-boop.github.io/jwon-company/accountquote.html#pricing"
+      },
+      {
+        "@type": "Offer",
+        "name": "Pro · 5 Sites",
+        "price": "99",
+        "priceCurrency": "USD",
+        "description": "Annual Pro license for up to 5 sites, excl. VAT. Payments, tax and invoices are handled by Freemius (Merchant of Record) once checkout opens.",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "99",
+          "priceCurrency": "USD",
+          "valueAddedTaxIncluded": false
+        },
+        "url": "https://vmthis0307-boop.github.io/jwon-company/accountquote.html#pricing"
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --ink: #0f172a;
+      --ink-secondary: #475569;
+      --ink-muted: #64748b;
+      --bg: #ffffff;
+      --bg-subtle: #f8fafc;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --ok: #047857;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, "Hiragino Sans", "Yu Gothic UI", "Noto Sans JP", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+    /* Navigation */
+    nav {
+      border-bottom: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.96);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 68px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+    }
+    .brand img {
+      width: 30px;
+      height: 30px;
+      object-fit: contain;
+    }
+    .nav-links a.btn-outline { color: var(--ink); font-weight: 600; }
+    .nav-links a.btn-outline:hover { color: var(--ink); border-color: #94a3b8; }
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      font-size: 14px;
+    }
+    .nav-links a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+    .nav-links a:hover { color: var(--ink); }
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-primary { background: var(--accent); color: #ffffff; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-outline {
+      background: #ffffff;
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+    .btn-outline:hover { border-color: #94a3b8; }
+    .btn-disabled {
+      background: #f1f5f9;
+      color: var(--ink-muted);
+      border: 1px solid var(--border);
+      cursor: default;
+    }
+    /* Hero */
+    .hero { padding: 84px 0 64px; border-bottom: 1px solid var(--border); }
+    .eyebrow {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-size: clamp(32px, 4.5vw, 46px);
+      line-height: 1.16;
+      letter-spacing: -0.025em;
+      margin: 0 0 20px;
+      max-width: 780px;
+    }
+    .hero p {
+      font-size: 18px;
+      color: var(--ink-secondary);
+      max-width: 660px;
+      margin: 0 0 30px;
+    }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .status-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 22px;
+      margin-top: 30px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--ink-secondary);
+    }
+    .status-strip strong { color: var(--ink); font-weight: 600; }
+    /* Sections */
+    section { padding: 72px 0; }
+    .section-subtle {
+      background: var(--bg-subtle);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .section-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+      margin-bottom: 10px;
+    }
+    h2 { font-size: 28px; letter-spacing: -0.02em; margin: 0 0 14px; }
+    .lead {
+      color: var(--ink-secondary);
+      font-size: 16px;
+      max-width: 680px;
+      margin: 0 0 36px;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      align-items: start;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      align-items: stretch;
+    }
+    .card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .card-head h3 { margin: 0; font-size: 20px; letter-spacing: -0.015em; }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px 10px;
+      white-space: nowrap;
+    }
+    .badge-accent { color: var(--accent); border-color: #bfdbfe; background: #eff6ff; }
+    .card-sub { color: var(--ink-secondary); font-size: 14.5px; margin: 0 0 14px; }
+    .feature-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 12px;
+    }
+    .feature-list li {
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+      padding-left: 20px;
+      position: relative;
+    }
+    .feature-list li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .feature-list strong { color: var(--ink); font-weight: 600; }
+    .note-small { font-size: 12.5px; color: var(--ink-muted); line-height: 1.55; margin-top: 14px; }
+    /* At a glance */
+    .glance-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+    .glance-list li { display: flex; justify-content: space-between; gap: 16px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+    .glance-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+    .glance-list strong { color: var(--ink); font-weight: 600; text-align: right; }
+    /* Steps */
+    .steps { counter-reset: step; list-style: none; padding: 0; margin: 0; display: grid; gap: 18px; }
+    .steps li { position: relative; padding-left: 42px; }
+    .steps li::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 1px;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .steps h4 { margin: 0 0 4px; font-size: 15px; }
+    .steps p { margin: 0; font-size: 14px; color: var(--ink-secondary); }
+    /* Tables */
+    .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: #ffffff;
+    }
+    th, td {
+      padding: 13px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+      vertical-align: top;
+    }
+    th { background: var(--bg-subtle); font-weight: 600; color: var(--ink); white-space: nowrap; }
+    tbody tr:last-child td { border-bottom: 0; }
+    tr.ours td { background: #f0f6ff; font-weight: 600; }
+    td.center, th.center { text-align: center; }
+    .compare-note { margin: 12px 0 0; font-size: 12px; line-height: 1.55; color: var(--ink-muted); }
+    .yes { color: var(--ok); font-weight: 600; }
+    .dash { color: var(--ink-muted); }
+    /* Pricing */
+    .price-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+    }
+    .price-card.featured { border: 2px solid var(--accent); }
+    .price-card h3 { margin: 0; font-size: 18px; }
+    .tier-desc { font-size: 13.5px; color: var(--ink-secondary); margin: 0 0 14px; }
+    .price { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; margin: 10px 0 2px; }
+    .price small { font-size: 13px; font-weight: 500; color: var(--ink-muted); }
+    .vat { display: block; font-size: 11px; font-weight: 500; color: var(--ink-muted); margin-bottom: 12px; }
+    .price-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 22px;
+      display: grid;
+      gap: 8px;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+    }
+    .price-card ul li { padding-left: 18px; position: relative; }
+    .price-card ul li::before { content: "—"; position: absolute; left: 0; color: var(--accent); font-weight: 600; }
+    .price-card .btn-disabled { margin-top: auto; text-align: center; width: 100%; }
+    .pricing-notes { margin-top: 24px; display: grid; gap: 10px; }
+    .pricing-notes p { margin: 0; font-size: 12.5px; line-height: 1.6; color: var(--ink-muted); }
+    /* FAQ */
+    .faq-list { display: grid; gap: 12px; max-width: 860px; }
+    details.faq-item {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0 20px;
+    }
+    details.faq-item summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 16px 0;
+      list-style-position: inside;
+    }
+    details.faq-item summary:hover { color: var(--accent-hover); }
+    details.faq-item p {
+      margin: 0;
+      padding: 0 0 18px;
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.92em;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 1px 5px;
+    }
+    /* Changelog */
+    .log-entry { padding-bottom: 22px; margin-bottom: 22px; border-bottom: 1px solid var(--border); }
+    .log-entry:last-child { padding-bottom: 0; margin-bottom: 0; border-bottom: 0; }
+    .log-version { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
+    .log-version h4 { margin: 0; font-size: 17px; }
+    .log-date { font-size: 12.5px; color: var(--ink-muted); margin: 0 0 10px; }
+    .log-entry ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; font-size: 14px; color: var(--ink-secondary); }
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 40px 0;
+      font-size: 13px;
+      color: var(--ink-muted);
+      background: #ffffff;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .footer-note { margin: 8px 0 0; font-size: 12px; line-height: 1.55; color: var(--ink-muted); }
+    footer a { color: var(--ink-secondary); }
+    @media (max-width: 900px) {
+      .grid-3 { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 800px) {
+      .grid-2 { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .nav-inner { height: 60px; }
+      .hero { padding: 56px 0 48px; }
+      section { padding: 56px 0; }
+      .card { padding: 22px; }
+      .table-scroll table { min-width: 620px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="wrap nav-inner">
+      <a class="brand" href="index.html" title="JWON Company home">
+        <img src="assets/jwon-logo.png" alt="JWON Company" />
+        <span>JWON Company</span>
+      </a>
+      <div class="nav-links">
+        <a href="#product">Product</a>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#compare">Comparison</a>
+        <a href="#faq">FAQ</a>
+        <a href="#changelog">Changelog</a>
+        <a class="btn btn-outline" href="index.html">All products</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow">JWON Company · AccountQuote for WooCommerce</div>
+      <h1>Per-account B2B pricing and quote-to-order, without the enterprise bloat.</h1>
+      <p>
+        Keep your retail checkout untouched while giving B2B buyers per-account discounts and a clean
+        quote-to-order pipeline. Start free with the core plugin on WordPress.org; add Pro for 1-click
+        quote-to-order, PDF quotes, per-account fixed pricing and CSV export.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#features">Explore features</a>
+        <a class="btn btn-outline" href="#pricing">See pricing</a>
+      </div>
+      <div class="status-strip">
+        <span><strong>Free Core 0.1.0</strong> — submitted to WordPress.org review</span>
+        <span><strong>Free Core 0.1.1</strong> — next build</span>
+        <span><strong>Pro 1.0.0</strong> — checkout opening soon</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="product" class="section-subtle">
+      <div class="wrap">
+        <div class="section-label">Product overview</div>
+        <h2>AccountQuote for WooCommerce</h2>
+        <p class="lead">
+          Keep your retail checkout untouched while giving B2B buyers per-account discounts and a clean quote-to-order pipeline.
+        </p>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-head">
+              <h3>How the pipeline works</h3>
+              <span class="badge badge-accent">WordPress &amp; WooCommerce Plugin</span>
+            </div>
+            <p class="card-sub">
+              Most stores either stitch together conflicting role-pricing and quote plugins, or pay $199–$299/yr
+              for heavy wholesale suites. AccountQuote keeps pricing and quotes in one clean pipeline.
+            </p>
+            <ol class="steps">
+              <li>
+                <h4>Set a per-account discount</h4>
+                <p>Assign a 0–90% discount directly to a customer account. Pro also adds per-account fixed pricing.</p>
+              </li>
+              <li>
+                <h4>Collect a quote request</h4>
+                <p>Buyers submit a product, quantity and message through the quote request form. The request is stored as a quote in the admin quote list — not as a cart item. Quote-only mode routes selected products to quote requests instead of checkout.</p>
+              </li>
+              <li>
+                <h4>Accept the quote</h4>
+                <p>Work each quote through <code>new</code>, <code>replied</code>, <code>accepted</code>, <code>expired</code> and <code>closed</code>, with a validity date and email notifications.</p>
+              </li>
+              <li>
+                <h4>Convert it to an order (Pro)</h4>
+                <p>Turn accepted, unexpired quotes into WooCommerce orders in one click, with quote-snapshot pricing and duplicate-order protection. Shipping is confirmed separately before the payment request.</p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h3>At a glance</h3>
+            </div>
+            <ul class="glance-list">
+              <li><span>Product</span><strong>AccountQuote for WooCommerce</strong></li>
+              <li><span>Format</span><strong>WordPress &amp; WooCommerce plugin · Free Core + Pro Add-on</strong></li>
+              <li><span>Free Core</span><strong>0.1.0 · 0.1.1</strong></li>
+              <li><span>Pro Add-on</span><strong>1.0.0</strong></li>
+              <li><span>Pro price</span><strong>$49 / yr (1 site) · $99 / yr (5 sites), excl. VAT</strong></li>
+              <li><span>Requirements</span><strong>WooCommerce · Free Core 0.1.0+ for Pro</strong></li>
+              <li><span>Payments</span><strong>Freemius (Merchant of Record)</strong></li>
+              <li><span>Support</span><strong>Free Core — WordPress.org support forum · Pro — email</strong></li>
+            </ul>
+            <p class="note-small">
+              Non-destructive: upgrade from Free to Pro without moving database tables or losing existing quotes.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <div class="section-label">Features</div>
+        <h2>What is included in Free Core and Pro</h2>
+        <p class="lead">
+          The free core covers per-account pricing and quote requests. The Pro add-on adds quote-to-order
+          automation, exports and licensing on top of the same data.
+        </p>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-head">
+              <h3>Free Core</h3>
+              <span class="badge">0.1.0 · 0.1.1</span>
+            </div>
+            <p class="card-sub">The essentials for per-account B2B pricing and quote requests. Distributed on WordPress.org.</p>
+            <ul class="feature-list">
+              <li><strong>Per-account discounts (0–90%)</strong> — Set a discount percentage per customer account. It is applied to the price that account sees, without coupon codes or extra user roles.</li>
+              <li><strong>Quote request form &amp; shortcode</strong> — Let buyers request a quote for a product with quantity and message. Requests are stored as quotes in the admin list, not as cart items.</li>
+              <li><strong>Quote-only mode</strong> — Keep the catalog visible while routing buyers to quote requests instead of checkout.</li>
+              <li><strong>Admin quote list &amp; statuses</strong> — Track every quote through <code>new</code>, <code>replied</code>, <code>accepted</code>, <code>expired</code> and <code>closed</code>, with a validity date.</li>
+              <li><strong>Email notifications</strong> — Email alerts when a quote request arrives and when a reply is sent.</li>
+              <li><strong>Privacy tools</strong> — WordPress personal data export and erase support for quote data.</li>
+              <li><strong>Regular-price strikethrough (0.1.1)</strong> — For simple and variable products without a sale price, the regular price is shown struck through next to the per-account discounted price. Applies once 0.1.1 ships; 0.1.0 does not include this display.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h3>Pro Add-on</h3>
+              <span class="badge badge-accent">1.0.0 · checkout opening soon</span>
+            </div>
+            <p class="card-sub">Adds quote-to-order automation, exports and a license. Requires AccountQuote Free Core 0.1.0+ and WooCommerce.</p>
+            <ul class="feature-list">
+              <li><strong>1-Click Quote-to-Order</strong> — Convert accepted quotes that are still valid (validity date has not passed) into WooCommerce orders and email the buyer a payment link. The order is built from the quote's price snapshot, and repeated or concurrent attempts create no second order. <code>new</code>, <code>replied</code>, <code>expired</code> and <code>closed</code> quotes are refused, and an accepted quote past its expiry is refused too. If you agree terms offline, mark the quote <code>accepted</code> first.</li>
+              <li><strong>Shipping confirmation guard</strong> — Shipping is not calculated or added automatically. For quotes with shipping-required products, the order is created <code>on-hold</code> with a shipping-review flag and an order note, and payment stays blocked until you enter the shipping cost and confirm it. If shipping is free, use the explicit FREE action. Shipping-required quotes need a saved customer address; virtual products can convert for guests.</li>
+              <li><strong>PDF quote export</strong> — Export the quote as a clean PDF for the buyer.</li>
+              <li><strong>Per-account fixed pricing</strong> — Set a fixed price for an individual customer account, alongside the free core's percentage discounts.</li>
+              <li><strong>CSV export</strong> — Export your data as CSV.</li>
+              <li><strong>1 year of updates &amp; email support</strong> — When the license term ends, Pro stays in <code>allow</code> mode: installed Pro features and your data keep working; plugin updates and email support end; renewing restores them.</li>
+              <li><strong>Freemius checkout &amp; terms</strong> — Payments, tax and invoices are handled by Freemius (Merchant of Record). Refund terms are shown at Freemius checkout.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="margin-top:36px;">
+          <div class="section-label">Feature comparison</div>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Feature</th>
+                  <th class="center">Free Core</th>
+                  <th class="center">Pro Add-on</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Per-account discounts (0–90%)</td>
+                  <td class="center yes">Included</td>
+                  <td class="center yes">Included</td>
+                </tr>
+                <tr>
+                  <td>Quote request form &amp; shortcode</td>
+                  <td class="center yes">Included</td>
+                  <td class="center yes">Included</td>
+                </tr>
+                <tr>
+                  <td>Quote-only mode</td>
+                  <td class="center yes">Included</td>
+                  <td class="center yes">Included</td>
+                </tr>
+                <tr>
+                  <td>Admin quote list, statuses &amp; expiry tracking</td>
+                  <td class="center yes">Included</td>
+                  <td class="center yes">Included</td>
+                </tr>
+                <tr>
+                  <td>Email notifications</td>
+                  <td class="center yes">Included</td>
+                  <td class="center yes">Included</td>
+                </tr>
+                <tr>
+                  <td>Privacy tools (personal data export / erase)</td>
+                  <td class="center yes">Included</td>
+                  <td class="center yes">Included</td>
+                </tr>
+                <tr>
+                  <td>Regular-price strikethrough (0.1.1, simple &amp; variable products without a sale price)</td>
+                  <td class="center yes">Included</td>
+                  <td class="center yes">Included</td>
+                </tr>
+                <tr>
+                  <td>1-click Quote-to-Order (accepted, unexpired quotes)</td>
+                  <td class="center dash">—</td>
+                  <td class="center yes">Included</td>
+                </tr>
+                <tr>
+                  <td>Quote-snapshot pricing &amp; duplicate-order protection</td>
+                  <td class="center dash">—</td>
+                  <td class="center yes">Included</td>
+                </tr>
+                <tr>
+                  <td>Shipping confirmation guard (<code>on-hold</code> until confirmed)</td>
+                  <td class="center dash">—</td>
+                  <td class="center yes">Included</td>
+                </tr>
+                <tr>
+                  <td>PDF quote export</td>
+                  <td class="center dash">—</td>
+                  <td class="center yes">Included</td>
+                </tr>
+                <tr>
+                  <td>Per-account fixed pricing</td>
+                  <td class="center dash">—</td>
+                  <td class="center yes">Included</td>
+                </tr>
+                <tr>
+                  <td>CSV export</td>
+                  <td class="center dash">—</td>
+                  <td class="center yes">Included</td>
+                </tr>
+                <tr>
+                  <td>Updates, email support &amp; <code>allow</code> after the license term</td>
+                  <td class="center dash">—</td>
+                  <td class="center yes">1 year</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section-subtle">
+      <div class="wrap">
+        <div class="section-label">Pricing</div>
+        <h2>Simple, transparent pricing</h2>
+        <p class="lead">
+          Start with the free core plugin on WordPress.org. Pro plans are billed annually in USD, excluding VAT.
+          Refund terms are shown at Freemius checkout.
+        </p>
+
+        <div class="grid-3">
+          <div class="price-card">
+            <h3>Free Core</h3>
+            <div class="price">$0 <small>core plugin</small></div>
+            <span class="vat">Free on WordPress.org</span>
+            <p class="tier-desc">Per-account discounts &amp; quote intake form on WordPress.org.</p>
+            <ul>
+              <li>Per-account discounts (0–90%)</li>
+              <li>Quote request form &amp; shortcode</li>
+              <li>Quote-only mode</li>
+              <li>Admin quote list, statuses &amp; expiry</li>
+              <li>Email notifications</li>
+              <li>Privacy tools (export / erase)</li>
+            </ul>
+            <span class="btn btn-disabled" aria-disabled="true">Download coming soon</span>
+          </div>
+
+          <div class="price-card featured">
+            <h3>Pro · 1 Site</h3>
+            <div class="price">$49 <small>/ year</small></div>
+            <span class="vat">excl. VAT</span>
+            <p class="tier-desc">1-click Quote-to-Order, PDF quotes, per-account fixed pricing, CSV export, quote status &amp; expiry tracking. Refund terms shown at Freemius checkout.</p>
+            <ul>
+              <li>Everything in Free Core</li>
+              <li>1-click Quote-to-Order (accepted, unexpired quotes)</li>
+              <li>Shipping confirmation guard (<code>on-hold</code>)</li>
+              <li>PDF quote export</li>
+              <li>Per-account fixed pricing</li>
+              <li>CSV export</li>
+              <li>1 year of updates &amp; email support</li>
+              <li>Pro stays in <code>allow</code> mode after the license term</li>
+            </ul>
+            <span class="btn btn-disabled" aria-disabled="true">Checkout coming soon</span>
+          </div>
+
+          <div class="price-card">
+            <h3>Pro · 5 Sites</h3>
+            <div class="price">$99 <small>/ year</small></div>
+            <span class="vat">excl. VAT</span>
+            <p class="tier-desc">For agencies and multi-store operators. Refund terms shown at Freemius checkout.</p>
+            <ul>
+              <li>Everything in Pro · 1 Site</li>
+              <li>Up to 5 WooCommerce sites</li>
+              <li>1 year of updates &amp; email support</li>
+              <li>Pro stays in <code>allow</code> mode after the license term</li>
+            </ul>
+            <span class="btn btn-disabled" aria-disabled="true">Checkout coming soon</span>
+          </div>
+        </div>
+
+        <div class="pricing-notes">
+          <p>
+            Paid checkout and the free WordPress.org download are not open yet. Support once released:
+            Free Core — WordPress.org support forum; Pro — email support.
+          </p>
+          <p>
+            Payments, tax and invoices will be handled by Freemius, our Merchant of Record, once checkout opens.
+            VAT is added at checkout.
+          </p>
+          <p>
+            Each Pro plan includes 1 year of updates and email support. When the license term ends, Pro stays in
+            <code>allow</code> mode — installed Pro features and your data keep working; plugin updates and email
+            support end. Renewing restores them. Staging is allowed: only domains matching Freemius-recognized
+            staging patterns are excluded from the site count. WordPress Multisite network-wide activation
+            (bulk activation across a network, or a single-site bypass of it) is not officially supported or
+            verified in v1.0.0 — the plan's site limit applies to each activated store or site.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="compare">
+      <div class="wrap">
+        <div class="section-label">Market comparison</div>
+        <h2>Honest pricing vs. WooCommerce B2B alternatives</h2>
+        <p class="lead">Public 1-site annual prices in USD, excl. tax, as of December 2026.</p>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Plugin</th>
+                <th>1-Site / Year</th>
+                <th>Free Core</th>
+                <th>What You Get</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="ours">
+                <td>AccountQuote Pro</td>
+                <td>$49 <small>excl. VAT</small></td>
+                <td>Yes</td>
+                <td>Per-account discounts &amp; fixed pricing + 1-click Quote-to-Order + PDF quotes + CSV export</td>
+              </tr>
+              <tr>
+                <td>WebToffee Request a Quote</td>
+                <td>$69</td>
+                <td>No</td>
+                <td>Quote requests &amp; PDFs (no per-account discounts)</td>
+              </tr>
+              <tr>
+                <td>WholesaleX</td>
+                <td>$129</td>
+                <td>Yes</td>
+                <td>All-in-one wholesale suite</td>
+              </tr>
+              <tr>
+                <td>B2BKing</td>
+                <td>$199 <small>1st-yr intro</small></td>
+                <td>Yes</td>
+                <td>Full enterprise wholesale suite</td>
+              </tr>
+              <tr>
+                <td>Wholesale Suite (Bundle)</td>
+                <td>$299 <small>1st-yr intro</small></td>
+                <td>Yes (Lite)</td>
+                <td>Multi-plugin wholesale bundle</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">
+          Sources: vendor pricing pages at webtoffee.com, getwholesalex.com, b2bkingplugin.com and
+          wholesalesuiteplugin.com (checked December 2026). B2BKing and Wholesale Suite figures are first-year
+          introductory prices; renewals are at the regular rate.
+        </p>
+      </div>
+    </section>
+
+    <section id="faq" class="section-subtle">
+      <div class="wrap">
+        <div class="section-label">FAQ</div>
+        <h2>Frequently asked questions</h2>
+        <p class="lead">Straight answers about features, pricing, licenses and support.</p>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>What is AccountQuote for WooCommerce?</summary>
+            <p>
+              AccountQuote for WooCommerce is a WordPress and WooCommerce plugin for stores that sell to both
+              retail shoppers and B2B trade accounts. The free core adds per-account discounts (0–90%) and a
+              quote request workflow without changing your regular B2C checkout. The optional Pro add-on adds
+              1-click Quote-to-Order, a shipping confirmation guard, PDF quote export, per-account fixed pricing
+              and CSV export.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What is included in the free core?</summary>
+            <p>
+              Per-account discounts (0–90%), the quote request form and shortcode, quote-only mode, the admin
+              quote list with statuses (<code>new</code>, <code>replied</code>, <code>accepted</code>,
+              <code>expired</code>, <code>closed</code>) and expiry dates, email notifications, and WordPress
+              privacy tools support (personal data export and erase for quote data). Free Core 0.1.0 is the build
+              submitted to WordPress.org review; 0.1.1 adds the regular-price strikethrough display for simple and
+              variable products without a sale price.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What does the Pro add-on include?</summary>
+            <p>
+              1-click Quote-to-Order for accepted quotes that are still valid, with quote-snapshot pricing,
+              duplicate-order protection and a payment link email; the <code>on-hold</code> shipping
+              confirmation guard; PDF quote export; per-account fixed pricing; CSV export; and Freemius licensing
+              with 1 year of updates and email support. Pro requires AccountQuote Free Core 0.1.0+ and WooCommerce.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Which quotes can be converted to an order?</summary>
+            <p>
+              Only quotes with status <code>accepted</code> whose validity date has not passed. Quotes in
+              <code>new</code>, <code>replied</code>, <code>expired</code> or <code>closed</code> status are
+              refused, and an accepted quote whose expiry date has passed is refused as well. If you agree terms
+              offline, mark the quote <code>accepted</code> first — that marking is the audit point. Each quote
+              produces one order; a repeated or concurrent attempt is rejected and the existing order is kept.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Is shipping calculated or added automatically?</summary>
+            <p>
+              No. Shipping is not calculated or added automatically. When a quote includes products that need
+              shipping, the order is created as <code>on-hold</code> with a shipping-review flag and an order
+              note, and payment stays blocked until you enter the shipping cost and confirm it. If shipping is
+              free, use the explicit FREE action. Quotes with shipping-required products need a saved customer
+              address; virtual products can convert for guests. Once you confirm shipping, the order moves to
+              <code>pending</code> and payment becomes available.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What happens when the license term ends?</summary>
+            <p>
+              Pro is set to <code>allow</code>. The Pro features already installed on your site keep working and
+              your quotes, pricing and other data stay in place. Plugin updates and email support end when the
+              license term ends; renewing restores them.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What is the refund policy?</summary>
+            <p>
+              Refund terms are shown at Freemius checkout. Payments, tax, invoices and refund eligibility are
+              handled by Freemius, our Merchant of Record, under the terms shown at checkout and in your purchase
+              receipt.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How much does Pro cost?</summary>
+            <p>
+              $49 per year for a 1-site license and $99 per year for a 5-site license, in USD, excluding VAT. VAT
+              is added at checkout. Paid checkout and the free WordPress.org download are not open yet.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Does one license cover a WordPress Multisite network?</summary>
+            <p>
+              In v1.0.0, network-wide activation — bulk activation across a Multisite network, or a single-site
+              bypass of it — is not officially supported or verified. The plan's site limit applies to each
+              activated store or site.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do staging sites count toward the site limit?</summary>
+            <p>
+              Staging is allowed. Only sites on domains matching Freemius's recognized staging patterns
+              (<code>*.dev</code>, <code>*.test</code>, <code>*.local</code>, <code>*.staging</code>,
+              <code>staging.*</code>, <code>localhost</code>) are excluded from your site count; other domains
+              count toward your plan's site limit.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can an agency use the license on client sites?</summary>
+            <p>
+              Yes — with each client's consent and within your site limit, for management activation. Sharing
+              your license key with clients, resale, or transferring ownership is not included by default.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Will upgrading from Free to Pro lose my data?</summary>
+            <p>
+              No. AccountQuote is non-destructive: upgrade from Free to Pro without moving database tables or
+              losing existing quotes.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Does the free core show the regular price struck through?</summary>
+            <p>
+              From free core 0.1.1, yes — for simple and variable products without a sale price, the regular
+              price is shown struck through next to the per-account discounted price. The build currently
+              submitted to WordPress.org review is 0.1.0, which does not include this display; the strikethrough
+              applies once 0.1.1 ships.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can I export or delete a customer's quote data for privacy requests?</summary>
+            <p>
+              Yes. The free core includes WordPress personal data export and erase support, so quote data tied to
+              a customer can be handled through the standard WordPress privacy tools.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Where is my data stored?</summary>
+            <p>
+              Quote and pricing data stays in your own WordPress database. License activation, updates, and
+              optional usage analytics communicate with Freemius (freemius.com); you can skip or revoke analytics
+              consent at any time.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What support is included?</summary>
+            <p>
+              Free Core support is provided through the WordPress.org support forum. Paid Pro licenses include
+              email support for 1 year, while the license is active. Have a compatibility issue? Email support is
+              included with every active Pro license.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="changelog">
+      <div class="wrap">
+        <div class="section-label">Changelog</div>
+        <h2>Release notes</h2>
+        <p class="lead">Versions and release scope for AccountQuote for WooCommerce (Free Core) and the Pro add-on.</p>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-head">
+              <h3>AccountQuote for WooCommerce · Free Core</h3>
+              <span class="badge">WordPress.org</span>
+            </div>
+
+            <div class="log-entry">
+              <div class="log-version">
+                <h4>0.1.1</h4>
+                <span class="badge">Next build</span>
+              </div>
+              <p class="log-date">Not yet released</p>
+              <ul>
+                <li>For simple and variable products without a sale price, the regular price is shown struck through next to the per-account discounted price.</li>
+                <li>Bug fixes and hardening.</li>
+              </ul>
+            </div>
+
+            <div class="log-entry">
+              <div class="log-version">
+                <h4>0.1.0</h4>
+                <span class="badge badge-accent">Submitted to WordPress.org review</span>
+              </div>
+              <p class="log-date">First public free core build</p>
+              <ul>
+                <li>Per-account discounts (0–90%).</li>
+                <li>Quote request form &amp; shortcode.</li>
+                <li>Quote-only mode.</li>
+                <li>Admin quote list with statuses (<code>new</code>, <code>replied</code>, <code>accepted</code>, <code>expired</code>, <code>closed</code>) and expiry dates.</li>
+                <li>Email notifications.</li>
+                <li>Privacy tools: WordPress personal data export and erase support for quote data.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h3>AccountQuote Pro · Add-on</h3>
+              <span class="badge">Freemius</span>
+            </div>
+
+            <div class="log-entry">
+              <div class="log-version">
+                <h4>1.0.0</h4>
+                <span class="badge badge-accent">First Pro sales build · checkout opening soon</span>
+              </div>
+              <p class="log-date">Requires Free Core 0.1.0+ and WooCommerce</p>
+              <ul>
+                <li>1-click Quote-to-Order for <code>accepted</code>, unexpired quotes: quote-snapshot pricing, duplicate-order protection and a payment link email.</li>
+                <li>Shipping confirmation guard: <code>on-hold</code> order with a shipping-review flag and order note; payment blocked until the shipping cost is confirmed; explicit FREE action for free shipping; saved address required for shipping-required products (virtual products may convert for guests).</li>
+                <li>PDF quote export.</li>
+                <li>Per-account fixed pricing.</li>
+                <li>CSV export.</li>
+                <li>Freemius licensing: Pro · 1 Site ($49/yr) and Pro · 5 Sites ($99/yr), excl. VAT; 1 year of updates and email support; <code>allow</code> mode after the license term ends.</li>
+                <li>WordPress Multisite network-wide activation (bulk activation across a network, or a single-site bypass of it) is not officially supported or verified in v1.0.0; the plan's site limit applies to each activated store or site.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div style="display:flex; align-items:center; gap:10px;">
+        <img src="assets/jwon-logo.png" alt="JWON Company" style="width:20px; height:20px;" />
+        <span><strong>JWON Company</strong> · Lean tools that do one B2B job cleanly.</span>
+      </div>
+      <div>Support: Free Core — WordPress.org support forum · Pro — email · Refund terms shown at Freemius checkout</div>
+    </div>
+    <div class="wrap">
+      <p class="footer-note">Payments, tax and invoices are handled by Freemius (Merchant of Record). VAT is added at checkout.</p>
+      <p class="footer-note">
+        AccountQuote for WooCommerce · Product page last updated December 17, 2026 ·
+        <a href="index.html">JWON Company home</a> ·
+        <a href="index.html#products">Product overview</a> ·
+        <a href="index.html#compare">Market comparison</a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>

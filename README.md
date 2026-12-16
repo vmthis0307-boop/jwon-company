@@ -3,6 +3,7 @@
 Static site for **JWON Company**, publisher of AccountQuote for WooCommerce.
 
 - Live: https://vmthis0307-boop.github.io/jwon-company/
+- Pages: `index.html` (company home, 5-language switcher), `accountquote.html` (AccountQuote product page)
 - Built with plain HTML and CSS (no build step).
 - Hosted on GitHub Pages from the `main` branch root (`.nojekyll` disables Jekyll processing).
 
