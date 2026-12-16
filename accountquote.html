@@ -10,7 +10,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="JWON Company" />
   <meta property="og:title" content="AccountQuote for WooCommerce — Per-Account B2B Pricing &amp; Quote-to-Order" />
-  <meta property="og:description" content="Per-account B2B pricing and quote-to-order for WooCommerce. Free Core on WordPress.org; Pro add-on for 1-click quote-to-order, PDF quotes, per-account fixed pricing and CSV export." />
+  <meta property="og:description" content="Per-account B2B pricing and quote-to-order for WooCommerce. Free Core submitted for WordPress.org review; Pro add-on for 1-click quote-to-order, PDF quotes, per-account fixed pricing and CSV export." />
   <meta property="og:url" content="https://vmthis0307-boop.github.io/jwon-company/accountquote.html" />
   <meta property="og:image" content="https://vmthis0307-boop.github.io/jwon-company/assets/hero-banner.png" />
   <meta property="og:image:width" content="1536" />
@@ -42,7 +42,7 @@
         "name": "Free Core",
         "price": "0",
         "priceCurrency": "USD",
-        "description": "Free Core plugin: per-account discounts and quote request form, distributed on WordPress.org.",
+        "description": "Free Core plugin: per-account discounts and quote request form, submitted for WordPress.org review.",
         "url": "https://vmthis0307-boop.github.io/jwon-company/accountquote.html#pricing"
       },
       {
@@ -471,7 +471,7 @@
       <h1>Per-account B2B pricing and quote-to-order, without the enterprise bloat.</h1>
       <p>
         Keep your retail checkout untouched while giving B2B buyers per-account discounts and a clean
-        quote-to-order pipeline. Start free with the core plugin on WordPress.org; add Pro for 1-click
+        quote-to-order pipeline. Start free with the core plugin (submitted to WordPress.org review); add Pro for 1-click
         quote-to-order, PDF quotes, per-account fixed pricing and CSV export.
       </p>
       <div class="hero-actions">
@@ -516,8 +516,8 @@
                 <p>Buyers submit a product, quantity and message through the quote request form. The request is stored as a quote in the admin quote list — not as a cart item. Quote-only mode routes selected products to quote requests instead of checkout.</p>
               </li>
               <li>
-                <h4>Accept the quote</h4>
-                <p>Work each quote through <code>new</code>, <code>replied</code>, <code>accepted</code>, <code>expired</code> and <code>closed</code>, with a validity date and email notifications.</p>
+                <h4>Reply to the quote</h4>
+                <p>Work each quote through <code>new</code>, <code>replied</code> and <code>closed</code>, with email notifications. The free core covers quote requests and replies; Pro adds the <code>accepted</code> and <code>expired</code> statuses and an expiry date workflow.</p>
               </li>
               <li>
                 <h4>Convert it to an order (Pro)</h4>
@@ -563,12 +563,12 @@
               <h3>Free Core</h3>
               <span class="badge">0.1.0 · 0.1.1</span>
             </div>
-            <p class="card-sub">The essentials for per-account B2B pricing and quote requests. Distributed on WordPress.org.</p>
+            <p class="card-sub">The essentials for per-account B2B pricing and quote requests. Submitted for WordPress.org review.</p>
             <ul class="feature-list">
               <li><strong>Per-account discounts (0–90%)</strong> — Set a discount percentage per customer account. It is applied to the price that account sees, without coupon codes or extra user roles.</li>
-              <li><strong>Quote request form &amp; shortcode</strong> — Let buyers request a quote for a product with quantity and message. Requests are stored as quotes in the admin list, not as cart items.</li>
+              <li><strong>Quote request form &amp; shortcode (<code>[qd_quote_form]</code>)</strong> — Add the form with <code>[qd_quote_form]</code>, or <code>[qd_quote_form product_id="123"]</code> for a specific product; <code>product_id</code> is the only attribute, and there is no Pro-only shortcode. Buyers request a quote for a product with quantity and message. Requests are stored as quotes in the admin list, not as cart items.</li>
               <li><strong>Quote-only mode</strong> — Keep the catalog visible while routing buyers to quote requests instead of checkout.</li>
-              <li><strong>Admin quote list &amp; statuses</strong> — Track every quote through <code>new</code>, <code>replied</code>, <code>accepted</code>, <code>expired</code> and <code>closed</code>, with a validity date.</li>
+              <li><strong>Admin quote list &amp; statuses</strong> — Track every quote through <code>new</code>, <code>replied</code> and <code>closed</code>.</li>
               <li><strong>Email notifications</strong> — Email alerts when a quote request arrives and when a reply is sent.</li>
               <li><strong>Privacy tools</strong> — WordPress personal data export and erase support for quote data.</li>
               <li><strong>Regular-price strikethrough (0.1.1)</strong> — For simple and variable products without a sale price, the regular price is shown struck through next to the per-account discounted price. Applies once 0.1.1 ships; 0.1.0 does not include this display.</li>
@@ -582,6 +582,7 @@
             </div>
             <p class="card-sub">Adds quote-to-order automation, exports and a license. Requires AccountQuote Free Core 0.1.0+ and WooCommerce.</p>
             <ul class="feature-list">
+              <li><strong><code>Accepted</code> / <code>Expired</code> quote statuses &amp; expiry date workflow</strong> — Pro adds the <code>accepted</code> and <code>expired</code> quote statuses and an expiry date (validity date) workflow for quotes, the states the conversion step relies on.</li>
               <li><strong>1-Click Quote-to-Order</strong> — Convert accepted quotes that are still valid (validity date has not passed) into WooCommerce orders and email the buyer a payment link. The order is built from the quote's price snapshot, and repeated or concurrent attempts create no second order. <code>new</code>, <code>replied</code>, <code>expired</code> and <code>closed</code> quotes are refused, and an accepted quote past its expiry is refused too. If you agree terms offline, mark the quote <code>accepted</code> first.</li>
               <li><strong>Shipping confirmation guard</strong> — Shipping is not calculated or added automatically. For quotes with shipping-required products, the order is created <code>on-hold</code> with a shipping-review flag and an order note, and payment stays blocked until you enter the shipping cost and confirm it. If shipping is free, use the explicit FREE action. Shipping-required quotes need a saved customer address; virtual products can convert for guests.</li>
               <li><strong>PDF quote export</strong> — Export the quote as a clean PDF for the buyer.</li>
@@ -611,7 +612,7 @@
                   <td class="center yes">Included</td>
                 </tr>
                 <tr>
-                  <td>Quote request form &amp; shortcode</td>
+                  <td>Quote request form &amp; shortcode (<code>[qd_quote_form]</code>)</td>
                   <td class="center yes">Included</td>
                   <td class="center yes">Included</td>
                 </tr>
@@ -621,8 +622,13 @@
                   <td class="center yes">Included</td>
                 </tr>
                 <tr>
-                  <td>Admin quote list, statuses &amp; expiry tracking</td>
+                  <td>Admin quote list &amp; statuses (<code>new</code>, <code>replied</code>, <code>closed</code>)</td>
                   <td class="center yes">Included</td>
+                  <td class="center yes">Included</td>
+                </tr>
+                <tr>
+                  <td><code>accepted</code> / <code>expired</code> quote statuses &amp; expiry date workflow</td>
+                  <td class="center dash">—</td>
                   <td class="center yes">Included</td>
                 </tr>
                 <tr>
@@ -687,7 +693,7 @@
         <div class="section-label">Pricing</div>
         <h2>Simple, transparent pricing</h2>
         <p class="lead">
-          Start with the free core plugin on WordPress.org. Pro plans are billed annually in USD, excluding VAT.
+          Start with the free core plugin (submitted to WordPress.org review). Pro plans are billed annually in USD, excluding VAT.
           Refund terms are shown at Freemius checkout.
         </p>
 
@@ -695,13 +701,13 @@
           <div class="price-card">
             <h3>Free Core</h3>
             <div class="price">$0 <small>core plugin</small></div>
-            <span class="vat">Free on WordPress.org</span>
-            <p class="tier-desc">Per-account discounts &amp; quote intake form on WordPress.org.</p>
+            <span class="vat">Free · WordPress.org review pending</span>
+            <p class="tier-desc">Per-account discounts &amp; quote intake form. Submitted for WordPress.org review.</p>
             <ul>
               <li>Per-account discounts (0–90%)</li>
-              <li>Quote request form &amp; shortcode</li>
+              <li>Quote request form &amp; shortcode (<code>[qd_quote_form]</code>)</li>
               <li>Quote-only mode</li>
-              <li>Admin quote list, statuses &amp; expiry</li>
+              <li>Admin quote list &amp; statuses (<code>new</code>, <code>replied</code>, <code>closed</code>)</li>
               <li>Email notifications</li>
               <li>Privacy tools (export / erase)</li>
             </ul>
@@ -712,9 +718,10 @@
             <h3>Pro · 1 Site</h3>
             <div class="price">$49 <small>/ year</small></div>
             <span class="vat">excl. VAT</span>
-            <p class="tier-desc">1-click Quote-to-Order, PDF quotes, per-account fixed pricing, CSV export, quote status &amp; expiry tracking. Refund terms shown at Freemius checkout.</p>
+            <p class="tier-desc">Accepted/expired quote statuses &amp; expiry date workflow, 1-click Quote-to-Order, PDF quotes, per-account fixed pricing, CSV export. Refund terms shown at Freemius checkout.</p>
             <ul>
               <li>Everything in Free Core</li>
+              <li>Accepted / Expired quote statuses &amp; expiry date workflow</li>
               <li>1-click Quote-to-Order (accepted, unexpired quotes)</li>
               <li>Shipping confirmation guard (<code>on-hold</code>)</li>
               <li>PDF quote export</li>
@@ -840,18 +847,20 @@
           <details class="faq-item">
             <summary>What is included in the free core?</summary>
             <p>
-              Per-account discounts (0–90%), the quote request form and shortcode, quote-only mode, the admin
-              quote list with statuses (<code>new</code>, <code>replied</code>, <code>accepted</code>,
-              <code>expired</code>, <code>closed</code>) and expiry dates, email notifications, and WordPress
-              privacy tools support (personal data export and erase for quote data). Free Core 0.1.0 is the build
-              submitted to WordPress.org review; 0.1.1 adds the regular-price strikethrough display for simple and
-              variable products without a sale price.
+              Per-account discounts (0–90%), the quote request form and shortcode (<code>[qd_quote_form]</code>,
+              or <code>[qd_quote_form product_id="123"]</code> for a specific product), quote-only mode, the admin
+              quote list with statuses (<code>new</code>, <code>replied</code>, <code>closed</code>), email
+              notifications, and WordPress privacy tools support (personal data export and erase for quote data).
+              Free Core 0.1.0 is the build submitted to WordPress.org review; 0.1.1 adds the regular-price
+              strikethrough display for simple and variable products without a sale price. Pro adds the
+              <code>accepted</code> and <code>expired</code> statuses and an expiry date workflow.
             </p>
           </details>
 
           <details class="faq-item">
             <summary>What does the Pro add-on include?</summary>
             <p>
+              The <code>accepted</code> and <code>expired</code> quote statuses and expiry date workflow;
               1-click Quote-to-Order for accepted quotes that are still valid, with quote-snapshot pricing,
               duplicate-order protection and a payment link email; the <code>on-hold</code> shipping
               confirmation guard; PDF quote export; per-account fixed pricing; CSV export; and Freemius licensing
@@ -862,7 +871,7 @@
           <details class="faq-item">
             <summary>Which quotes can be converted to an order?</summary>
             <p>
-              Only quotes with status <code>accepted</code> whose validity date has not passed. Quotes in
+              With the Pro add-on, only quotes with status <code>accepted</code> whose validity date has not passed. Quotes in
               <code>new</code>, <code>replied</code>, <code>expired</code> or <code>closed</code> status are
               refused, and an accepted quote whose expiry date has passed is refused as well. If you agree terms
               offline, mark the quote <code>accepted</code> first — that marking is the audit point. Each quote
@@ -992,7 +1001,7 @@
           <div class="card">
             <div class="card-head">
               <h3>AccountQuote for WooCommerce · Free Core</h3>
-              <span class="badge">WordPress.org</span>
+              <span class="badge">WordPress.org · review pending</span>
             </div>
 
             <div class="log-entry">
@@ -1015,9 +1024,9 @@
               <p class="log-date">First public free core build</p>
               <ul>
                 <li>Per-account discounts (0–90%).</li>
-                <li>Quote request form &amp; shortcode.</li>
+                <li>Quote request form &amp; shortcode (<code>[qd_quote_form]</code>, <code>[qd_quote_form product_id="123"]</code>).</li>
                 <li>Quote-only mode.</li>
-                <li>Admin quote list with statuses (<code>new</code>, <code>replied</code>, <code>accepted</code>, <code>expired</code>, <code>closed</code>) and expiry dates.</li>
+                <li>Admin quote list with statuses (<code>new</code>, <code>replied</code>, <code>closed</code>).</li>
                 <li>Email notifications.</li>
                 <li>Privacy tools: WordPress personal data export and erase support for quote data.</li>
               </ul>
@@ -1037,6 +1046,7 @@
               </div>
               <p class="log-date">Requires Free Core 0.1.0+ and WooCommerce</p>
               <ul>
+                <li><code>accepted</code> / <code>expired</code> quote statuses &amp; expiry date workflow.</li>
                 <li>1-click Quote-to-Order for <code>accepted</code>, unexpired quotes: quote-snapshot pricing, duplicate-order protection and a payment link email.</li>
                 <li>Shipping confirmation guard: <code>on-hold</code> order with a shipping-review flag and order note; payment blocked until the shipping cost is confirmed; explicit FREE action for free shipping; saved address required for shipping-required products (virtual products may convert for guests).</li>
                 <li>PDF quote export.</li>
