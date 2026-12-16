@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vmthis0307-boop.github.io/jwon-company/sitemap.xml
