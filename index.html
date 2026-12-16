@@ -21,7 +21,7 @@
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, "Hiragino Sans", "Yu Gothic UI", "Noto Sans JP", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
       color: var(--ink);
       background: var(--bg);
       line-height: 1.65;
@@ -44,6 +44,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 16px;
       height: 68px;
     }
     .brand {
@@ -55,11 +56,17 @@
       font-weight: 700;
       font-size: 16px;
       letter-spacing: -0.01em;
+      white-space: nowrap;
     }
     .brand img {
       width: 30px;
       height: 30px;
       object-fit: contain;
+    }
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 22px;
     }
     .nav-links {
       display: flex;
@@ -71,10 +78,55 @@
       color: var(--ink-secondary);
       text-decoration: none;
       font-weight: 500;
+      white-space: nowrap;
     }
     .nav-links a:hover { color: var(--ink); }
     .nav-links a.btn { color: #ffffff; }
     .nav-links a.btn:hover { color: #ffffff; }
+    /* Language switcher */
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 36px;
+      padding: 0 10px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: #ffffff;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+      flex: 0 0 auto;
+    }
+    .lang-switch:hover { border-color: #94a3b8; }
+    .lang-switch:focus-within {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+    }
+    .lang-switch .globe {
+      font-size: 13px;
+      line-height: 1;
+      opacity: 0.85;
+    }
+    .lang-switch select {
+      appearance: none;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      border: 0;
+      margin: 0;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      background-color: transparent;
+      background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%2364748b' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right center;
+      background-size: 10px 6px;
+      padding: 0 16px 0 0;
+      height: 100%;
+      cursor: pointer;
+      max-width: 130px;
+    }
+    .lang-switch select:focus { outline: none; }
     /* Buttons */
     .btn {
       display: inline-block;
@@ -180,6 +232,7 @@
       width: 56px;
       height: 56px;
       border-radius: 12px;
+      flex: 0 0 auto;
     }
     .product-head h3 {
       margin: 0;
@@ -227,6 +280,7 @@
     .tier-price small { font-size: 13px; font-weight: 500; color: var(--ink-muted); }
     .tier-desc { font-size: 13px; color: var(--ink-secondary); margin: 0 0 12px; }
     /* Table */
+    .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
     table {
       width: 100%;
       border-collapse: collapse;
@@ -245,6 +299,7 @@
       background: var(--bg-subtle);
       font-weight: 600;
       color: var(--ink);
+      white-space: nowrap;
     }
     tr.ours td {
       background: #f0f6ff;
@@ -281,6 +336,14 @@
     @media (max-width: 800px) {
       .product-box, .principles { grid-template-columns: 1fr; }
       .nav-links { display: none; }
+      .nav-inner { height: 60px; }
+      .nav-right { gap: 0; }
+      .lang-switch { height: 34px; padding: 0 8px; gap: 5px; }
+      .lang-switch select { font-size: 12.5px; padding-right: 14px; max-width: 104px; }
+      .hero { padding: 56px 0 52px; }
+      section { padding: 56px 0; }
+      .product-box { padding: 24px; gap: 28px; }
+      .table-scroll table { min-width: 640px; }
     }
   </style>
 </head>
@@ -288,82 +351,97 @@
   <nav>
     <div class="wrap nav-inner">
       <a class="brand" href="#">
-        <img src="assets/jwon-logo.png" alt="JWON Company logo" />
+        <img src="assets/jwon-logo.png" alt="JWON Company" />
         <span>JWON Company</span>
       </a>
-      <div class="nav-links">
-        <a href="#products">Products</a>
-        <a href="#compare">Comparison</a>
-        <a href="#about">About</a>
-        <a class="btn btn-primary" href="#products">View AccountQuote</a>
+      <div class="nav-right">
+        <div class="nav-links">
+          <a href="#products" data-i18n="nav.products">Products</a>
+          <a href="#compare" data-i18n="nav.compare">Comparison</a>
+          <a href="#about" data-i18n="nav.about">About</a>
+          <a class="btn btn-primary" href="#products" data-i18n="nav.cta">View AccountQuote</a>
+        </div>
+        <div class="lang-switch">
+          <span class="globe" aria-hidden="true">🌐</span>
+          <select id="lang-select" aria-label="Language" data-i18n-aria="lang.label">
+            <option value="en" lang="en">English</option>
+            <option value="ko" lang="ko">한국어</option>
+            <option value="ja" lang="ja">日本語</option>
+            <option value="es" lang="es">Español</option>
+            <option value="de" lang="de">Deutsch</option>
+          </select>
+        </div>
       </div>
     </div>
   </nav>
 
   <header class="hero">
     <div class="wrap">
-      <div class="eyebrow">JWON Company · Lean tools that do one B2B job cleanly.</div>
-      <h1>Focused B2B software without the enterprise bloat.</h1>
-      <p>
+      <div class="eyebrow" data-i18n="hero.eyebrow">JWON Company · Lean tools that do one B2B job cleanly.</div>
+      <h1 data-i18n="hero.h1">Focused B2B software without the enterprise bloat.</h1>
+      <p data-i18n="hero.p">
         We build lightweight, reliable tools that solve one commercial workflow cleanly—starting with per-account B2B pricing and quote-to-order for WooCommerce.
       </p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#products">Explore AccountQuote</a>
-        <a class="btn btn-outline" href="#about">How we build</a>
+        <a class="btn btn-primary" href="#products" data-i18n="hero.cta1">Explore AccountQuote</a>
+        <a class="btn btn-outline" href="#about" data-i18n="hero.cta2">How we build</a>
       </div>
     </div>
   </header>
 
   <section id="products" class="section-subtle">
     <div class="wrap">
-      <div class="section-label">Flagship Product</div>
-      <h2>AccountQuote for WooCommerce</h2>
-      <p class="lead">Keep your retail checkout untouched while giving B2B buyers per-account discounts and a clean quote-to-order pipeline.</p>
+      <div class="section-label" data-i18n="products.label">Flagship Product</div>
+      <h2 data-i18n="products.h2">AccountQuote for WooCommerce</h2>
+      <p class="lead" data-i18n="products.lead">Keep your retail checkout untouched while giving B2B buyers per-account discounts and a clean quote-to-order pipeline.</p>
 
       <div class="product-box">
         <div>
           <div class="product-head">
-            <img src="assets/accountquote-icon.png" alt="AccountQuote icon" />
+            <img src="assets/accountquote-icon.png" alt="AccountQuote" />
             <div>
               <h3>AccountQuote</h3>
-              <span>WordPress &amp; WooCommerce Plugin · Free Core + Pro Add-on</span>
+              <span data-i18n="product.sub">WordPress &amp; WooCommerce Plugin · Free Core + Pro Add-on</span>
             </div>
           </div>
-          <p style="color: var(--ink-secondary); margin: 0;">
+          <p style="color: var(--ink-secondary); margin: 0;" data-i18n="product.p">
             Most stores either stitch together conflicting role-pricing and quote plugins, or pay $199–$299/yr for heavy wholesale suites. AccountQuote keeps pricing and quotes in one clean pipeline.
           </p>
           <ul class="feature-list">
-            <li><strong>Free Core (0.1.0):</strong> Per-account discounts (0–90%), quote request form &amp; shortcode, quote-only mode, email notifications.</li>
-            <li><strong>Pro Add-on:</strong> 1-click Quote-to-Order conversion with locked pricing &amp; duplicate protection.</li>
-            <li><strong>Branded PDF Quotes:</strong> Clean client-ready PDF quotations with your company terms.</li>
-            <li><strong>Zero Migration:</strong> Upgrade from Free to Pro without moving database tables or losing quotes.</li>
+            <li><strong data-i18n="feature1.t">Free Core (0.1.0):</strong> <span data-i18n="feature1.b">Per-account discounts (0–90%), quote request form &amp; shortcode, quote-only mode, email notifications.</span></li>
+            <li><strong data-i18n="feature2.t">Pro Add-on:</strong> <span data-i18n="feature2.b">1-click Quote-to-Order conversion with locked pricing &amp; duplicate protection.</span></li>
+            <li><strong data-i18n="feature3.t">Branded PDF Quotes:</strong> <span data-i18n="feature3.b">Clean client-ready PDF quotations with your company terms.</span></li>
+            <li><strong data-i18n="feature4.t">Zero Migration:</strong> <span data-i18n="feature4.b">Upgrade from Free to Pro without moving database tables or losing quotes.</span></li>
           </ul>
           <div class="hero-actions">
-            <span class="btn btn-disabled" aria-disabled="true">Pro — checkout opening soon</span>
-            <span class="btn btn-disabled" aria-disabled="true">Free Core — coming to WordPress.org</span>
+            <span class="btn btn-disabled" aria-disabled="true" data-i18n="product.ctaPro">Pro — checkout opening soon</span>
+            <span class="btn btn-disabled" aria-disabled="true" data-i18n="product.ctaFree">Free Core — coming to WordPress.org</span>
           </div>
         </div>
 
         <div class="pricing-panel">
           <div class="tier">
-            <div class="tier-title">Free Core</div>
-            <div class="tier-price">$0 <small>forever</small></div>
-            <p class="tier-desc">Per-account discounts &amp; quote intake form on WordPress.org.</p>
-            <span class="btn btn-disabled" style="width:100%; text-align:center;" aria-disabled="true">Download coming soon</span>
+            <div class="tier-title" data-i18n="tier1.title">Free Core</div>
+            <div class="tier-price">$0 <small data-i18n="tier1.small">forever</small></div>
+            <p class="tier-desc" data-i18n="tier1.desc">Per-account discounts &amp; quote intake form on WordPress.org.</p>
+            <span class="btn btn-disabled" style="width:100%; text-align:center;" aria-disabled="true" data-i18n="tier1.cta">Download coming soon</span>
           </div>
           <div class="tier">
-            <div class="tier-title">Pro · 1 Site</div>
-            <div class="tier-price">$49 <small>/ year</small></div>
-            <p class="tier-desc">1-click Quote-to-Order, Branded PDFs, Role &amp; Quantity Tiers. 14-day refund.</p>
-            <span class="btn btn-disabled" style="width:100%; text-align:center;" aria-disabled="true">Checkout coming soon</span>
+            <div class="tier-title" data-i18n="tier2.title">Pro · 1 Site</div>
+            <div class="tier-price">$49 <small data-i18n="tier2.small">/ year</small></div>
+            <p class="tier-desc" data-i18n="tier2.desc">1-click Quote-to-Order, Branded PDFs, Role &amp; Quantity Tiers. 14-day refund.</p>
+            <span class="btn btn-disabled" style="width:100%; text-align:center;" aria-disabled="true" data-i18n="tier2.cta">Checkout coming soon</span>
           </div>
           <div class="tier">
-            <div class="tier-title">Pro · 5 Sites</div>
-            <div class="tier-price">$99 <small>/ year</small></div>
-            <p class="tier-desc">For agencies and multi-store operators. 14-day refund.</p>
-            <span class="btn btn-disabled" style="width:100%; text-align:center;" aria-disabled="true">Checkout coming soon</span>
+            <div class="tier-title" data-i18n="tier3.title">Pro · 5 Sites</div>
+            <div class="tier-price">$99 <small data-i18n="tier3.small">/ year</small></div>
+            <p class="tier-desc" data-i18n="tier3.desc">For agencies and multi-store operators. 14-day refund.</p>
+            <span class="btn btn-disabled" style="width:100%; text-align:center;" aria-disabled="true" data-i18n="tier3.cta">Checkout coming soon</span>
           </div>
-          <p class="tier-desc" style="margin-top:16px;">Paid checkout and the free WordPress.org download are not open yet. Questions meanwhile: <a href="https://github.com/vmthis0307-boop/jwon-company/issues">GitHub Issues</a>.</p>
+          <p class="tier-desc" style="margin-top:16px;">
+            <span data-i18n="pricing.note1">Paid checkout and the free WordPress.org download are not open yet. Questions meanwhile:</span>
+            <a href="https://github.com/vmthis0307-boop/jwon-company/issues">GitHub Issues</a><span data-i18n="pricing.note2">.</span>
+          </p>
         </div>
       </div>
     </div>
@@ -371,71 +449,73 @@
 
   <section id="compare">
     <div class="wrap">
-      <div class="section-label">Market Comparison</div>
-      <h2>Honest pricing vs. WooCommerce B2B alternatives</h2>
-      <p class="lead">Public 1-site annual pricing compared as of December 2026.</p>
-      <table>
-        <thead>
-          <tr>
-            <th>Plugin</th>
-            <th>1-Site / Year</th>
-            <th>Free Core</th>
-            <th>What You Get</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr class="ours">
-            <td>AccountQuote Pro</td>
-            <td>$49</td>
-            <td>Yes</td>
-            <td>Per-account discounts + 1-click Quote-to-Order + PDFs + Tiers</td>
-          </tr>
-          <tr>
-            <td>WebToffee Request a Quote</td>
-            <td>$69</td>
-            <td>No</td>
-            <td>Quote requests &amp; PDFs (no per-account discounts)</td>
-          </tr>
-          <tr>
-            <td>WholesaleX</td>
-            <td>$97.20</td>
-            <td>Yes</td>
-            <td>All-in-one wholesale suite</td>
-          </tr>
-          <tr>
-            <td>B2BKing</td>
-            <td>$199</td>
-            <td>Yes</td>
-            <td>Full enterprise wholesale suite</td>
-          </tr>
-          <tr>
-            <td>Wholesale Suite (Bundle)</td>
-            <td>$299</td>
-            <td>Yes (Lite)</td>
-            <td>Multi-plugin wholesale bundle</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="section-label" data-i18n="compare.label">Market Comparison</div>
+      <h2 data-i18n="compare.h2">Honest pricing vs. WooCommerce B2B alternatives</h2>
+      <p class="lead" data-i18n="compare.lead">Public 1-site annual pricing compared as of December 2026.</p>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th data-i18n="compare.th1">Plugin</th>
+              <th data-i18n="compare.th2">1-Site / Year</th>
+              <th data-i18n="compare.th3">Free Core</th>
+              <th data-i18n="compare.th4">What You Get</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="ours">
+              <td>AccountQuote Pro</td>
+              <td>$49</td>
+              <td data-i18n="compare.yes">Yes</td>
+              <td data-i18n="compare.d1">Per-account discounts + 1-click Quote-to-Order + PDFs + Tiers</td>
+            </tr>
+            <tr>
+              <td>WebToffee Request a Quote</td>
+              <td>$69</td>
+              <td data-i18n="compare.no">No</td>
+              <td data-i18n="compare.d2">Quote requests &amp; PDFs (no per-account discounts)</td>
+            </tr>
+            <tr>
+              <td>WholesaleX</td>
+              <td>$97.20</td>
+              <td data-i18n="compare.yes">Yes</td>
+              <td data-i18n="compare.d3">All-in-one wholesale suite</td>
+            </tr>
+            <tr>
+              <td>B2BKing</td>
+              <td>$199</td>
+              <td data-i18n="compare.yes">Yes</td>
+              <td data-i18n="compare.d4">Full enterprise wholesale suite</td>
+            </tr>
+            <tr>
+              <td>Wholesale Suite (Bundle)</td>
+              <td>$299</td>
+              <td data-i18n="compare.yesLite">Yes (Lite)</td>
+              <td data-i18n="compare.d5">Multi-plugin wholesale bundle</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </div>
   </section>
 
   <section id="about" class="section-subtle">
     <div class="wrap">
-      <div class="section-label">About JWON Company</div>
-      <h2>Built for clarity, speed, and low maintenance</h2>
-      <p class="lead">Every product we ship follows three simple engineering and support rules.</p>
+      <div class="section-label" data-i18n="about.label">About JWON Company</div>
+      <h2 data-i18n="about.h2">Built for clarity, speed, and low maintenance</h2>
+      <p class="lead" data-i18n="about.lead">Every product we ship follows three simple engineering and support rules.</p>
       <div class="principles">
         <div class="principle">
-          <h3>One Job, Done Cleanly</h3>
-          <p>We avoid bloated all-in-one dashboards. Each plugin or utility solves one clear operational bottleneck without slowing down your store.</p>
+          <h3 data-i18n="about.p1h">One Job, Done Cleanly</h3>
+          <p data-i18n="about.p1b">We avoid bloated all-in-one dashboards. Each plugin or utility solves one clear operational bottleneck without slowing down your store.</p>
         </div>
         <div class="principle">
-          <h3>Try Free Before Paying</h3>
-          <p>Core workflows are available free so you can verify compatibility on staging before upgrading to Pro automation.</p>
+          <h3 data-i18n="about.p2h">Try Free Before Paying</h3>
+          <p data-i18n="about.p2b">Core workflows are available free so you can verify compatibility on staging before upgrading to Pro automation.</p>
         </div>
         <div class="principle">
-          <h3>14-Day Refund Policy</h3>
-          <p>Every paid license includes a straightforward 14-day no-questions-asked refund window and direct support through GitHub Issues.</p>
+          <h3 data-i18n="about.p3h">14-Day Refund Policy</h3>
+          <p data-i18n="about.p3b">Every paid license includes a straightforward 14-day no-questions-asked refund window and direct support through GitHub Issues.</p>
         </div>
       </div>
     </div>
@@ -445,10 +525,465 @@
     <div class="wrap footer-inner">
       <div style="display:flex; align-items:center; gap:10px;">
         <img src="assets/jwon-logo.png" alt="JWON Company" style="width:20px; height:20px;" />
-        <span><strong>JWON Company</strong> · Lean tools that do one B2B job cleanly.</span>
+        <span><strong>JWON Company</strong> · <span data-i18n="footer.slogan">Lean tools that do one B2B job cleanly.</span></span>
       </div>
-      <div>Support &amp; Inquiries via <a href="https://github.com/vmthis0307-boop/jwon-company/issues" style="color: inherit;">GitHub Issues</a> · 14-day money-back guarantee</div>
+      <div><span data-i18n="footer.support1">Support &amp; Inquiries via</span> <a href="https://github.com/vmthis0307-boop/jwon-company/issues" style="color: inherit;">GitHub Issues</a> <span data-i18n="footer.support2">· 14-day money-back guarantee</span></div>
     </div>
   </footer>
+
+  <script>
+  (function () {
+    "use strict";
+
+    var I18N = {
+      en: {
+        "meta.title": "JWON Company — Lean B2B & Automation Software",
+        "meta.desc": "JWON Company builds lightweight B2B and automation software — starting with AccountQuote, per-account pricing and quote-to-order for WooCommerce.",
+        "lang.label": "Language",
+        "nav.products": "Products",
+        "nav.compare": "Comparison",
+        "nav.about": "About",
+        "nav.cta": "View AccountQuote",
+        "hero.eyebrow": "JWON Company · Lean tools that do one B2B job cleanly.",
+        "hero.h1": "Focused B2B software without the enterprise bloat.",
+        "hero.p": "We build lightweight, reliable tools that solve one commercial workflow cleanly—starting with per-account B2B pricing and quote-to-order for WooCommerce.",
+        "hero.cta1": "Explore AccountQuote",
+        "hero.cta2": "How we build",
+        "products.label": "Flagship Product",
+        "products.h2": "AccountQuote for WooCommerce",
+        "products.lead": "Keep your retail checkout untouched while giving B2B buyers per-account discounts and a clean quote-to-order pipeline.",
+        "product.sub": "WordPress & WooCommerce Plugin · Free Core + Pro Add-on",
+        "product.p": "Most stores either stitch together conflicting role-pricing and quote plugins, or pay $199–$299/yr for heavy wholesale suites. AccountQuote keeps pricing and quotes in one clean pipeline.",
+        "feature1.t": "Free Core (0.1.0):",
+        "feature1.b": "Per-account discounts (0–90%), quote request form & shortcode, quote-only mode, email notifications.",
+        "feature2.t": "Pro Add-on:",
+        "feature2.b": "1-click Quote-to-Order conversion with locked pricing & duplicate protection.",
+        "feature3.t": "Branded PDF Quotes:",
+        "feature3.b": "Clean client-ready PDF quotations with your company terms.",
+        "feature4.t": "Zero Migration:",
+        "feature4.b": "Upgrade from Free to Pro without moving database tables or losing quotes.",
+        "product.ctaPro": "Pro — checkout opening soon",
+        "product.ctaFree": "Free Core — coming to WordPress.org",
+        "tier1.title": "Free Core",
+        "tier1.small": "forever",
+        "tier1.desc": "Per-account discounts & quote intake form on WordPress.org.",
+        "tier1.cta": "Download coming soon",
+        "tier2.title": "Pro · 1 Site",
+        "tier2.small": "/ year",
+        "tier2.desc": "1-click Quote-to-Order, Branded PDFs, Role & Quantity Tiers. 14-day refund.",
+        "tier2.cta": "Checkout coming soon",
+        "tier3.title": "Pro · 5 Sites",
+        "tier3.small": "/ year",
+        "tier3.desc": "For agencies and multi-store operators. 14-day refund.",
+        "tier3.cta": "Checkout coming soon",
+        "pricing.note1": "Paid checkout and the free WordPress.org download are not open yet. Questions meanwhile:",
+        "pricing.note2": ".",
+        "compare.label": "Market Comparison",
+        "compare.h2": "Honest pricing vs. WooCommerce B2B alternatives",
+        "compare.lead": "Public 1-site annual pricing compared as of December 2026.",
+        "compare.th1": "Plugin",
+        "compare.th2": "1-Site / Year",
+        "compare.th3": "Free Core",
+        "compare.th4": "What You Get",
+        "compare.yes": "Yes",
+        "compare.no": "No",
+        "compare.yesLite": "Yes (Lite)",
+        "compare.d1": "Per-account discounts + 1-click Quote-to-Order + PDFs + Tiers",
+        "compare.d2": "Quote requests & PDFs (no per-account discounts)",
+        "compare.d3": "All-in-one wholesale suite",
+        "compare.d4": "Full enterprise wholesale suite",
+        "compare.d5": "Multi-plugin wholesale bundle",
+        "about.label": "About JWON Company",
+        "about.h2": "Built for clarity, speed, and low maintenance",
+        "about.lead": "Every product we ship follows three simple engineering and support rules.",
+        "about.p1h": "One Job, Done Cleanly",
+        "about.p1b": "We avoid bloated all-in-one dashboards. Each plugin or utility solves one clear operational bottleneck without slowing down your store.",
+        "about.p2h": "Try Free Before Paying",
+        "about.p2b": "Core workflows are available free so you can verify compatibility on staging before upgrading to Pro automation.",
+        "about.p3h": "14-Day Refund Policy",
+        "about.p3b": "Every paid license includes a straightforward 14-day no-questions-asked refund window and direct support through GitHub Issues.",
+        "footer.slogan": "Lean tools that do one B2B job cleanly.",
+        "footer.support1": "Support & Inquiries via",
+        "footer.support2": "· 14-day money-back guarantee"
+      },
+
+      ko: {
+        "meta.title": "JWON Company — 군더더기 없는 B2B·자동화 소프트웨어",
+        "meta.desc": "JWON Company는 가벼운 B2B·자동화 소프트웨어를 만듭니다. 첫 제품은 WooCommerce용 계정별 가격 설정과 견적–주문 전환을 지원하는 AccountQuote입니다.",
+        "lang.label": "언어",
+        "nav.products": "제품",
+        "nav.compare": "비교",
+        "nav.about": "회사 소개",
+        "nav.cta": "AccountQuote 보기",
+        "hero.eyebrow": "JWON Company · B2B 업무 하나를 제대로 해결하는 군더더기 없는 도구",
+        "hero.h1": "대기업용 부대 기능을 걷어낸, 필요한 업무에만 집중하는 B2B 소프트웨어.",
+        "hero.p": "하나의 영업 업무를 확실하게 해결하는 가볍고 안정적인 도구를 만듭니다. 첫 제품은 WooCommerce용 계정별 B2B 가격 설정과 견적–주문 전환입니다.",
+        "hero.cta1": "AccountQuote 살펴보기",
+        "hero.cta2": "개발 원칙 보기",
+        "products.label": "대표 제품",
+        "products.h2": "AccountQuote for WooCommerce",
+        "products.lead": "소매용 결제 흐름은 그대로 두고, B2B 구매자에게는 계정별 할인과 정리된 견적–주문 파이프라인을 제공합니다.",
+        "product.sub": "WordPress · WooCommerce 플러그인 · 무료 Core + Pro 애드온",
+        "product.p": "대부분의 스토어는 서로 충돌하는 역할별 가격 플러그인과 견적 플러그인을 억지로 조합하거나, 연 199~299달러를 내고 무거운 도매 패키지를 도입합니다. AccountQuote는 가격과 견적을 하나의 깔끔한 파이프라인에서 관리합니다.",
+        "feature1.t": "무료 Core (0.1.0):",
+        "feature1.b": "계정별 할인(0~90%), 견적 요청 양식 및 숏코드, 견적 전용 모드, 이메일 알림.",
+        "feature2.t": "Pro 애드온:",
+        "feature2.b": "가격 고정과 중복 생성을 방지하는 원클릭 견적–주문 전환.",
+        "feature3.t": "브랜드 PDF 견적서:",
+        "feature3.b": "회사 약관을 담아 바로 고객에게 보낼 수 있는 PDF 견적서.",
+        "feature4.t": "마이그레이션 불필요:",
+        "feature4.b": "데이터베이스 테이블을 옮기거나 견적을 잃지 않고 무료에서 Pro로 업그레이드.",
+        "product.ctaPro": "Pro — 결제 곧 오픈",
+        "product.ctaFree": "무료 Core — WordPress.org 출시 준비 중",
+        "tier1.title": "무료 Core",
+        "tier1.small": "평생 무료",
+        "tier1.desc": "WordPress.org에서 제공하는 계정별 할인 및 견적 접수 양식.",
+        "tier1.cta": "다운로드 준비 중",
+        "tier2.title": "Pro · 1사이트",
+        "tier2.small": "/ 년",
+        "tier2.desc": "원클릭 견적–주문, 브랜드 PDF, 역할·수량별 가격. 14일 환불.",
+        "tier2.cta": "결제 준비 중",
+        "tier3.title": "Pro · 5사이트",
+        "tier3.small": "/ 년",
+        "tier3.desc": "에이전시와 다중 스토어 운영자를 위한 플랜. 14일 환불.",
+        "tier3.cta": "결제 준비 중",
+        "pricing.note1": "유료 결제와 WordPress.org 무료 다운로드는 아직 열리지 않았습니다. 문의는",
+        "pricing.note2": "로 남겨 주세요.",
+        "compare.label": "시장 비교",
+        "compare.h2": "솔직한 가격, WooCommerce B2B 대안과 비교",
+        "compare.lead": "2026년 12월 기준, 공개된 1사이트 연간 가격 비교.",
+        "compare.th1": "플러그인",
+        "compare.th2": "1사이트 / 연",
+        "compare.th3": "무료 Core",
+        "compare.th4": "제공 기능",
+        "compare.yes": "예",
+        "compare.no": "아니요",
+        "compare.yesLite": "예(Lite)",
+        "compare.d1": "계정별 할인 + 원클릭 견적–주문 + PDF + 가격 티어",
+        "compare.d2": "견적 요청 및 PDF (계정별 할인 미지원)",
+        "compare.d3": "올인원 도매 패키지",
+        "compare.d4": "엔터프라이즈급 도매 패키지 전체",
+        "compare.d5": "여러 플러그인으로 구성된 도매 번들",
+        "about.label": "JWON Company 소개",
+        "about.h2": "명확함, 속도, 낮은 유지보수 비용을 기준으로 만듭니다",
+        "about.lead": "모든 제품은 세 가지 개발·지원 원칙을 따릅니다.",
+        "about.p1h": "한 가지 일을 깔끔하게",
+        "about.p1b": "비대한 올인원 대시보드는 지향하지 않습니다. 각 플러그인과 도구는 스토어 속도를 떨어뜨리지 않으면서 하나의 운영 병목을 해결합니다.",
+        "about.p2h": "먼저 무료로 확인",
+        "about.p2b": "핵심 기능은 무료로 제공되므로, Pro 자동화로 업그레이드하기 전에 스테이징 사이트에서 호환성을 확인할 수 있습니다.",
+        "about.p3h": "14일 환불 정책",
+        "about.p3b": "모든 유료 라이선스에는 사유를 묻지 않는 14일 환불 기간과 GitHub Issues를 통한 직접 지원이 포함됩니다.",
+        "footer.slogan": "B2B 업무 하나를 제대로 해결하는 군더더기 없는 도구.",
+        "footer.support1": "지원 및 문의:",
+        "footer.support2": "· 14일 환불 보장"
+      },
+
+      ja: {
+        "meta.title": "JWON Company — 無駄を削ぎ落としたB2B・自動化ソフトウェア",
+        "meta.desc": "JWON Companyは、軽量なB2B・自動化ソフトウェアを開発しています。第一弾は、WooCommerce向けのアカウント別価格設定と見積〜受注を実現するAccountQuoteです。",
+        "lang.label": "言語",
+        "nav.products": "製品",
+        "nav.compare": "比較",
+        "nav.about": "会社概要",
+        "nav.cta": "AccountQuoteを見る",
+        "hero.eyebrow": "JWON Company · B2Bの一つの業務を、確実にこなす無駄のないツール",
+        "hero.h1": "エンタープライズ向けの肥大化を排した、業務に集中できるB2Bソフトウェア。",
+        "hero.p": "一つの商取引フローを確実に解決する、軽量で信頼性の高いツールを提供しています。第一弾は、WooCommerce向けのアカウント別B2B価格設定と見積〜受注機能です。",
+        "hero.cta1": "AccountQuoteを見る",
+        "hero.cta2": "開発方針を見る",
+        "products.label": "主力製品",
+        "products.h2": "AccountQuote for WooCommerce",
+        "products.lead": "小売向けの決済フローはそのままに、B2Bバイヤーにはアカウント別割引と、すっきりとした見積〜受注のパイプラインを提供します。",
+        "product.sub": "WordPress・WooCommerceプラグイン · 無料Core + Proアドオン",
+        "product.p": "多くのストアでは、競合するロール別価格プラグインと見積プラグインを組み合わせるか、年間199〜299ドルの重厚な卸売スイートを導入しています。AccountQuoteは、価格設定と見積を一つのすっきりとしたパイプラインで管理します。",
+        "feature1.t": "無料Core(0.1.0):",
+        "feature1.b": "アカウント別割引(0〜90%)、見積依頼フォームとショートコード、見積専用モード、メール通知。",
+        "feature2.t": "Proアドオン:",
+        "feature2.b": "価格ロックと重複防止を備えた、ワンクリックの見積〜受注変換。",
+        "feature3.t": "ブランドPDF見積書:",
+        "feature3.b": "自社の取引条件を記載した、そのまま顧客に送れるPDF見積書。",
+        "feature4.t": "移行不要:",
+        "feature4.b": "データベースのテーブルを移すことなく、見積を失うことなく、無料版からProへアップグレードできます。",
+        "product.ctaPro": "Pro — 決済近日公開",
+        "product.ctaFree": "無料Core — WordPress.org公開準備中",
+        "tier1.title": "無料Core",
+        "tier1.small": "永続無料",
+        "tier1.desc": "WordPress.orgで提供するアカウント別割引と見積受付フォーム。",
+        "tier1.cta": "ダウンロード近日公開",
+        "tier2.title": "Pro · 1サイト",
+        "tier2.small": "/ 年",
+        "tier2.desc": "ワンクリック見積〜受注、ブランドPDF、ロール・数量別の料金設定。14日間返金保証。",
+        "tier2.cta": "決済近日公開",
+        "tier3.title": "Pro · 5サイト",
+        "tier3.small": "/ 年",
+        "tier3.desc": "代理店・複数店舗の運営者向け。14日間返金保証。",
+        "tier3.cta": "決済近日公開",
+        "pricing.note1": "有料決済とWordPress.orgでの無料ダウンロードはまだ公開していません。お問い合わせは",
+        "pricing.note2": "までお願いします。",
+        "compare.label": "市場比較",
+        "compare.h2": "WooCommerceのB2B代替製品との、正直な価格比較",
+        "compare.lead": "2026年12月時点で公開されている1サイトあたりの年間価格で比較。",
+        "compare.th1": "プラグイン",
+        "compare.th2": "1サイト / 年",
+        "compare.th3": "無料Core",
+        "compare.th4": "含まれる機能",
+        "compare.yes": "対応",
+        "compare.no": "非対応",
+        "compare.yesLite": "対応(Lite)",
+        "compare.d1": "アカウント別割引 + ワンクリック見積〜受注 + PDF + 料金ティア",
+        "compare.d2": "見積依頼とPDF(アカウント別割引なし)",
+        "compare.d3": "オールインワンの卸売スイート",
+        "compare.d4": "エンタープライズ向け卸売スイート一式",
+        "compare.d5": "複数プラグイン構成の卸売バンドル",
+        "about.label": "JWON Companyについて",
+        "about.h2": "明快さ、スピード、低い保守負荷を重視して開発しています",
+        "about.lead": "提供するすべての製品は、3つの開発・サポート方針に従っています。",
+        "about.p1h": "一つの業務を、確実に",
+        "about.p1b": "肥大化したオールインワンダッシュボードは採用しません。各プラグインとツールは、ストアの速度を落とすことなく、一つの運用上のボトルネックを解決します。",
+        "about.p2h": "まず無料でお試しください",
+        "about.p2b": "主要なワークフローは無料でご利用いただけます。Proの自動化へアップグレードする前に、ステージング環境で互換性をご確認いただけます。",
+        "about.p3h": "14日間返金保証",
+        "about.p3b": "すべての有料ライセンスには、理由を問わない14日間の返金期間と、GitHub Issuesを通じた直接サポートが付きます。",
+        "footer.slogan": "B2Bの一つの業務を、確実にこなす無駄のないツール。",
+        "footer.support1": "サポート・お問い合わせ:",
+        "footer.support2": "· 14日間返金保証"
+      },
+
+      es: {
+        "meta.title": "JWON Company — Software B2B y de automatización sin exceso de funciones",
+        "meta.desc": "JWON Company desarrolla software B2B y de automatización ligero. Su primer producto es AccountQuote: precios por cuenta y conversión de presupuesto a pedido para WooCommerce.",
+        "lang.label": "Idioma",
+        "nav.products": "Productos",
+        "nav.compare": "Comparativa",
+        "nav.about": "Acerca de",
+        "nav.cta": "Ver AccountQuote",
+        "hero.eyebrow": "JWON Company · Herramientas ágiles que resuelven una tarea B2B con precisión.",
+        "hero.h1": "Software B2B enfocado, sin la complejidad de las suites empresariales.",
+        "hero.p": "Creamos herramientas ligeras y fiables que resuelven con precisión un único flujo comercial. El primer producto: precios B2B por cuenta y conversión de presupuesto a pedido para WooCommerce.",
+        "hero.cta1": "Descubrir AccountQuote",
+        "hero.cta2": "Cómo trabajamos",
+        "products.label": "Producto principal",
+        "products.h2": "AccountQuote for WooCommerce",
+        "products.lead": "Mantenga intacto el proceso de compra minorista y ofrezca a sus clientes B2B descuentos por cuenta y un flujo ordenado de presupuesto a pedido.",
+        "product.sub": "Plugin para WordPress y WooCommerce · Core gratuito + complemento Pro",
+        "product.p": "Muchas tiendas combinan plugins de precios por rol y de presupuestos que entran en conflicto, o pagan entre 199 y 299 USD al año por suites mayoristas pesadas. AccountQuote reúne precios y presupuestos en un único flujo ordenado.",
+        "feature1.t": "Core gratuito (0.1.0):",
+        "feature1.b": "Descuentos por cuenta (0–90 %), formulario de solicitud de presupuesto y shortcode, modo solo presupuesto y notificaciones por correo.",
+        "feature2.t": "Complemento Pro:",
+        "feature2.b": "Conversión de presupuesto a pedido en un clic, con precios bloqueados y protección frente a duplicados.",
+        "feature3.t": "Presupuestos en PDF con su marca:",
+        "feature3.b": "Presupuestos en PDF listos para enviar al cliente, con sus condiciones comerciales.",
+        "feature4.t": "Sin migraciones:",
+        "feature4.b": "Pase del plan gratuito al Pro sin mover tablas de la base de datos ni perder presupuestos.",
+        "product.ctaPro": "Pro — pago disponible próximamente",
+        "product.ctaFree": "Core gratuito — llegará a WordPress.org",
+        "tier1.title": "Core gratuito",
+        "tier1.small": "para siempre",
+        "tier1.desc": "Descuentos por cuenta y formulario de solicitud de presupuesto en WordPress.org.",
+        "tier1.cta": "Descarga próximamente",
+        "tier2.title": "Pro · 1 sitio",
+        "tier2.small": "/ año",
+        "tier2.desc": "Presupuesto a pedido en un clic, PDF con su marca y tramos por rol y cantidad. Reembolso de 14 días.",
+        "tier2.cta": "Pago próximamente",
+        "tier3.title": "Pro · 5 sitios",
+        "tier3.small": "/ año",
+        "tier3.desc": "Para agencias y operadores con varias tiendas. Reembolso de 14 días.",
+        "tier3.cta": "Pago próximamente",
+        "pricing.note1": "El pago de los planes y la descarga gratuita de WordPress.org aún no están disponibles. Mientras tanto, puede escribirnos en",
+        "pricing.note2": "y le responderemos.",
+        "compare.label": "Comparativa de mercado",
+        "compare.h2": "Precios transparentes frente a las alternativas B2B de WooCommerce",
+        "compare.lead": "Precios anuales públicos por sitio, comparados a diciembre de 2026.",
+        "compare.th1": "Plugin",
+        "compare.th2": "1 sitio / año",
+        "compare.th3": "Core gratuito",
+        "compare.th4": "Qué incluye",
+        "compare.yes": "Sí",
+        "compare.no": "No",
+        "compare.yesLite": "Sí (Lite)",
+        "compare.d1": "Descuentos por cuenta + presupuesto a pedido en un clic + PDF + tramos",
+        "compare.d2": "Solicitudes de presupuesto y PDF (sin descuentos por cuenta)",
+        "compare.d3": "Suite mayorista todo en uno",
+        "compare.d4": "Suite mayorista empresarial completa",
+        "compare.d5": "Paquete mayorista de varios plugins",
+        "about.label": "Acerca de JWON Company",
+        "about.h2": "Diseñado para la claridad, la rapidez y el bajo mantenimiento",
+        "about.lead": "Cada producto que lanzamos sigue tres reglas sencillas de ingeniería y soporte.",
+        "about.p1h": "Una tarea, bien resuelta",
+        "about.p1b": "Evitamos los paneles todoterreno recargados. Cada plugin o utilidad resuelve un cuello de botella operativo concreto sin ralentizar su tienda.",
+        "about.p2h": "Pruébelo gratis antes de pagar",
+        "about.p2b": "Los flujos principales están disponibles de forma gratuita para que verifique la compatibilidad en su entorno de pruebas antes de pasar a la automatización Pro.",
+        "about.p3h": "Política de reembolso de 14 días",
+        "about.p3b": "Toda licencia de pago incluye un plazo de reembolso de 14 días sin preguntas y soporte directo a través de GitHub Issues.",
+        "footer.slogan": "Herramientas ágiles que resuelven una tarea B2B con precisión.",
+        "footer.support1": "Soporte y consultas:",
+        "footer.support2": "· Garantía de devolución de 14 días"
+      },
+
+      de: {
+        "meta.title": "JWON Company — Schlanke B2B- und Automatisierungssoftware",
+        "meta.desc": "JWON Company entwickelt schlanke B2B- und Automatisierungssoftware. Das erste Produkt ist AccountQuote: kontoindividuelle Preise und Angebot-zu-Auftrag für WooCommerce.",
+        "lang.label": "Sprache",
+        "nav.products": "Produkte",
+        "nav.compare": "Vergleich",
+        "nav.about": "Über uns",
+        "nav.cta": "AccountQuote ansehen",
+        "hero.eyebrow": "JWON Company · Schlanke Werkzeuge, die eine B2B-Aufgabe sauber erledigen.",
+        "hero.h1": "Fokussierte B2B-Software ohne den Ballast von Enterprise-Suiten.",
+        "hero.p": "Wir entwickeln schlanke, zuverlässige Werkzeuge, die einen kommerziellen Ablauf sauber lösen – beginnend mit kontoindividuellen B2B-Preisen und Angebot-zu-Auftrag für WooCommerce.",
+        "hero.cta1": "AccountQuote entdecken",
+        "hero.cta2": "So arbeiten wir",
+        "products.label": "Hauptprodukt",
+        "products.h2": "AccountQuote for WooCommerce",
+        "products.lead": "Der reguläre Checkout bleibt unberührt – B2B-Kunden erhalten kontoindividuelle Rabatte und einen sauberen Ablauf vom Angebot zum Auftrag.",
+        "product.sub": "WordPress- und WooCommerce-Plugin · Kostenloser Core + Pro-Add-on",
+        "product.p": "Viele Shops kombinieren widersprüchliche Plugins für rollenbasierte Preise und Angebote oder zahlen 199–299 USD pro Jahr für umfangreiche Großhandels-Suiten. AccountQuote bündelt Preise und Angebote in einem klaren Ablauf.",
+        "feature1.t": "Kostenloser Core (0.1.0):",
+        "feature1.b": "Kontoindividuelle Rabatte (0–90 %), Angebotsformular und Shortcode, reiner Angebotsmodus, E-Mail-Benachrichtigungen.",
+        "feature2.t": "Pro-Add-on:",
+        "feature2.b": "Angebot zu Auftrag in einem Klick – mit fixierten Preisen und Schutz vor Doppelaufträgen.",
+        "feature3.t": "Angebote als PDF im eigenen Branding:",
+        "feature3.b": "Saubere PDF-Angebote mit Ihren Geschäftsbedingungen, direkt versandfertig für Ihre Kunden.",
+        "feature4.t": "Keine Migration:",
+        "feature4.b": "Upgrade vom kostenlosen Core auf Pro, ohne Datenbanktabellen zu verschieben oder Angebote zu verlieren.",
+        "product.ctaPro": "Pro — Checkout in Kürze",
+        "product.ctaFree": "Kostenloser Core — kommt zu WordPress.org",
+        "tier1.title": "Kostenloser Core",
+        "tier1.small": "dauerhaft",
+        "tier1.desc": "Kontoindividuelle Rabatte und Angebotsformular auf WordPress.org.",
+        "tier1.cta": "Download in Kürze",
+        "tier2.title": "Pro · 1 Website",
+        "tier2.small": "/ Jahr",
+        "tier2.desc": "Angebot zu Auftrag in einem Klick, PDFs im eigenen Branding, Staffelpreise nach Rolle und Menge. 14 Tage Rückgabe.",
+        "tier2.cta": "Checkout in Kürze",
+        "tier3.title": "Pro · 5 Websites",
+        "tier3.small": "/ Jahr",
+        "tier3.desc": "Für Agenturen und Betreiber mehrerer Shops. 14 Tage Rückgabe.",
+        "tier3.cta": "Checkout in Kürze",
+        "pricing.note1": "Der kostenpflichtige Checkout und der kostenlose Download bei WordPress.org sind noch nicht verfügbar. Fragen richten Sie bis dahin gern an",
+        "pricing.note2": ".",
+        "compare.label": "Marktvergleich",
+        "compare.h2": "Transparente Preise im Vergleich zu WooCommerce-B2B-Alternativen",
+        "compare.lead": "Öffentliche Jahrespreise für eine Website, Stand Dezember 2026.",
+        "compare.th1": "Plugin",
+        "compare.th2": "1 Website / Jahr",
+        "compare.th3": "Kostenloser Core",
+        "compare.th4": "Leistungsumfang",
+        "compare.yes": "Ja",
+        "compare.no": "Nein",
+        "compare.yesLite": "Ja (Lite)",
+        "compare.d1": "Kontoindividuelle Rabatte + Angebot zu Auftrag in einem Klick + PDFs + Staffelpreise",
+        "compare.d2": "Angebotsanfragen und PDFs (keine kontoindividuellen Rabatte)",
+        "compare.d3": "All-in-One-Großhandels-Suite",
+        "compare.d4": "Vollständige Enterprise-Großhandels-Suite",
+        "compare.d5": "Großhandels-Bundle aus mehreren Plugins",
+        "about.label": "Über JWON Company",
+        "about.h2": "Entwickelt für Klarheit, Geschwindigkeit und geringen Wartungsaufwand",
+        "about.lead": "Jedes unserer Produkte folgt drei einfachen Regeln für Entwicklung und Support.",
+        "about.p1h": "Eine Aufgabe, sauber gelöst",
+        "about.p1b": "Wir setzen bewusst nicht auf überladene All-in-One-Dashboards. Jedes Plugin und jedes Werkzeug löst einen klaren operativen Engpass, ohne Ihren Shop auszubremsen.",
+        "about.p2h": "Erst kostenlos testen",
+        "about.p2b": "Die Kernabläufe sind kostenlos verfügbar, damit Sie die Kompatibilität in einer Staging-Umgebung prüfen können, bevor Sie auf die Pro-Automatisierung umsteigen.",
+        "about.p3h": "14 Tage Rückgaberecht",
+        "about.p3b": "Jede kostenpflichtige Lizenz umfasst eine unkomplizierte Rückgabefrist von 14 Tagen ohne Angabe von Gründen sowie direkten Support über GitHub Issues.",
+        "footer.slogan": "Schlanke Werkzeuge, die eine B2B-Aufgabe sauber erledigen.",
+        "footer.support1": "Support und Anfragen über",
+        "footer.support2": "· 14 Tage Geld-zurück-Garantie"
+      }
+    };
+
+    var SUPPORTED = ["en", "ko", "ja", "es", "de"];
+    var DEFAULT = "en";
+    var STORAGE_KEY = "jwon-lang";
+
+    function normalize(code) {
+      if (!code) return null;
+      var base = String(code).toLowerCase().split("-")[0].split("_")[0];
+      return SUPPORTED.indexOf(base) !== -1 ? base : null;
+    }
+
+    function fromQuery() {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        return normalize(params.get("lang"));
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function fromStorage() {
+      try {
+        return normalize(window.localStorage.getItem(STORAGE_KEY));
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function fromNavigator() {
+      var nav = window.navigator || {};
+      var list = nav.languages && nav.languages.length ? nav.languages : [nav.language || nav.userLanguage];
+      for (var i = 0; i < list.length; i++) {
+        var hit = normalize(list[i]);
+        if (hit) return hit;
+      }
+      return null;
+    }
+
+    function detectLanguage() {
+      return fromQuery() || fromStorage() || fromNavigator() || DEFAULT;
+    }
+
+    function applyLanguage(lang, persist) {
+      var dict = I18N[lang] || I18N[DEFAULT];
+      if (!SUPPORTED.length || !dict) return;
+
+      document.documentElement.setAttribute("lang", lang);
+
+      var nodes = document.querySelectorAll("[data-i18n]");
+      for (var i = 0; i < nodes.length; i++) {
+        var key = nodes[i].getAttribute("data-i18n");
+        if (Object.prototype.hasOwnProperty.call(dict, key)) {
+          nodes[i].textContent = dict[key];
+        }
+      }
+
+      var ariaNodes = document.querySelectorAll("[data-i18n-aria]");
+      for (var j = 0; j < ariaNodes.length; j++) {
+        var ariaKey = ariaNodes[j].getAttribute("data-i18n-aria");
+        if (Object.prototype.hasOwnProperty.call(dict, ariaKey)) {
+          ariaNodes[j].setAttribute("aria-label", dict[ariaKey]);
+        }
+      }
+
+      if (dict["meta.title"]) document.title = dict["meta.title"];
+      var metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc && dict["meta.desc"]) metaDesc.setAttribute("content", dict["meta.desc"]);
+
+      var select = document.getElementById("lang-select");
+      if (select && select.value !== lang) select.value = lang;
+
+      if (persist) {
+        try { window.localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
+        try {
+          var url = new URL(window.location.href);
+          url.searchParams.set("lang", lang);
+          window.history.replaceState({ lang: lang }, "", url.toString());
+        } catch (e) {}
+      }
+    }
+
+    var initial = detectLanguage();
+    applyLanguage(initial, false);
+
+    var picker = document.getElementById("lang-select");
+    if (picker) {
+      picker.value = initial;
+      picker.addEventListener("change", function () {
+        var next = normalize(picker.value) || DEFAULT;
+        applyLanguage(next, true);
+      });
+    }
+  })();
+  </script>
 </body>
 </html>
