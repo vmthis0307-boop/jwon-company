@@ -296,6 +296,20 @@
       border-top: 1px solid var(--border);
     }
     .vat-inline { font-size: 11px; font-weight: 500; color: var(--ink-muted); white-space: nowrap; }
+    .price-cond {
+      display: block;
+      font-size: 11px;
+      font-weight: 500;
+      line-height: 1.35;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+    .compare-note {
+      margin: 12px 0 0;
+      font-size: 12px;
+      line-height: 1.55;
+      color: var(--ink-muted);
+    }
     .footer-note { margin: 16px 0 0; font-size: 12px; line-height: 1.55; color: var(--ink-muted); }
     /* Table */
     .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
@@ -440,7 +454,7 @@
         <div class="pricing-panel">
           <div class="tier">
             <div class="tier-title" data-i18n="tier1.title">Free Core</div>
-            <div class="tier-price">$0 <small data-i18n="tier1.small">forever</small></div>
+            <div class="tier-price">$0 <small data-i18n="tier1.small">core plugin</small></div>
             <p class="tier-desc" data-i18n="tier1.desc">Per-account discounts &amp; quote intake form on WordPress.org.</p>
             <span class="btn btn-disabled" style="width:100%; text-align:center;" aria-disabled="true" data-i18n="tier1.cta">Download coming soon</span>
           </div>
@@ -457,8 +471,8 @@
             <span class="btn btn-disabled" style="width:100%; text-align:center;" aria-disabled="true" data-i18n="tier3.cta">Checkout coming soon</span>
           </div>
           <p class="tier-desc" style="margin-top:16px;">
-            <span data-i18n="pricing.note1">Paid checkout and the free WordPress.org download are not open yet. Questions meanwhile:</span>
-            <a href="https://github.com/vmthis0307-boop/jwon-company/issues">GitHub Issues</a><span data-i18n="pricing.note2">.</span>
+            <span data-i18n="pricing.note1">Paid checkout and the free WordPress.org download are not open yet. Support once released:</span>
+            <span data-i18n="pricing.note2">Free Core — WordPress.org support forum; Pro — email support.</span>
           </p>
           <p class="pricing-mor" data-i18n="pricing.mor">Payments, tax and invoices will be handled by Freemius, our Merchant of Record, once checkout opens. VAT is added at checkout.</p>
         </div>
@@ -496,25 +510,26 @@
             </tr>
             <tr>
               <td>WholesaleX</td>
-              <td>$97.20</td>
+              <td>$129</td>
               <td data-i18n="compare.yes">Yes</td>
               <td data-i18n="compare.d3">All-in-one wholesale suite</td>
             </tr>
             <tr>
               <td>B2BKing</td>
-              <td>$199</td>
+              <td>$199 <small class="price-cond" data-i18n="compare.intro">1st-yr intro</small></td>
               <td data-i18n="compare.yes">Yes</td>
               <td data-i18n="compare.d4">Full enterprise wholesale suite</td>
             </tr>
             <tr>
               <td>Wholesale Suite (Bundle)</td>
-              <td>$299</td>
+              <td>$299 <small class="price-cond" data-i18n="compare.intro">1st-yr intro</small></td>
               <td data-i18n="compare.yesLite">Yes (Lite)</td>
               <td data-i18n="compare.d5">Multi-plugin wholesale bundle</td>
             </tr>
           </tbody>
         </table>
       </div>
+      <p class="compare-note" data-i18n="compare.note">Sources: vendor pricing pages at webtoffee.com, getwholesalex.com, b2bkingplugin.com and wholesalesuiteplugin.com (checked December 2026). B2BKing and Wholesale Suite figures are first-year introductory prices; renewals are at the regular rate.</p>
     </div>
   </section>
 
@@ -534,7 +549,7 @@
         </div>
         <div class="principle">
           <h3 data-i18n="about.p3h">14-Day Refund Policy</h3>
-          <p data-i18n="about.p3b">Every paid license includes a 14-day refund window under the Freemius refund policy and direct support through GitHub Issues.</p>
+          <p data-i18n="about.p3b">Every paid license includes a 14-day refund window under the Freemius refund policy and direct support by email. Free Core support is provided through the WordPress.org support forum.</p>
         </div>
       </div>
     </div>
@@ -546,7 +561,7 @@
         <img src="assets/jwon-logo.png" alt="JWON Company" style="width:20px; height:20px;" />
         <span><strong>JWON Company</strong> · <span data-i18n="footer.slogan">Lean tools that do one B2B job cleanly.</span></span>
       </div>
-      <div><span data-i18n="footer.support1">Support &amp; Inquiries via</span> <a href="https://github.com/vmthis0307-boop/jwon-company/issues" style="color: inherit;">GitHub Issues</a> <span data-i18n="footer.support2">· 14-day refund policy (per Freemius terms)</span></div>
+      <div><span data-i18n="footer.support1">Support: Free Core — WordPress.org support forum · Pro — email</span> <span data-i18n="footer.support2">· 14-day refund policy (per Freemius terms)</span></div>
     </div>
     <div class="wrap">
       <p class="footer-note" data-i18n="footer.mor">Payments, tax and invoices are handled by Freemius (Merchant of Record). VAT is added at checkout.</p>
@@ -587,7 +602,7 @@
         "product.ctaPro": "Pro — checkout opening soon",
         "product.ctaFree": "Free Core — coming to WordPress.org",
         "tier1.title": "Free Core",
-        "tier1.small": "forever",
+        "tier1.small": "core plugin",
         "tier1.desc": "Per-account discounts & quote intake form on WordPress.org.",
         "tier1.cta": "Download coming soon",
         "tier2.title": "Pro · 1 Site",
@@ -598,8 +613,8 @@
         "tier3.small": "/ year",
         "tier3.desc": "For agencies and multi-store operators. 14-day refund policy (per Freemius terms).",
         "tier3.cta": "Checkout coming soon",
-        "pricing.note1": "Paid checkout and the free WordPress.org download are not open yet. Questions meanwhile:",
-        "pricing.note2": ".",
+        "pricing.note1": "Paid checkout and the free WordPress.org download are not open yet. Support once released:",
+        "pricing.note2": "Free Core — WordPress.org support forum; Pro — email support.",
         "pricing.vat": "excl. VAT",
         "pricing.mor": "Payments, tax and invoices will be handled by Freemius, our Merchant of Record, once checkout opens. VAT is added at checkout.",
         "compare.label": "Market Comparison",
@@ -612,11 +627,13 @@
         "compare.yes": "Yes",
         "compare.no": "No",
         "compare.yesLite": "Yes (Lite)",
+        "compare.intro": "1st-yr intro",
         "compare.d1": "Per-account discounts + 1-click Quote-to-Order + PDF quotes",
         "compare.d2": "Quote requests & PDFs (no per-account discounts)",
         "compare.d3": "All-in-one wholesale suite",
         "compare.d4": "Full enterprise wholesale suite",
         "compare.d5": "Multi-plugin wholesale bundle",
+        "compare.note": "Sources: vendor pricing pages at webtoffee.com, getwholesalex.com, b2bkingplugin.com and wholesalesuiteplugin.com (checked December 2026). B2BKing and Wholesale Suite figures are first-year introductory prices; renewals are at the regular rate.",
         "about.label": "About JWON Company",
         "about.h2": "Built for clarity, speed, and low maintenance",
         "about.lead": "Every product we ship follows three simple engineering and support rules.",
@@ -625,9 +642,9 @@
         "about.p2h": "Try Free Before Paying",
         "about.p2b": "Core workflows are available free so you can verify compatibility on staging before upgrading to Pro automation.",
         "about.p3h": "14-Day Refund Policy",
-        "about.p3b": "Every paid license includes a 14-day refund window under the Freemius refund policy and direct support through GitHub Issues.",
+        "about.p3b": "Every paid license includes a 14-day refund window under the Freemius refund policy and direct support by email. Free Core support is provided through the WordPress.org support forum.",
         "footer.slogan": "Lean tools that do one B2B job cleanly.",
-        "footer.support1": "Support & Inquiries via",
+        "footer.support1": "Support: Free Core — WordPress.org support forum · Pro — email",
         "footer.support2": "· 14-day refund policy (per Freemius terms)",
         "footer.mor": "Payments, tax and invoices are handled by Freemius (Merchant of Record). VAT is added at checkout."
       },
@@ -661,7 +678,7 @@
         "product.ctaPro": "Pro — 결제 곧 오픈",
         "product.ctaFree": "무료 Core — WordPress.org 출시 준비 중",
         "tier1.title": "무료 Core",
-        "tier1.small": "평생 무료",
+        "tier1.small": "무료 Core 플러그인",
         "tier1.desc": "WordPress.org에서 제공하는 계정별 할인 및 견적 접수 양식.",
         "tier1.cta": "다운로드 준비 중",
         "tier2.title": "Pro · 1사이트",
@@ -672,8 +689,8 @@
         "tier3.small": "/ 년",
         "tier3.desc": "에이전시와 다중 스토어 운영자를 위한 플랜. 14일 환불 정책(Freemius 약관 기준).",
         "tier3.cta": "결제 준비 중",
-        "pricing.note1": "유료 결제와 WordPress.org 무료 다운로드는 아직 열리지 않았습니다. 문의는",
-        "pricing.note2": "로 남겨 주세요.",
+        "pricing.note1": "유료 결제와 WordPress.org 무료 다운로드는 아직 열리지 않았습니다. 출시 후 지원 채널:",
+        "pricing.note2": "무료 Core — WordPress.org 지원 포럼, Pro — 이메일 지원.",
         "pricing.vat": "부가세 별도",
         "pricing.mor": "결제가 열리면 결제·세금·인보이스는 판매 대행사(Merchant of Record)인 Freemius가 처리하며, 부가세는 결제 시 추가됩니다.",
         "compare.label": "시장 비교",
@@ -686,11 +703,13 @@
         "compare.yes": "예",
         "compare.no": "아니요",
         "compare.yesLite": "예(Lite)",
+        "compare.intro": "1년차 도입가",
         "compare.d1": "계정별 할인 + 원클릭 견적–주문 + PDF 견적서",
         "compare.d2": "견적 요청 및 PDF (계정별 할인 미지원)",
         "compare.d3": "올인원 도매 패키지",
         "compare.d4": "엔터프라이즈급 도매 패키지 전체",
         "compare.d5": "여러 플러그인으로 구성된 도매 번들",
+        "compare.note": "출처: webtoffee.com, getwholesalex.com, b2bkingplugin.com, wholesalesuiteplugin.com의 공개 가격 페이지(2026년 12월 확인). B2BKing·Wholesale Suite 금액은 1년차 도입가이며 갱신 시 정가로 전환됩니다.",
         "about.label": "JWON Company 소개",
         "about.h2": "명확함, 속도, 낮은 유지보수 비용을 기준으로 만듭니다",
         "about.lead": "모든 제품은 세 가지 개발·지원 원칙을 따릅니다.",
@@ -699,9 +718,9 @@
         "about.p2h": "먼저 무료로 확인",
         "about.p2b": "핵심 기능은 무료로 제공되므로, Pro 자동화로 업그레이드하기 전에 스테이징 사이트에서 호환성을 확인할 수 있습니다.",
         "about.p3h": "14일 환불 정책",
-        "about.p3b": "모든 유료 라이선스에는 Freemius 환불 정책에 따른 14일 환불 기간과 GitHub Issues를 통한 직접 지원이 포함됩니다.",
+        "about.p3b": "모든 유료 라이선스에는 Freemius 환불 정책에 따른 14일 환불 기간과 이메일 직접 지원이 포함됩니다. 무료 Core 지원은 WordPress.org 지원 포럼에서 제공합니다.",
         "footer.slogan": "B2B 업무 하나를 제대로 해결하는 군더더기 없는 도구.",
-        "footer.support1": "지원 및 문의:",
+        "footer.support1": "지원: 무료 Core — WordPress.org 지원 포럼 · Pro — 이메일",
         "footer.support2": "· 14일 환불 정책(Freemius 약관 기준)",
         "footer.mor": "결제·세금·인보이스는 판매 대행사(Merchant of Record)인 Freemius가 처리하며, 부가세는 결제 시 추가됩니다."
       },
@@ -735,7 +754,7 @@
         "product.ctaPro": "Pro — 決済近日公開",
         "product.ctaFree": "無料Core — WordPress.org公開準備中",
         "tier1.title": "無料Core",
-        "tier1.small": "永続無料",
+        "tier1.small": "無料Coreプラグイン",
         "tier1.desc": "WordPress.orgで提供するアカウント別割引と見積受付フォーム。",
         "tier1.cta": "ダウンロード近日公開",
         "tier2.title": "Pro · 1サイト",
@@ -746,8 +765,8 @@
         "tier3.small": "/ 年",
         "tier3.desc": "代理店・複数店舗の運営者向け。14日間返金ポリシー(Freemius規約に準拠)。",
         "tier3.cta": "決済近日公開",
-        "pricing.note1": "有料決済とWordPress.orgでの無料ダウンロードはまだ公開していません。お問い合わせは",
-        "pricing.note2": "までお願いします。",
+        "pricing.note1": "有料決済とWordPress.orgでの無料ダウンロードはまだ公開していません。公開後のサポート窓口:",
+        "pricing.note2": "無料Core — WordPress.org サポートフォーラム、Pro — メールサポート。",
         "pricing.vat": "税別",
         "pricing.mor": "決済開始後、支払い・税金・請求書はMerchant of Record(Freemius)を通じて処理され、付加価値税は決済時に加算されます。",
         "compare.label": "市場比較",
@@ -760,11 +779,13 @@
         "compare.yes": "対応",
         "compare.no": "非対応",
         "compare.yesLite": "対応(Lite)",
+        "compare.intro": "初年度導入価格",
         "compare.d1": "アカウント別割引 + ワンクリック見積〜受注 + PDF見積書",
         "compare.d2": "見積依頼とPDF(アカウント別割引なし)",
         "compare.d3": "オールインワンの卸売スイート",
         "compare.d4": "エンタープライズ向け卸売スイート一式",
         "compare.d5": "複数プラグイン構成の卸売バンドル",
+        "compare.note": "出典: webtoffee.com、getwholesalex.com、b2bkingplugin.com、wholesalesuiteplugin.com の各社公開価格ページ(2026年12月確認)。B2BKing と Wholesale Suite の金額は初年度の導入価格で、更新時は通常価格になります。",
         "about.label": "JWON Companyについて",
         "about.h2": "明快さ、スピード、低い保守負荷を重視して開発しています",
         "about.lead": "提供するすべての製品は、3つの開発・サポート方針に従っています。",
@@ -773,9 +794,9 @@
         "about.p2h": "まず無料でお試しください",
         "about.p2b": "主要なワークフローは無料でご利用いただけます。Proの自動化へアップグレードする前に、ステージング環境で互換性をご確認いただけます。",
         "about.p3h": "14日間返金ポリシー",
-        "about.p3b": "すべての有料ライセンスには、Freemiusの返金ポリシーに基づく14日間の返金期間と、GitHub Issuesを通じた直接サポートが付きます。",
+        "about.p3b": "すべての有料ライセンスには、Freemiusの返金ポリシーに基づく14日間の返金期間と、メールによる直接サポートが付きます。無料CoreのサポートはWordPress.orgのサポートフォーラムで提供します。",
         "footer.slogan": "B2Bの一つの業務を、確実にこなす無駄のないツール。",
-        "footer.support1": "サポート・お問い合わせ:",
+        "footer.support1": "サポート: 無料Core — WordPress.org サポートフォーラム · Pro — メール",
         "footer.support2": "· 14日間返金ポリシー(Freemius規約に準拠)",
         "footer.mor": "支払い・税金・請求書はMerchant of Record(Freemius)が処理し、付加価値税は決済時に加算されます。"
       },
@@ -809,7 +830,7 @@
         "product.ctaPro": "Pro — pago disponible próximamente",
         "product.ctaFree": "Core gratuito — llegará a WordPress.org",
         "tier1.title": "Core gratuito",
-        "tier1.small": "para siempre",
+        "tier1.small": "complemento Core gratuito",
         "tier1.desc": "Descuentos por cuenta y formulario de solicitud de presupuesto en WordPress.org.",
         "tier1.cta": "Descarga próximamente",
         "tier2.title": "Pro · 1 sitio",
@@ -820,8 +841,8 @@
         "tier3.small": "/ año",
         "tier3.desc": "Para agencias y operadores con varias tiendas. Política de reembolso de 14 días (según los términos de Freemius).",
         "tier3.cta": "Pago próximamente",
-        "pricing.note1": "El pago de los planes y la descarga gratuita de WordPress.org aún no están disponibles. Mientras tanto, puede escribirnos en",
-        "pricing.note2": "y le responderemos.",
+        "pricing.note1": "El pago de los planes y la descarga gratuita de WordPress.org aún no están disponibles. Canales de soporte cuando se publiquen:",
+        "pricing.note2": "Core gratuito — foro de soporte de WordPress.org; Pro — soporte por correo electrónico.",
         "pricing.vat": "sin IVA",
         "pricing.mor": "Los pagos, impuestos y facturas se gestionarán a través de Freemius (Merchant of Record) cuando se abra el pago; el IVA se añade en el momento de la compra.",
         "compare.label": "Comparativa de mercado",
@@ -834,11 +855,13 @@
         "compare.yes": "Sí",
         "compare.no": "No",
         "compare.yesLite": "Sí (Lite)",
+        "compare.intro": "1.er año (intro)",
         "compare.d1": "Descuentos por cuenta + presupuesto a pedido en un clic + presupuestos en PDF",
         "compare.d2": "Solicitudes de presupuesto y PDF (sin descuentos por cuenta)",
         "compare.d3": "Suite mayorista todo en uno",
         "compare.d4": "Suite mayorista empresarial completa",
         "compare.d5": "Paquete mayorista de varios plugins",
+        "compare.note": "Fuentes: páginas de precios oficiales de webtoffee.com, getwholesalex.com, b2bkingplugin.com y wholesalesuiteplugin.com (consulta: diciembre de 2026). Las cifras de B2BKing y Wholesale Suite son precios introductorios del primer año; la renovación se cobra a precio normal.",
         "about.label": "Acerca de JWON Company",
         "about.h2": "Diseñado para la claridad, la rapidez y el bajo mantenimiento",
         "about.lead": "Cada producto que lanzamos sigue tres reglas sencillas de ingeniería y soporte.",
@@ -847,9 +870,9 @@
         "about.p2h": "Pruébelo gratis antes de pagar",
         "about.p2b": "Los flujos principales están disponibles de forma gratuita para que verifique la compatibilidad en su entorno de pruebas antes de pasar a la automatización Pro.",
         "about.p3h": "Política de reembolso de 14 días",
-        "about.p3b": "Toda licencia de pago incluye un plazo de reembolso de 14 días conforme a la política de reembolsos de Freemius y soporte directo a través de GitHub Issues.",
+        "about.p3b": "Toda licencia de pago incluye un plazo de reembolso de 14 días conforme a la política de reembolsos de Freemius y soporte directo por correo electrónico. El soporte del Core gratuito se ofrece en el foro de soporte de WordPress.org.",
         "footer.slogan": "Herramientas ágiles que resuelven una tarea B2B con precisión.",
-        "footer.support1": "Soporte y consultas:",
+        "footer.support1": "Soporte: Core gratuito — foro de soporte de WordPress.org · Pro — correo electrónico",
         "footer.support2": "· Política de reembolso de 14 días (según términos de Freemius)",
         "footer.mor": "Los pagos, impuestos y facturas son gestionados por Freemius (Merchant of Record); el IVA se añade en el momento de la compra."
       },
@@ -883,19 +906,19 @@
         "product.ctaPro": "Pro — Checkout in Kürze",
         "product.ctaFree": "Kostenloser Core — kommt zu WordPress.org",
         "tier1.title": "Kostenloser Core",
-        "tier1.small": "dauerhaft",
+        "tier1.small": "kostenloses Core-Plugin",
         "tier1.desc": "Kontoindividuelle Rabatte und Angebotsformular auf WordPress.org.",
         "tier1.cta": "Download in Kürze",
         "tier2.title": "Pro · 1 Website",
         "tier2.small": "/ Jahr",
-        "tier2.desc": "Angebot zu Auftrag in einem Klick, PDF-Angebote, Status- und Fristenverwaltung. 14 Tage Rückgabe (gemäß Freemius-Bedingungen).",
+        "tier2.desc": "Angebot zu Auftrag in einem Klick, PDF-Angebote, Status- und Fristenverwaltung. 14 Tage Rückerstattung (gemäß Freemius-Bedingungen).",
         "tier2.cta": "Checkout in Kürze",
         "tier3.title": "Pro · 5 Websites",
         "tier3.small": "/ Jahr",
-        "tier3.desc": "Für Agenturen und Betreiber mehrerer Shops. 14 Tage Rückgabe (gemäß Freemius-Bedingungen).",
+        "tier3.desc": "Für Agenturen und Betreiber mehrerer Shops. 14 Tage Rückerstattung (gemäß Freemius-Bedingungen).",
         "tier3.cta": "Checkout in Kürze",
-        "pricing.note1": "Der kostenpflichtige Checkout und der kostenlose Download bei WordPress.org sind noch nicht verfügbar. Fragen richten Sie bis dahin gern an",
-        "pricing.note2": ".",
+        "pricing.note1": "Der kostenpflichtige Checkout und der kostenlose Download bei WordPress.org sind noch nicht verfügbar. Support nach Veröffentlichung:",
+        "pricing.note2": "Kostenloser Core — Support-Forum von WordPress.org; Pro — Support per E-Mail.",
         "pricing.vat": "zzgl. MwSt.",
         "pricing.mor": "Zahlung, Steuern und Rechnungen werden nach Eröffnung des Checkouts über Freemius (Merchant of Record) abgewickelt; die Umsatzsteuer wird beim Checkout hinzugefügt.",
         "compare.label": "Marktvergleich",
@@ -908,11 +931,13 @@
         "compare.yes": "Ja",
         "compare.no": "Nein",
         "compare.yesLite": "Ja (Lite)",
+        "compare.intro": "1. Jahr (Einstieg)",
         "compare.d1": "Kontoindividuelle Rabatte + Angebot zu Auftrag in einem Klick + PDF-Angebote",
         "compare.d2": "Angebotsanfragen und PDFs (keine kontoindividuellen Rabatte)",
         "compare.d3": "All-in-One-Großhandels-Suite",
         "compare.d4": "Vollständige Enterprise-Großhandels-Suite",
         "compare.d5": "Großhandels-Bundle aus mehreren Plugins",
+        "compare.note": "Quellen: öffentliche Preisseiten von webtoffee.com, getwholesalex.com, b2bkingplugin.com und wholesalesuiteplugin.com (geprüft im Dezember 2026). Die Beträge für B2BKing und Wholesale Suite sind Einführungspreise für das erste Jahr; bei Verlängerung gilt der reguläre Preis.",
         "about.label": "Über JWON Company",
         "about.h2": "Entwickelt für Klarheit, Geschwindigkeit und geringen Wartungsaufwand",
         "about.lead": "Jedes unserer Produkte folgt drei einfachen Regeln für Entwicklung und Support.",
@@ -920,11 +945,11 @@
         "about.p1b": "Wir setzen bewusst nicht auf überladene All-in-One-Dashboards. Jedes Plugin und jedes Werkzeug löst einen klaren operativen Engpass, ohne Ihren Shop auszubremsen.",
         "about.p2h": "Erst kostenlos testen",
         "about.p2b": "Die Kernabläufe sind kostenlos verfügbar, damit Sie die Kompatibilität in einer Staging-Umgebung prüfen können, bevor Sie auf die Pro-Automatisierung umsteigen.",
-        "about.p3h": "14 Tage Rückgaberecht",
-        "about.p3b": "Jede kostenpflichtige Lizenz umfasst eine Rückgabefrist von 14 Tagen gemäß der Freemius-Rückgaberichtlinie sowie direkten Support über GitHub Issues.",
+        "about.p3h": "14-tägige Rückerstattung",
+        "about.p3b": "Jede kostenpflichtige Lizenz umfasst eine 14-tägige Rückerstattungsfrist gemäß der Freemius-Rückerstattungsrichtlinie sowie direkten Support per E-Mail. Der Support für den kostenlosen Core erfolgt über das Support-Forum von WordPress.org.",
         "footer.slogan": "Schlanke Werkzeuge, die eine B2B-Aufgabe sauber erledigen.",
-        "footer.support1": "Support und Anfragen über",
-        "footer.support2": "· 14 Tage Rückgabe (gemäß Freemius-Bedingungen)",
+        "footer.support1": "Support: Kostenloser Core — Support-Forum von WordPress.org · Pro — E-Mail",
+        "footer.support2": "· 14 Tage Rückerstattung (gemäß Freemius-Bedingungen)",
         "footer.mor": "Zahlung, Steuern und Rechnungen werden über Freemius (Merchant of Record) abgewickelt; die Umsatzsteuer wird beim Checkout hinzugefügt."
       }
     };
