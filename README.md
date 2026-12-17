@@ -6,7 +6,7 @@ Static site for **JWON Company**, publisher of AccountQuote for WooCommerce.
 - Pages: `index.html` (company home, 5-language switcher), `accountquote.html` (AccountQuote product page, same 5-language switcher), `guides.html` (English SEO/AEO hub: three guides, three comparisons, FAQ with `TechArticle` + `FAQPage` JSON-LD)
 - Languages: English, 한국어, 日本語, Español, Deutsch — detected from the browser, switchable with the header 🌐 selector, and remembered in `localStorage` (`jwon-lang`); `?lang=ko` (and so on) forces one for a link.
 - Built with plain HTML and CSS (no build step).
-- Images: the pages load small WebP derivatives (`assets/jwon-logo-128.webp`, `assets/accountquote-icon-256.webp`) through `<picture>` with a PNG fallback of the same size; the full-size PNGs (`jwon-logo.png`, `accountquote-icon.png`, `hero-banner.png`) stay for `og:image`, JSON-LD and the brand kit. Regenerate the derivatives with `python3 tools/make_site_image_derivatives.py` when an original changes.
+- Images: the pages load small WebP derivatives (`assets/jwon-logo-128.webp`, `assets/accountquote-icon-256.webp`) through `<picture>` with a PNG fallback of the same size; the full-size PNGs (`jwon-logo.png`, `accountquote-icon.png`) stay for JSON-LD and the brand kit. Social sharing uses `assets/og-banner-1200x630.png` (1200×630, 1.91:1) on all three pages; it is built from `assets/hero-banner.png` (1536×1024, kept unchanged). Regenerate the derivatives with `python3 tools/make_site_image_derivatives.py` when an original changes.
 - Hosted on GitHub Pages from the `main` branch root (`.nojekyll` disables Jekyll processing).
 
 ## Editing
