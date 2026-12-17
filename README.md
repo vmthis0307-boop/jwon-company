@@ -3,14 +3,14 @@
 Static site for **JWON Company**, publisher of AccountQuote for WooCommerce.
 
 - Live: https://vmthis0307-boop.github.io/jwon-company/
-- Pages: `index.html` (company home, 5-language switcher), `accountquote.html` (AccountQuote product page, same 5-language switcher)
+- Pages: `index.html` (company home, 5-language switcher), `accountquote.html` (AccountQuote product page, same 5-language switcher), `guides.html` (English SEO/AEO hub: three guides, three comparisons, FAQ with `TechArticle` + `FAQPage` JSON-LD)
 - Languages: English, 한국어, 日本語, Español, Deutsch — detected from the browser, switchable with the header 🌐 selector, and remembered in `localStorage` (`jwon-lang`); `?lang=ko` (and so on) forces one for a link.
 - Built with plain HTML and CSS (no build step).
 - Hosted on GitHub Pages from the `main` branch root (`.nojekyll` disables Jekyll processing).
 
 ## Editing
 
-Edit `index.html` or `accountquote.html` directly and push to `main`; the live page updates within about a minute. Both pages carry their copy in an inline `I18N` dictionary (one block per language, same keys), so a wording change has to be made in all five languages and in the markup default (English) together — `tools/validate_product_page.py` and `tools/validate_site.py` fail when they drift apart.
+Edit `index.html`, `accountquote.html` or `guides.html` directly and push to `main`; the live page updates within about a minute. Both pages carry their copy in an inline `I18N` dictionary (one block per language, same keys), so a wording change has to be made in all five languages and in the markup default (English) together — `tools/validate_product_page.py` and `tools/validate_site.py` fail when they drift apart.
 
 ## Status notes
 
