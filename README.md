@@ -14,6 +14,7 @@ Edit `index.html`, `accountquote.html` or `guides.html` directly and push to `ma
 
 ## Status notes
 
-- Pricing, free-core download, and checkout buttons are intentionally non-linked "coming soon" labels until the WordPress.org listing and the paid checkout are live.
-- Support: Free Core — WordPress.org support forum; Pro — email support. Refund terms are shown at Freemius checkout. This repository's Issues are not a support channel.
+- Pricing, free-core download, and checkout buttons are intentionally non-linked pre-launch labels until the WordPress.org listing and the paid checkout are live.
+- Pro prices ($49/yr 1 site, $99/yr 5 sites, excl. VAT) are planned pre-launch pricing, not a live offer. They become final only once the Freemius store is set up and checkout is approved; sale starts from that point. Refund terms will be shown at Freemius checkout after the store opens.
+- Support: Free Core — WordPress.org support forum; Pro — email support. This repository's Issues are not a support channel.
 - The "Market Comparison" table reflects public 1-site annual list prices as of December 2026; re-check before updating.

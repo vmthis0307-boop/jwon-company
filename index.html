@@ -54,7 +54,7 @@
         "name": "Pro · 1 Site",
         "price": "49",
         "priceCurrency": "USD",
-        "description": "Annual Pro license for 1 site, excl. VAT. Payments, tax and invoices are handled by Freemius (Merchant of Record) once checkout opens.",
+        "description": "Planned annual Pro license for 1 site, excl. VAT; the price is final only after the Freemius store setup and checkout approval are complete. Payments, tax and invoices will be handled by Freemius (Merchant of Record) once checkout opens.",
         "priceSpecification": {
           "@type": "UnitPriceSpecification",
           "price": "49",
@@ -69,7 +69,7 @@
         "name": "Pro · 5 Sites",
         "price": "99",
         "priceCurrency": "USD",
-        "description": "Annual Pro license for 5 sites, excl. VAT. Payments, tax and invoices are handled by Freemius (Merchant of Record) once checkout opens.",
+        "description": "Planned annual Pro license for 5 sites, excl. VAT; the price is final only after the Freemius store setup and checkout approval are complete. Payments, tax and invoices will be handled by Freemius (Merchant of Record) once checkout opens.",
         "priceSpecification": {
           "@type": "UnitPriceSpecification",
           "price": "99",
@@ -363,6 +363,18 @@
       margin-top: 2px;
       letter-spacing: 0;
     }
+    .tier-flag {
+      display: inline-block;
+      margin: 2px 0 8px;
+      padding: 3px 8px;
+      border: 1px solid #fde68a;
+      border-radius: 5px;
+      background: #fffbeb;
+      font-size: 11.5px;
+      font-weight: 600;
+      line-height: 1.4;
+      color: #92400e;
+    }
     .pricing-mor {
       font-size: 12px;
       line-height: 1.55;
@@ -524,7 +536,7 @@
           </ul>
           <div class="hero-actions">
             <a class="btn btn-outline" href="accountquote.html" data-i18n="product.ctaPage">Full product page</a>
-            <span class="btn btn-disabled" aria-disabled="true" data-i18n="product.ctaPro">Pro — checkout opening soon</span>
+            <span class="btn btn-disabled" aria-disabled="true" data-i18n="product.ctaPro">Pro — planned release, not on sale</span>
             <span class="btn btn-disabled" aria-disabled="true" data-i18n="product.ctaFree">Free Core — coming to WordPress.org</span>
           </div>
         </div>
@@ -539,20 +551,22 @@
           <div class="tier">
             <div class="tier-title" data-i18n="tier2.title">Pro · 1 Site</div>
             <div class="tier-price">$49 <small data-i18n="tier2.small">/ year</small><small class="vat" data-i18n="pricing.vat">excl. VAT</small></div>
-            <p class="tier-desc" data-i18n="tier2.desc">Accepted/expired quote statuses &amp; expiry date workflow, 1-click Quote-to-Order, PDF quotes, per-account fixed pricing, CSV export. Refund terms shown at Freemius checkout.</p>
-            <span class="btn btn-disabled" style="width:100%; text-align:center;" aria-disabled="true" data-i18n="tier2.cta">Checkout coming soon</span>
+            <div class="tier-flag" data-i18n="tier.planned">Planned price · not on sale yet</div>
+            <p class="tier-desc" data-i18n="tier2.desc">Accepted/expired quote statuses &amp; expiry date workflow, 1-click Quote-to-Order, PDF quotes, per-account fixed pricing, CSV export. Planned pricing — final once Freemius store setup and checkout approval are complete; refund terms will be shown at Freemius checkout after the store opens.</p>
+            <span class="btn btn-disabled" style="width:100%; text-align:center;" aria-disabled="true" data-i18n="tier2.cta">Not on sale · Freemius checkout approval pending</span>
           </div>
           <div class="tier">
             <div class="tier-title" data-i18n="tier3.title">Pro · 5 Sites</div>
             <div class="tier-price">$99 <small data-i18n="tier3.small">/ year</small><small class="vat" data-i18n="pricing.vat">excl. VAT</small></div>
-            <p class="tier-desc" data-i18n="tier3.desc">For agencies and multi-store operators. Refund terms shown at Freemius checkout.</p>
-            <span class="btn btn-disabled" style="width:100%; text-align:center;" aria-disabled="true" data-i18n="tier3.cta">Checkout coming soon</span>
+            <div class="tier-flag" data-i18n="tier.planned">Planned price · not on sale yet</div>
+            <p class="tier-desc" data-i18n="tier3.desc">For agencies and multi-store operators. Planned pricing — final once Freemius store setup and checkout approval are complete; refund terms will be shown at Freemius checkout after the store opens.</p>
+            <span class="btn btn-disabled" style="width:100%; text-align:center;" aria-disabled="true" data-i18n="tier3.cta">Not on sale · Freemius checkout approval pending</span>
           </div>
           <p class="tier-desc" style="margin-top:16px;">
-            <span data-i18n="pricing.note1">Paid checkout and the free WordPress.org download are not open yet. Support once released:</span>
+            <span data-i18n="pricing.note1">Not on sale yet. Paid checkout opens only after the Freemius store is set up and checkout is approved; the free WordPress.org download opens after WordPress.org approval. Support once released:</span>
             <span data-i18n="pricing.note2">Free Core — WordPress.org support forum; Pro — email support.</span>
           </p>
-          <p class="pricing-mor" data-i18n="pricing.mor">Payments, tax and invoices will be handled by Freemius, our Merchant of Record, once checkout opens. VAT is added at checkout.</p>
+          <p class="pricing-mor" data-i18n="pricing.mor">Payments, tax and invoices will be handled by Freemius, our Merchant of Record, once the store is set up and checkout is approved. Refund terms will be shown at Freemius checkout from that point. VAT is added at checkout.</p>
         </div>
       </div>
     </div>
@@ -562,7 +576,7 @@
     <div class="wrap">
       <div class="section-label" data-i18n="compare.label">Market Comparison</div>
       <h2 data-i18n="compare.h2">Honest pricing vs. WooCommerce B2B alternatives</h2>
-      <p class="lead" data-i18n="compare.lead">Public 1-site annual prices in USD, excl. tax, as of December 2026.</p>
+      <p class="lead" data-i18n="compare.lead">Public 1-site annual prices in USD, excl. tax, as of December 2026. AccountQuote's $49 is planned pre-launch pricing, not a live offer.</p>
       <div class="table-scroll">
         <table>
           <thead>
@@ -576,7 +590,7 @@
           <tbody>
             <tr class="ours">
               <td>AccountQuote Pro</td>
-              <td>$49 <small class="vat-inline" data-i18n="pricing.vat">excl. VAT</small></td>
+              <td>$49 <small class="vat-inline" data-i18n="compare.p1small">planned, excl. VAT</small></td>
               <td data-i18n="compare.yes">Yes</td>
               <td data-i18n="compare.d1">Per-account discounts &amp; fixed pricing + 1-click Quote-to-Order + PDF quotes + CSV export</td>
             </tr>
@@ -639,10 +653,10 @@
         <img src="assets/jwon-logo.png" alt="JWON Company" style="width:20px; height:20px;" />
         <span><strong>JWON Company</strong> · <span data-i18n="footer.slogan">Lean tools that do one B2B job cleanly.</span></span>
       </div>
-      <div><span data-i18n="footer.support1">Support: Free Core — WordPress.org support forum · Pro — email</span> <span data-i18n="footer.support2">· Refund terms shown at Freemius checkout</span></div>
+      <div><span data-i18n="footer.support1">Support: Free Core — WordPress.org support forum · Pro — email</span> <span data-i18n="footer.support2">· Refund terms will be shown at Freemius checkout after the store opens</span></div>
     </div>
     <div class="wrap">
-      <p class="footer-note" data-i18n="footer.mor">Payments, tax and invoices are handled by Freemius (Merchant of Record). VAT is added at checkout.</p>
+      <p class="footer-note" data-i18n="footer.mor">Payments, tax and invoices will be handled by Freemius (Merchant of Record) once the store opens. VAT is added at checkout.</p>
       <p class="footer-note"><a href="accountquote.html" data-i18n="footer.linkProduct">AccountQuote</a> · <a href="guides.html" data-i18n="footer.linkGuides">Guides &amp; comparisons</a></p>
     </div>
   </footer>
@@ -679,7 +693,7 @@
         "feature3.b": "Export the quote as a clean PDF for the buyer.",
         "feature4.t": "Non-Destructive:",
         "feature4.b": "Upgrade from Free to Pro without moving database tables or losing existing quotes.",
-        "product.ctaPro": "Pro — checkout opening soon",
+        "product.ctaPro": "Pro — planned release, not on sale",
         "product.ctaFree": "Free Core — coming to WordPress.org",
         "product.ctaPage": "Full product page",
         "tier1.title": "Free Core",
@@ -688,19 +702,20 @@
         "tier1.cta": "Download coming soon",
         "tier2.title": "Pro · 1 Site",
         "tier2.small": "/ year",
-        "tier2.desc": "Accepted/expired quote statuses & expiry date workflow, 1-click Quote-to-Order, PDF quotes, per-account fixed pricing, CSV export. Refund terms shown at Freemius checkout.",
-        "tier2.cta": "Checkout coming soon",
+        "tier2.desc": "Accepted/expired quote statuses & expiry date workflow, 1-click Quote-to-Order, PDF quotes, per-account fixed pricing, CSV export. Planned pricing — final once Freemius store setup and checkout approval are complete; refund terms will be shown at Freemius checkout after the store opens.",
+        "tier2.cta": "Not on sale · Freemius checkout approval pending",
         "tier3.title": "Pro · 5 Sites",
         "tier3.small": "/ year",
-        "tier3.desc": "For agencies and multi-store operators. Refund terms shown at Freemius checkout.",
-        "tier3.cta": "Checkout coming soon",
-        "pricing.note1": "Paid checkout and the free WordPress.org download are not open yet. Support once released:",
+        "tier3.desc": "For agencies and multi-store operators. Planned pricing — final once Freemius store setup and checkout approval are complete; refund terms will be shown at Freemius checkout after the store opens.",
+        "tier3.cta": "Not on sale · Freemius checkout approval pending",
+        "tier.planned": "Planned price · not on sale yet",
+        "pricing.note1": "Not on sale yet. Paid checkout opens only after the Freemius store is set up and checkout is approved; the free WordPress.org download opens after WordPress.org approval. Support once released:",
         "pricing.note2": "Free Core — WordPress.org support forum; Pro — email support.",
         "pricing.vat": "excl. VAT",
-        "pricing.mor": "Payments, tax and invoices will be handled by Freemius, our Merchant of Record, once checkout opens. VAT is added at checkout.",
+        "pricing.mor": "Payments, tax and invoices will be handled by Freemius, our Merchant of Record, once the store is set up and checkout is approved. Refund terms will be shown at Freemius checkout from that point. VAT is added at checkout.",
         "compare.label": "Market Comparison",
         "compare.h2": "Honest pricing vs. WooCommerce B2B alternatives",
-        "compare.lead": "Public 1-site annual prices in USD, excl. tax, as of December 2026.",
+        "compare.lead": "Public 1-site annual prices in USD, excl. tax, as of December 2026. AccountQuote's $49 is planned pre-launch pricing, not a live offer.",
         "compare.th1": "Plugin",
         "compare.th2": "1-Site / Year",
         "compare.th3": "Free Core",
@@ -709,6 +724,7 @@
         "compare.no": "No",
         "compare.yesLite": "Yes (Lite)",
         "compare.intro": "1st-yr intro",
+        "compare.p1small": "planned, excl. VAT",
         "compare.d1": "Per-account discounts & fixed pricing + 1-click Quote-to-Order + PDF quotes + CSV export",
         "compare.d2": "Quote requests & PDFs (no per-account discounts)",
         "compare.d3": "All-in-one wholesale suite",
@@ -726,8 +742,8 @@
         "about.p3b": "Refund eligibility and terms are handled by Freemius (Merchant of Record) and shown clearly at checkout before you purchase. Have a compatibility issue? Email support is included with every active Pro license.",
         "footer.slogan": "Lean tools that do one B2B job cleanly.",
         "footer.support1": "Support: Free Core — WordPress.org support forum · Pro — email",
-        "footer.support2": "· Refund terms shown at Freemius checkout",
-        "footer.mor": "Payments, tax and invoices are handled by Freemius (Merchant of Record). VAT is added at checkout.",
+        "footer.support2": "· Refund terms will be shown at Freemius checkout after the store opens",
+        "footer.mor": "Payments, tax and invoices will be handled by Freemius (Merchant of Record) once the store opens. VAT is added at checkout.",
         "footer.linkProduct": "AccountQuote",
         "footer.linkGuides": "Guides & comparisons"
       },
@@ -759,7 +775,7 @@
         "feature3.b": "견적을 고객에게 보낼 수 있는 PDF로 내보냅니다.",
         "feature4.t": "기존 데이터 그대로:",
         "feature4.b": "데이터베이스 테이블을 옮기지 않고 기존 견적을 그대로 둔 채 무료에서 Pro로 업그레이드합니다.",
-        "product.ctaPro": "Pro — 결제 곧 오픈",
+        "product.ctaPro": "Pro — 판매 전 계획 버전",
         "product.ctaFree": "무료 Core — WordPress.org 출시 준비 중",
         "product.ctaPage": "제품 상세 페이지",
         "tier1.title": "무료 Core",
@@ -768,19 +784,20 @@
         "tier1.cta": "다운로드 준비 중",
         "tier2.title": "Pro · 1사이트",
         "tier2.small": "/ 년",
-        "tier2.desc": "승인·만료 견적 상태 및 만료일 워크플로, 원클릭 견적–주문 전환, PDF 견적서, 계정별 고정가, CSV 내보내기. 결제 시 Freemius 환불 약관 안내.",
-        "tier2.cta": "결제 준비 중",
+        "tier2.desc": "승인·만료 견적 상태 및 만료일 워크플로, 원클릭 견적–주문 전환, PDF 견적서, 계정별 고정가, CSV 내보내기. 판매 전 계획 가격이며 Freemius 스토어 개설·체크아웃 승인 후 최종 확정됩니다. 환불 약관은 판매 개시 후 Freemius 결제 화면에 안내됩니다.",
+        "tier2.cta": "판매 전 · Freemius 체크아웃 승인 대기",
         "tier3.title": "Pro · 5사이트",
         "tier3.small": "/ 년",
-        "tier3.desc": "에이전시와 다중 스토어 운영자를 위한 플랜. 결제 시 Freemius 환불 약관 안내.",
-        "tier3.cta": "결제 준비 중",
-        "pricing.note1": "유료 결제와 WordPress.org 무료 다운로드는 아직 열리지 않았습니다. 출시 후 지원 채널:",
+        "tier3.desc": "에이전시와 다중 스토어 운영자를 위한 플랜. 판매 전 계획 가격이며 Freemius 스토어 개설·체크아웃 승인 후 최종 확정됩니다. 환불 약관은 판매 개시 후 Freemius 결제 화면에 안내됩니다.",
+        "tier3.cta": "판매 전 · Freemius 체크아웃 승인 대기",
+        "tier.planned": "판매 전 계획 가격 · 아직 판매하지 않음",
+        "pricing.note1": "아직 판매 전입니다. 유료 결제는 Freemius 스토어가 개설되고 체크아웃이 승인된 뒤에만 열리며, WordPress.org 무료 다운로드는 WordPress.org 심사 승인 후에 열립니다. 출시 후 지원 채널:",
         "pricing.note2": "무료 Core — WordPress.org 지원 포럼, Pro — 이메일 지원.",
         "pricing.vat": "부가세 별도",
-        "pricing.mor": "결제가 열리면 결제·세금·인보이스는 판매 대행사(Merchant of Record)인 Freemius가 처리하며, 부가세는 결제 시 추가됩니다.",
+        "pricing.mor": "Freemius 스토어가 개설되고 체크아웃이 승인되면 결제·세금·인보이스는 판매 대행사(Merchant of Record)인 Freemius가 처리하며, 그때부터 환불 약관이 Freemius 결제 화면에 안내됩니다. 부가세는 결제 시 추가됩니다.",
         "compare.label": "시장 비교",
         "compare.h2": "솔직한 가격, WooCommerce B2B 대안과 비교",
-        "compare.lead": "2026년 12월 기준, 공개된 1사이트 연간 가격(미국 달러, 부가세 별도).",
+        "compare.lead": "2026년 12월 기준, 공개된 1사이트 연간 가격(미국 달러, 부가세 별도). AccountQuote의 $49는 출시 전 계획 가격이며 현재 판매가가 아닙니다.",
         "compare.th1": "플러그인",
         "compare.th2": "1사이트 / 연",
         "compare.th3": "무료 Core",
@@ -789,6 +806,7 @@
         "compare.no": "아니요",
         "compare.yesLite": "예(Lite)",
         "compare.intro": "1년차 도입가",
+        "compare.p1small": "판매 전 계획 가격, 부가세 별도",
         "compare.d1": "계정별 할인·고정가 + 원클릭 견적–주문 + PDF 견적서 + CSV 내보내기",
         "compare.d2": "견적 요청 및 PDF (계정별 할인 미지원)",
         "compare.d3": "올인원 도매 패키지",
@@ -806,8 +824,8 @@
         "about.p3b": "환불 가능 여부와 조건은 Freemius(Merchant of Record)가 처리하며, 구매 전 결제 화면에서 명확히 안내됩니다. 호환성 문제가 있으신가요? 활성 Pro 라이선스에는 이메일 지원이 포함됩니다.",
         "footer.slogan": "B2B 업무 하나를 제대로 해결하는 군더더기 없는 도구.",
         "footer.support1": "지원: 무료 Core — WordPress.org 지원 포럼 · Pro — 이메일",
-        "footer.support2": "· 결제 시 Freemius 환불 약관 안내",
-        "footer.mor": "결제·세금·인보이스는 판매 대행사(Merchant of Record)인 Freemius가 처리하며, 부가세는 결제 시 추가됩니다.",
+        "footer.support2": "· 환불 약관은 판매 개시 후 Freemius 결제 화면에 안내",
+        "footer.mor": "결제·세금·인보이스는 Freemius 스토어가 개설되면 판매 대행사(Merchant of Record)인 Freemius가 처리하며, 부가세는 결제 시 추가됩니다.",
         "footer.linkProduct": "AccountQuote",
         "footer.linkGuides": "가이드 및 비교"
       },
@@ -839,7 +857,7 @@
         "feature3.b": "見積を顧客に送れるPDFとして出力します。",
         "feature4.t": "既存データを保持:",
         "feature4.b": "データベースのテーブルを移さず、既存の見積もそのままに無料版からProへアップグレードできます。",
-        "product.ctaPro": "Pro — 決済近日公開",
+        "product.ctaPro": "Pro — 販売前の計画版",
         "product.ctaFree": "無料Core — WordPress.org公開準備中",
         "product.ctaPage": "製品詳細ページ",
         "tier1.title": "無料Core",
@@ -848,19 +866,20 @@
         "tier1.cta": "ダウンロード近日公開",
         "tier2.title": "Pro · 1サイト",
         "tier2.small": "/ 年",
-        "tier2.desc": "承認・期限切れの見積ステータスと有効期限ワークフロー、ワンクリック見積〜受注、PDF見積書、アカウント別固定価格、CSVエクスポート。購入手続き時にFreemiusの返金規約を表示。",
-        "tier2.cta": "決済近日公開",
+        "tier2.desc": "承認・期限切れの見積ステータスと有効期限ワークフロー、ワンクリック見積〜受注、PDF見積書、アカウント別固定価格、CSVエクスポート。販売前の計画価格で、Freemiusストア開設・チェックアウト承認後に確定します。返金規約は販売開始後、Freemiusの購入手続き画面に表示されます。",
+        "tier2.cta": "販売前 · Freemiusチェックアウト承認待ち",
         "tier3.title": "Pro · 5サイト",
         "tier3.small": "/ 年",
-        "tier3.desc": "代理店・複数店舗の運営者向け。購入手続き時にFreemiusの返金規約を表示。",
-        "tier3.cta": "決済近日公開",
-        "pricing.note1": "有料決済とWordPress.orgでの無料ダウンロードはまだ公開していません。公開後のサポート窓口:",
+        "tier3.desc": "代理店・複数店舗の運営者向け。販売前の計画価格で、Freemiusストア開設・チェックアウト承認後に確定します。返金規約は販売開始後、Freemiusの購入手続き画面に表示されます。",
+        "tier3.cta": "販売前 · Freemiusチェックアウト承認待ち",
+        "tier.planned": "販売前の計画価格 · 現在は販売前",
+        "pricing.note1": "現在は販売前です。有料決済はFreemiusストアの開設とチェックアウト承認後にのみ公開され、WordPress.orgでの無料ダウンロードはWordPress.orgの審査承認後に公開されます。公開後のサポート窓口:",
         "pricing.note2": "無料Core — WordPress.org サポートフォーラム、Pro — メールサポート。",
         "pricing.vat": "税別",
-        "pricing.mor": "決済開始後、支払い・税金・請求書はMerchant of Record(Freemius)を通じて処理され、付加価値税は決済時に加算されます。",
+        "pricing.mor": "Freemiusストアが開設されチェックアウトが承認されると、支払い・税金・請求書はMerchant of Record(Freemius)を通じて処理され、その時点から返金規約がFreemiusの購入手続き画面に表示されます。付加価値税は決済時に加算されます。",
         "compare.label": "市場比較",
         "compare.h2": "WooCommerceのB2B代替製品との、正直な価格比較",
-        "compare.lead": "2026年12月時点で公開されている1サイトあたりの年間価格(米ドル・税別)。",
+        "compare.lead": "2026年12月時点で公開されている1サイトあたりの年間価格(米ドル・税別)。AccountQuoteの$49は販売前の計画価格であり、現在の販売価格ではありません。",
         "compare.th1": "プラグイン",
         "compare.th2": "1サイト / 年",
         "compare.th3": "無料Core",
@@ -869,6 +888,7 @@
         "compare.no": "非対応",
         "compare.yesLite": "対応(Lite)",
         "compare.intro": "初年度導入価格",
+        "compare.p1small": "販売前の計画価格・税別",
         "compare.d1": "アカウント別割引・固定価格 + ワンクリック見積〜受注 + PDF見積書 + CSVエクスポート",
         "compare.d2": "見積依頼とPDF(アカウント別割引なし)",
         "compare.d3": "オールインワンの卸売スイート",
@@ -886,8 +906,8 @@
         "about.p3b": "返金の可否と条件はFreemius(Merchant of Record)が処理し、購入前の購入手続き画面で明確に案内されます。互換性の問題がある場合は、有効なProライセンスに含まれるメールサポートをご利用いただけます。",
         "footer.slogan": "B2Bの一つの業務を、確実にこなす無駄のないツール。",
         "footer.support1": "サポート: 無料Core — WordPress.org サポートフォーラム · Pro — メール",
-        "footer.support2": "· 購入手続き時にFreemiusの返金規約を表示",
-        "footer.mor": "支払い・税金・請求書はMerchant of Record(Freemius)が処理し、付加価値税は決済時に加算されます。",
+        "footer.support2": "· 返金規約は販売開始後、Freemiusの購入手続き画面に表示",
+        "footer.mor": "支払い・税金・請求書はFreemiusストアの開設後にMerchant of Record(Freemius)が処理し、付加価値税は決済時に加算されます。",
         "footer.linkProduct": "AccountQuote",
         "footer.linkGuides": "ガイドと比較"
       },
@@ -919,7 +939,7 @@
         "feature3.b": "Exporte el presupuesto como un PDF que puede enviar al cliente.",
         "feature4.t": "Sin cambios destructivos:",
         "feature4.b": "Pase del plan gratuito al Pro sin mover tablas de la base de datos ni perder los presupuestos existentes.",
-        "product.ctaPro": "Pro — pago disponible próximamente",
+        "product.ctaPro": "Pro — versión planificada, no a la venta",
         "product.ctaFree": "Core gratuito — llegará a WordPress.org",
         "product.ctaPage": "Página del producto",
         "tier1.title": "Core gratuito",
@@ -928,19 +948,20 @@
         "tier1.cta": "Descarga próximamente",
         "tier2.title": "Pro · 1 sitio",
         "tier2.small": "/ año",
-        "tier2.desc": "Estados de presupuesto aceptado/caducado y flujo de fecha de caducidad, presupuesto a pedido en un clic, presupuestos en PDF, precios fijos por cuenta y exportación de CSV. Condiciones de reembolso mostradas al pagar en Freemius.",
-        "tier2.cta": "Pago próximamente",
+        "tier2.desc": "Estados de presupuesto aceptado/caducado y flujo de fecha de caducidad, presupuesto a pedido en un clic, presupuestos en PDF, precios fijos por cuenta y exportación de CSV. Precio planificado: se confirma tras configurar la tienda de Freemius y aprobar el pago; las condiciones de reembolso se mostrarán al pagar en Freemius cuando la tienda abra.",
+        "tier2.cta": "No a la venta · aprobación del pago de Freemius pendiente",
         "tier3.title": "Pro · 5 sitios",
         "tier3.small": "/ año",
-        "tier3.desc": "Para agencias y operadores con varias tiendas. Condiciones de reembolso mostradas al pagar en Freemius.",
-        "tier3.cta": "Pago próximamente",
-        "pricing.note1": "El pago de los planes y la descarga gratuita de WordPress.org aún no están disponibles. Canales de soporte cuando se publiquen:",
+        "tier3.desc": "Para agencias y operadores con varias tiendas. Precio planificado: se confirma tras configurar la tienda de Freemius y aprobar el pago; las condiciones de reembolso se mostrarán al pagar en Freemius cuando la tienda abra.",
+        "tier3.cta": "No a la venta · aprobación del pago de Freemius pendiente",
+        "tier.planned": "Precio planificado · aún no a la venta",
+        "pricing.note1": "Aún no está a la venta. El pago de los planes solo se abre después de configurar la tienda de Freemius y aprobar el pago; la descarga gratuita de WordPress.org se abre tras la aprobación de WordPress.org. Canales de soporte cuando se publiquen:",
         "pricing.note2": "Core gratuito — foro de soporte de WordPress.org; Pro — soporte por correo electrónico.",
         "pricing.vat": "sin IVA",
-        "pricing.mor": "Los pagos, impuestos y facturas se gestionarán a través de Freemius (Merchant of Record) cuando se abra el pago; el IVA se añade en el momento de la compra.",
+        "pricing.mor": "Una vez configurada la tienda y aprobado el pago, los pagos, impuestos y facturas se gestionarán a través de Freemius (Merchant of Record) y desde entonces las condiciones de reembolso se mostrarán al pagar en Freemius; el IVA se añade en el momento de la compra.",
         "compare.label": "Comparativa de mercado",
         "compare.h2": "Precios transparentes frente a las alternativas B2B de WooCommerce",
-        "compare.lead": "Precios anuales públicos por sitio en USD, sin impuestos, a diciembre de 2026.",
+        "compare.lead": "Precios anuales públicos por sitio en USD, sin impuestos, a diciembre de 2026. Los 49 USD de AccountQuote son un precio planificado de preventa, no una oferta activa.",
         "compare.th1": "Plugin",
         "compare.th2": "1 sitio / año",
         "compare.th3": "Core gratuito",
@@ -949,6 +970,7 @@
         "compare.no": "No",
         "compare.yesLite": "Sí (Lite)",
         "compare.intro": "1.er año (intro)",
+        "compare.p1small": "planificado, sin IVA",
         "compare.d1": "Descuentos y precios fijos por cuenta + presupuesto a pedido en un clic + presupuestos en PDF + CSV",
         "compare.d2": "Solicitudes de presupuesto y PDF (sin descuentos por cuenta)",
         "compare.d3": "Suite mayorista todo en uno",
@@ -966,8 +988,8 @@
         "about.p3b": "La elegibilidad y las condiciones de reembolso las gestiona Freemius (Merchant of Record) y se muestran claramente en el pago antes de comprar. ¿Tiene problemas de compatibilidad? Todas las licencias Pro activas incluyen soporte por correo electrónico.",
         "footer.slogan": "Herramientas ágiles que resuelven una tarea B2B con precisión.",
         "footer.support1": "Soporte: Core gratuito — foro de soporte de WordPress.org · Pro — correo electrónico",
-        "footer.support2": "· Condiciones de reembolso mostradas al pagar en Freemius",
-        "footer.mor": "Los pagos, impuestos y facturas son gestionados por Freemius (Merchant of Record); el IVA se añade en el momento de la compra.",
+        "footer.support2": "· Condiciones de reembolso se mostrarán al pagar en Freemius cuando la tienda abra",
+        "footer.mor": "Los pagos, impuestos y facturas se gestionarán a través de Freemius (Merchant of Record) al abrirse la tienda; el IVA se añade en el momento de la compra.",
         "footer.linkProduct": "AccountQuote",
         "footer.linkGuides": "Guías y comparativas"
       },
@@ -999,7 +1021,7 @@
         "feature3.b": "Exportiert das Angebot als sauberes PDF für Ihre Kunden.",
         "feature4.t": "Ohne Eingriff in Bestandsdaten:",
         "feature4.b": "Upgrade vom kostenlosen Core auf Pro, ohne Datenbanktabellen zu verschieben oder bestehende Angebote zu verlieren.",
-        "product.ctaPro": "Pro — Checkout in Kürze",
+        "product.ctaPro": "Pro — geplante Version, nicht im Verkauf",
         "product.ctaFree": "Kostenloser Core — kommt zu WordPress.org",
         "product.ctaPage": "Produktseite",
         "tier1.title": "Kostenloser Core",
@@ -1008,19 +1030,20 @@
         "tier1.cta": "Download in Kürze",
         "tier2.title": "Pro · 1 Website",
         "tier2.small": "/ Jahr",
-        "tier2.desc": "Status „akzeptiert“/„abgelaufen“ und Fristen-Workflow für Angebote, Angebot zu Auftrag in einem Klick, PDF-Angebote, kontoindividuelle Festpreise, CSV-Export. Erstattungsbedingungen beim Freemius-Checkout angezeigt.",
-        "tier2.cta": "Checkout in Kürze",
+        "tier2.desc": "Status „akzeptiert“/„abgelaufen“ und Fristen-Workflow für Angebote, Angebot zu Auftrag in einem Klick, PDF-Angebote, kontoindividuelle Festpreise, CSV-Export. Geplanter Preis — endgültig nach Freemius-Store-Einrichtung und Checkout-Genehmigung; Erstattungsbedingungen werden nach Eröffnung des Stores beim Freemius-Checkout angezeigt.",
+        "tier2.cta": "Nicht im Verkauf · Freemius-Checkout-Genehmigung ausstehend",
         "tier3.title": "Pro · 5 Websites",
         "tier3.small": "/ Jahr",
-        "tier3.desc": "Für Agenturen und Betreiber mehrerer Shops. Erstattungsbedingungen beim Freemius-Checkout angezeigt.",
-        "tier3.cta": "Checkout in Kürze",
-        "pricing.note1": "Der kostenpflichtige Checkout und der kostenlose Download bei WordPress.org sind noch nicht verfügbar. Support nach Veröffentlichung:",
+        "tier3.desc": "Für Agenturen und Betreiber mehrerer Shops. Geplanter Preis — endgültig nach Freemius-Store-Einrichtung und Checkout-Genehmigung; Erstattungsbedingungen werden nach Eröffnung des Stores beim Freemius-Checkout angezeigt.",
+        "tier3.cta": "Nicht im Verkauf · Freemius-Checkout-Genehmigung ausstehend",
+        "tier.planned": "Geplanter Preis · noch nicht im Verkauf",
+        "pricing.note1": "Noch nicht im Verkauf. Der kostenpflichtige Checkout öffnet erst nach Einrichtung des Freemius-Stores und Genehmigung des Checkouts; der kostenlose Download bei WordPress.org öffnet nach der Freigabe durch WordPress.org. Support nach Veröffentlichung:",
         "pricing.note2": "Kostenloser Core — Support-Forum von WordPress.org; Pro — Support per E-Mail.",
         "pricing.vat": "zzgl. MwSt.",
-        "pricing.mor": "Zahlung, Steuern und Rechnungen werden nach Eröffnung des Checkouts über Freemius (Merchant of Record) abgewickelt; die Umsatzsteuer wird beim Checkout hinzugefügt.",
+        "pricing.mor": "Sobald der Store eingerichtet und der Checkout genehmigt ist, werden Zahlung, Steuern und Rechnungen über Freemius (Merchant of Record) abgewickelt; ab dann werden Erstattungsbedingungen beim Freemius-Checkout angezeigt. Die Umsatzsteuer wird beim Checkout hinzugefügt.",
         "compare.label": "Marktvergleich",
         "compare.h2": "Transparente Preise im Vergleich zu WooCommerce-B2B-Alternativen",
-        "compare.lead": "Öffentliche Jahrespreise pro Website in USD, zzgl. Steuern, Stand Dezember 2026.",
+        "compare.lead": "Öffentliche Jahrespreise pro Website in USD, zzgl. Steuern, Stand Dezember 2026. Die 49 USD von AccountQuote sind ein geplanter Preis vor dem Verkaufsstart, kein aktives Angebot.",
         "compare.th1": "Plugin",
         "compare.th2": "1 Website / Jahr",
         "compare.th3": "Kostenloser Core",
@@ -1029,6 +1052,7 @@
         "compare.no": "Nein",
         "compare.yesLite": "Ja (Lite)",
         "compare.intro": "1. Jahr (Einstieg)",
+        "compare.p1small": "geplant, zzgl. MwSt.",
         "compare.d1": "Kontoindividuelle Rabatte und Festpreise + Angebot zu Auftrag in einem Klick + PDF-Angebote + CSV-Export",
         "compare.d2": "Angebotsanfragen und PDFs (keine kontoindividuellen Rabatte)",
         "compare.d3": "All-in-One-Großhandels-Suite",
@@ -1046,8 +1070,8 @@
         "about.p3b": "Anspruch und Bedingungen für Erstattungen werden von Freemius (Merchant of Record) verwaltet und vor dem Kauf im Checkout klar angezeigt. Kompatibilitätsprobleme? Jede aktive Pro-Lizenz enthält E-Mail-Support.",
         "footer.slogan": "Schlanke Werkzeuge, die eine B2B-Aufgabe sauber erledigen.",
         "footer.support1": "Support: Kostenloser Core — Support-Forum von WordPress.org · Pro — E-Mail",
-        "footer.support2": "· Erstattungsbedingungen beim Freemius-Checkout angezeigt",
-        "footer.mor": "Zahlung, Steuern und Rechnungen werden über Freemius (Merchant of Record) abgewickelt; die Umsatzsteuer wird beim Checkout hinzugefügt.",
+        "footer.support2": "· Erstattungsbedingungen werden nach Store-Eröffnung beim Freemius-Checkout angezeigt",
+        "footer.mor": "Zahlung, Steuern und Rechnungen werden nach Eröffnung des Stores über Freemius (Merchant of Record) abgewickelt; die Umsatzsteuer wird beim Checkout hinzugefügt.",
         "footer.linkProduct": "AccountQuote",
         "footer.linkGuides": "Leitfäden & Vergleiche"
       }
