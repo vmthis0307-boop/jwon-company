@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>JWON Company — Lean B2B &amp; Automation Software</title>
   <meta name="description" content="JWON Company builds lightweight B2B and automation software — starting with AccountQuote, per-account pricing and quote-to-order for WooCommerce." />
-  <link rel="icon" type="image/png" href="assets/jwon-logo.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/jwon-logo-48.png" />
   <link rel="canonical" href="https://vmthis0307-boop.github.io/jwon-company/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="JWON Company" />
@@ -144,6 +144,8 @@
       height: 30px;
       object-fit: contain;
     }
+    /* <picture> keeps the box the <img> had, so flex gaps do not shift */
+    .brand picture, .product-head picture, footer picture { display: flex; flex: 0 0 auto; }
     .nav-right {
       display: flex;
       align-items: center;
@@ -476,7 +478,10 @@
   <nav>
     <div class="wrap nav-inner">
       <a class="brand" href="#">
-        <img src="assets/jwon-logo.png" alt="JWON Company" />
+        <picture>
+          <source srcset="assets/jwon-logo-128.webp" type="image/webp" />
+          <img src="assets/jwon-logo-128.png" alt="JWON Company" width="30" height="30" decoding="async" />
+        </picture>
         <span>JWON Company</span>
       </a>
       <div class="nav-right">
@@ -524,7 +529,10 @@
       <div class="product-box">
         <div>
           <div class="product-head">
-            <img src="assets/accountquote-icon.png" alt="AccountQuote" />
+            <picture>
+              <source srcset="assets/accountquote-icon-256.webp" type="image/webp" />
+              <img src="assets/accountquote-icon-256.png" alt="AccountQuote" width="56" height="56" loading="lazy" decoding="async" />
+            </picture>
             <div>
               <h3>AccountQuote</h3>
               <span data-i18n="product.sub">WordPress &amp; WooCommerce Plugin · Free Core + Pro Add-on</span>
@@ -656,7 +664,10 @@
   <footer>
     <div class="wrap footer-inner">
       <div style="display:flex; align-items:center; gap:10px;">
-        <img src="assets/jwon-logo.png" alt="JWON Company" style="width:20px; height:20px;" />
+        <picture>
+          <source srcset="assets/jwon-logo-128.webp" type="image/webp" />
+          <img src="assets/jwon-logo-128.png" alt="JWON Company" width="20" height="20" style="width:20px; height:20px;" loading="lazy" decoding="async" />
+        </picture>
         <span><strong>JWON Company</strong> · <span data-i18n="footer.slogan">Lean tools that do one B2B job cleanly.</span></span>
       </div>
       <div><span data-i18n="footer.support1">Support: Free Core — WordPress.org support forum once approved · Pro — email</span> <span data-i18n="footer.support2">· Refund terms will be shown at Freemius checkout after the store opens</span></div>

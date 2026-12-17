@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AccountQuote Guides — WooCommerce B2B Quoting, Shipping &amp; Alternatives | JWON Company</title>
   <meta name="description" content="WooCommerce B2B quoting guides: quote requests beside a working checkout, shipping confirmed before quote-to-order, and AccountQuote vs wholesale suites." />
-  <link rel="icon" type="image/png" href="assets/jwon-logo.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/jwon-logo-48.png" />
   <link rel="canonical" href="https://vmthis0307-boop.github.io/jwon-company/guides.html" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="JWON Company" />
@@ -252,6 +252,8 @@
       white-space: nowrap;
     }
     .brand img { width: 30px; height: 30px; object-fit: contain; }
+    /* <picture> keeps the box the <img> had, so flex gaps do not shift */
+    .brand picture, footer picture { display: flex; flex: 0 0 auto; }
     .nav-links {
       display: flex;
       gap: 24px;
@@ -556,7 +558,10 @@
   <nav>
     <div class="wrap nav-inner">
       <a class="brand" href="index.html" title="JWON Company home">
-        <img src="assets/jwon-logo.png" alt="JWON Company" />
+        <picture>
+          <source srcset="assets/jwon-logo-128.webp" type="image/webp" />
+          <img src="assets/jwon-logo-128.png" alt="JWON Company" width="30" height="30" decoding="async" />
+        </picture>
         <span>JWON Company</span>
       </a>
       <div class="nav-links">
@@ -1570,7 +1575,10 @@
   <footer>
     <div class="wrap footer-inner">
       <div style="display:flex; align-items:center; gap:10px;">
-        <img src="assets/jwon-logo.png" alt="JWON Company" style="width:20px; height:20px;" />
+        <picture>
+          <source srcset="assets/jwon-logo-128.webp" type="image/webp" />
+          <img src="assets/jwon-logo-128.png" alt="JWON Company" width="20" height="20" style="width:20px; height:20px;" loading="lazy" decoding="async" />
+        </picture>
         <span><strong>JWON Company</strong> · Lean tools that do one B2B job cleanly.</span>
       </div>
       <div>Support: Free Core — WordPress.org support forum once approved · Pro — email, from store launch · Refund terms shown at Freemius checkout once the store is open</div>

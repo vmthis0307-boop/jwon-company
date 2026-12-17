@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AccountQuote for WooCommerce — Per-Account B2B Pricing &amp; Quote-to-Order | JWON Company</title>
   <meta name="description" content="AccountQuote for WooCommerce: per-account B2B discounts and quote requests in a free core plugin, plus a Pro add-on for 1-click quote-to-order, a shipping confirmation guard, PDF quotes, per-account fixed pricing and CSV export." />
-  <link rel="icon" type="image/png" href="assets/jwon-logo.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/jwon-logo-48.png" />
   <link rel="canonical" href="https://vmthis0307-boop.github.io/jwon-company/accountquote.html" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="JWON Company" />
@@ -141,6 +141,8 @@
       height: 30px;
       object-fit: contain;
     }
+    /* <picture> keeps the box the <img> had, so flex gaps do not shift */
+    .brand picture, footer picture { display: flex; flex: 0 0 auto; }
     .nav-links a.btn-outline { color: var(--ink); font-weight: 600; }
     .nav-links a.btn-outline:hover { color: var(--ink); border-color: #94a3b8; }
     .nav-links {
@@ -529,7 +531,10 @@
   <nav>
     <div class="wrap nav-inner">
       <a class="brand" href="index.html" title="JWON Company home" data-i18n-title="nav.home">
-        <img src="assets/jwon-logo.png" alt="JWON Company" />
+        <picture>
+          <source srcset="assets/jwon-logo-128.webp" type="image/webp" />
+          <img src="assets/jwon-logo-128.png" alt="JWON Company" width="30" height="30" decoding="async" />
+        </picture>
         <span>JWON Company</span>
       </a>
       <div class="nav-right">
@@ -1036,7 +1041,10 @@
   <footer>
     <div class="wrap footer-inner">
       <div style="display:flex; align-items:center; gap:10px;">
-        <img src="assets/jwon-logo.png" alt="JWON Company" style="width:20px; height:20px;" />
+        <picture>
+          <source srcset="assets/jwon-logo-128.webp" type="image/webp" />
+          <img src="assets/jwon-logo-128.png" alt="JWON Company" width="20" height="20" style="width:20px; height:20px;" loading="lazy" decoding="async" />
+        </picture>
         <span data-i18n="ft.brand"><strong>JWON Company</strong> · Lean tools that do one B2B job cleanly.</span>
       </div>
       <div data-i18n="ft.support">Support: Free Core — WordPress.org support forum once approved · Pro — email · Refund terms will be shown at Freemius checkout after the store opens</div>
