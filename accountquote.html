@@ -32,7 +32,7 @@
     "name": "AccountQuote for WooCommerce",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "WordPress / WooCommerce",
-    "description": "WordPress and WooCommerce plugin for per-account B2B pricing and quote-to-order. Free Core (submitted for WordPress.org review) adds per-account discounts and a quote request form; the planned Pro add-on adds 1-click quote-to-order, PDF quotes, per-account fixed pricing and CSV export.",
+    "description": "WordPress and WooCommerce plugin for per-account B2B pricing and quote-to-order. Free Core (submitted for WordPress.org review) adds per-account discounts and a quote request form; the planned Pro add-on adds quote-to-order conversion of accepted, unexpired quotes, PDF quotes, per-account fixed pricing and CSV export.",
     "url": "https://vmthis0307-boop.github.io/jwon-company/accountquote.html",
     "image": "https://vmthis0307-boop.github.io/jwon-company/assets/accountquote-icon.png",
     "inLanguage": "en",
@@ -566,7 +566,7 @@
     <div class="wrap">
       <div class="eyebrow" data-i18n="hero.eyebrow">JWON Company · AccountQuote for WooCommerce</div>
       <h1 data-i18n="hero.h1">Per-account B2B pricing and quote-to-order, without the enterprise bloat.</h1>
-      <p data-i18n="hero.p">Keep your retail checkout untouched while giving B2B buyers per-account discounts and a clean quote-to-order pipeline. Start free with the core plugin (submitted to WordPress.org review); add Pro for 1-click quote-to-order, PDF quotes, per-account fixed pricing and CSV export.</p>
+      <p data-i18n="hero.p">Keep your retail checkout untouched while giving B2B buyers per-account discounts and a clean quote-to-order pipeline. Start free with the core plugin (submitted to WordPress.org review); add Pro for quote-to-order conversion of accepted, unexpired quotes, PDF quotes, per-account fixed pricing and CSV export.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#features" data-i18n="hero.cta1">Explore features</a>
         <a class="btn btn-outline" href="#pricing" data-i18n="hero.cta2">See pricing</a>
@@ -609,7 +609,7 @@
               </li>
               <li>
                 <h4 data-i18n="step4.h">Convert it to an order (Pro)</h4>
-                <p data-i18n="step4.p">Turn accepted, unexpired quotes into WooCommerce orders in one click, with quote-snapshot pricing and duplicate-order protection. Shipping is confirmed separately before the payment request.</p>
+                <p data-i18n="step4.p">Turn accepted, unexpired quotes into WooCommerce orders from the admin quote list, with duplicate-order protection. Shipping is confirmed separately before the payment request.</p>
               </li>
             </ol>
           </div>
@@ -666,7 +666,7 @@
             <p class="card-sub" data-i18n="pro.sub">Adds quote-to-order automation, exports and a license. Requires AccountQuote Free Core 0.1.0+ and WooCommerce.</p>
             <ul class="feature-list">
               <li><strong data-i18n="pro.f1t"><code>Accepted</code> / <code>Expired</code> quote statuses &amp; expiry date workflow</strong> <span data-i18n="pro.f1b">— Pro adds the <code>accepted</code> and <code>expired</code> quote statuses and an expiry date (validity date) workflow for quotes, the states the conversion step relies on.</span></li>
-              <li><strong data-i18n="pro.f2t">1-Click Quote-to-Order</strong> <span data-i18n="pro.f2b">— Convert accepted quotes that are still valid (validity date has not passed) into WooCommerce orders and email the buyer a payment link. The order is built from the quote's price snapshot, and repeated or concurrent attempts create no second order. <code>new</code>, <code>replied</code>, <code>expired</code> and <code>closed</code> quotes are refused, and an accepted quote past its expiry is refused too. If you agree terms offline, mark the quote <code>accepted</code> first.</span></li>
+              <li><strong data-i18n="pro.f2t">Quote-to-Order Conversion</strong> <span data-i18n="pro.f2b">— Convert accepted quotes that are still valid (validity date has not passed) into WooCommerce orders from the admin quote list. Repeated or concurrent attempts create no second order. <code>new</code>, <code>replied</code>, <code>expired</code> and <code>closed</code> quotes are refused, and an accepted quote past its expiry is refused too. If you agree terms offline, mark the quote <code>accepted</code> first.</span></li>
               <li><strong data-i18n="pro.f3t">Shipping confirmation guard</strong> <span data-i18n="pro.f3b">— Shipping is not calculated or added automatically. For quotes with shipping-required products, the order is created <code>on-hold</code> with a shipping-review flag and an order note, and payment stays blocked until you enter the shipping cost and confirm it. If shipping is free, use the explicit FREE action. Shipping-required quotes need a saved customer address; virtual products can convert for guests.</span></li>
               <li><strong data-i18n="pro.f4t">PDF quote export</strong> <span data-i18n="pro.f4b">— Export the quote as a clean PDF for the buyer.</span></li>
               <li><strong data-i18n="pro.f5t">Per-account fixed pricing</strong> <span data-i18n="pro.f5b">— Set a fixed price for an individual customer account, alongside the free core's percentage discounts.</span></li>
@@ -730,12 +730,12 @@
                   <td class="center yes" data-i18n="cell.included">Included</td>
                 </tr>
                 <tr>
-                  <td data-i18n="fcmp.r9">1-click Quote-to-Order (accepted, unexpired quotes)</td>
+                  <td data-i18n="fcmp.r9">Quote-to-order conversion (accepted, unexpired quotes)</td>
                   <td class="center dash">—</td>
                   <td class="center yes" data-i18n="cell.included">Included</td>
                 </tr>
                 <tr>
-                  <td data-i18n="fcmp.r10">Quote-snapshot pricing &amp; duplicate-order protection</td>
+                  <td data-i18n="fcmp.r10">Duplicate-order protection on conversion</td>
                   <td class="center dash">—</td>
                   <td class="center yes" data-i18n="cell.included">Included</td>
                 </tr>
@@ -799,11 +799,11 @@
             <div class="price">$49 <small data-i18n="pr.c2.small">/ year</small></div>
             <span class="vat" data-i18n="pr.vat">excl. VAT</span>
             <span class="planned-flag" data-i18n="pr.planned">Planned price · not on sale yet</span>
-            <p class="tier-desc" data-i18n="pr.c2.desc">Accepted/expired quote statuses &amp; expiry date workflow, 1-click Quote-to-Order, PDF quotes, per-account fixed pricing, CSV export. Planned pricing — final once Freemius store setup and checkout approval are complete; refund terms will be shown at Freemius checkout after the store opens.</p>
+            <p class="tier-desc" data-i18n="pr.c2.desc">Accepted/expired quote statuses &amp; expiry date workflow, quote-to-order conversion (accepted, unexpired quotes), PDF quotes, per-account fixed pricing, CSV export. Planned pricing — final once Freemius store setup and checkout approval are complete; refund terms will be shown at Freemius checkout after the store opens.</p>
             <ul>
               <li data-i18n="pr.c2.l1">Everything in Free Core</li>
               <li data-i18n="pr.c2.l2">Accepted / Expired quote statuses &amp; expiry date workflow</li>
-              <li data-i18n="pr.c2.l3">1-click Quote-to-Order (accepted, unexpired quotes)</li>
+              <li data-i18n="pr.c2.l3">Quote-to-order conversion (accepted, unexpired quotes)</li>
               <li data-i18n="pr.c2.l4">Shipping confirmation guard (<code>on-hold</code>)</li>
               <li data-i18n="pr.c2.l5">PDF quote export</li>
               <li data-i18n="pr.c2.l6">Per-account fixed pricing</li>
@@ -858,7 +858,7 @@
                 <td>AccountQuote Pro</td>
                 <td data-i18n="cmp.p1">$49 <small>planned, excl. VAT</small></td>
                 <td data-i18n="cmp.yes">Yes</td>
-                <td data-i18n="cmp.d1">Per-account discounts &amp; fixed pricing + 1-click Quote-to-Order + PDF quotes + CSV export</td>
+                <td data-i18n="cmp.d1">Per-account discounts &amp; fixed pricing + quote-to-order conversion + PDF quotes + CSV export</td>
               </tr>
               <tr>
                 <td>WebToffee Request a Quote</td>
@@ -900,7 +900,7 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary data-i18n="faq.q1">What is AccountQuote for WooCommerce?</summary>
-            <p data-i18n="faq.a1">AccountQuote for WooCommerce is a WordPress and WooCommerce plugin for stores that sell to both retail shoppers and B2B trade accounts. The free core adds per-account discounts (0–90%) and a quote request workflow without changing your regular B2C checkout. The optional Pro add-on adds 1-click Quote-to-Order, a shipping confirmation guard, PDF quote export, per-account fixed pricing and CSV export.</p>
+            <p data-i18n="faq.a1">AccountQuote for WooCommerce is a WordPress and WooCommerce plugin for stores that sell to both retail shoppers and B2B trade accounts. The free core adds per-account discounts (0–90%) and a quote request workflow without changing your regular B2C checkout. The optional Pro add-on adds quote-to-order conversion for accepted, unexpired quotes, a shipping confirmation guard, PDF quote export, per-account fixed pricing and CSV export.</p>
           </details>
           <details class="faq-item">
             <summary data-i18n="faq.q2">What is included in the free core?</summary>
@@ -908,7 +908,7 @@
           </details>
           <details class="faq-item">
             <summary data-i18n="faq.q3">What does the Pro add-on include?</summary>
-            <p data-i18n="faq.a3">The <code>accepted</code> and <code>expired</code> quote statuses and expiry date workflow; 1-click Quote-to-Order for accepted quotes that are still valid, with quote-snapshot pricing, duplicate-order protection and a payment link email; the <code>on-hold</code> shipping confirmation guard; PDF quote export; per-account fixed pricing; CSV export; and Freemius licensing with 1 year of updates and email support. Pro requires AccountQuote Free Core 0.1.0+ and WooCommerce.</p>
+            <p data-i18n="faq.a3">The <code>accepted</code> and <code>expired</code> quote statuses and expiry date workflow; quote-to-order conversion for accepted quotes that are still valid, with duplicate-order protection; the <code>on-hold</code> shipping confirmation guard; PDF quote export; per-account fixed pricing; CSV export; and Freemius licensing with 1 year of updates and email support. Pro requires AccountQuote Free Core 0.1.0+ and WooCommerce.</p>
           </details>
           <details class="faq-item">
             <summary data-i18n="faq.q4">Which quotes can be converted to an order?</summary>
@@ -1022,7 +1022,7 @@
               <p class="log-date" data-i18n="cl.v100.date">Requires Free Core 0.1.0+ and WooCommerce</p>
               <ul>
                 <li data-i18n="cl.v100.i1"><code>accepted</code> / <code>expired</code> quote statuses &amp; expiry date workflow.</li>
-                <li data-i18n="cl.v100.i2">1-click Quote-to-Order for <code>accepted</code>, unexpired quotes: quote-snapshot pricing, duplicate-order protection and a payment link email.</li>
+                <li data-i18n="cl.v100.i2">Quote-to-order conversion for <code>accepted</code>, unexpired quotes, with duplicate-order protection.</li>
                 <li data-i18n="cl.v100.i3">Shipping confirmation guard: <code>on-hold</code> order with a shipping-review flag and order note; payment blocked until the shipping cost is confirmed; explicit FREE action for free shipping; saved address required for shipping-required products (virtual products may convert for guests).</li>
                 <li data-i18n="cl.v100.i4">PDF quote export.</li>
                 <li data-i18n="cl.v100.i5">Per-account fixed pricing.</li>
@@ -1081,7 +1081,7 @@
     "nav.all": "All products",
     "hero.eyebrow": "JWON Company · AccountQuote for WooCommerce",
     "hero.h1": "Per-account B2B pricing and quote-to-order, without the enterprise bloat.",
-    "hero.p": "Keep your retail checkout untouched while giving B2B buyers per-account discounts and a clean quote-to-order pipeline. Start free with the core plugin (submitted to WordPress.org review); add Pro for 1-click quote-to-order, PDF quotes, per-account fixed pricing and CSV export.",
+    "hero.p": "Keep your retail checkout untouched while giving B2B buyers per-account discounts and a clean quote-to-order pipeline. Start free with the core plugin (submitted to WordPress.org review); add Pro for quote-to-order conversion of accepted, unexpired quotes, PDF quotes, per-account fixed pricing and CSV export.",
     "hero.cta1": "Explore features",
     "hero.cta2": "See pricing",
     "hero.s1": "<strong>Free Core 0.1.0</strong> — submitted to WordPress.org review",
@@ -1100,7 +1100,7 @@
     "step3.h": "Reply to the quote",
     "step3.p": "Work each quote through <code>new</code>, <code>replied</code> and <code>closed</code>, with email notifications. The free core covers quote requests and replies; Pro adds the <code>accepted</code> and <code>expired</code> statuses and an expiry date workflow.",
     "step4.h": "Convert it to an order (Pro)",
-    "step4.p": "Turn accepted, unexpired quotes into WooCommerce orders in one click, with quote-snapshot pricing and duplicate-order protection. Shipping is confirmed separately before the payment request.",
+    "step4.p": "Turn accepted, unexpired quotes into WooCommerce orders from the admin quote list, with duplicate-order protection. Shipping is confirmed separately before the payment request.",
     "glance.h": "At a glance",
     "glance.k1": "Product",
     "glance.v1": "AccountQuote for WooCommerce",
@@ -1144,8 +1144,8 @@
     "pro.sub": "Adds quote-to-order automation, exports and a license. Requires AccountQuote Free Core 0.1.0+ and WooCommerce.",
     "pro.f1t": "<code>Accepted</code> / <code>Expired</code> quote statuses &amp; expiry date workflow",
     "pro.f1b": "— Pro adds the <code>accepted</code> and <code>expired</code> quote statuses and an expiry date (validity date) workflow for quotes, the states the conversion step relies on.",
-    "pro.f2t": "1-Click Quote-to-Order",
-    "pro.f2b": "— Convert accepted quotes that are still valid (validity date has not passed) into WooCommerce orders and email the buyer a payment link. The order is built from the quote's price snapshot, and repeated or concurrent attempts create no second order. <code>new</code>, <code>replied</code>, <code>expired</code> and <code>closed</code> quotes are refused, and an accepted quote past its expiry is refused too. If you agree terms offline, mark the quote <code>accepted</code> first.",
+    "pro.f2t": "Quote-to-Order Conversion",
+    "pro.f2b": "— Convert accepted quotes that are still valid (validity date has not passed) into WooCommerce orders from the admin quote list. Repeated or concurrent attempts create no second order. <code>new</code>, <code>replied</code>, <code>expired</code> and <code>closed</code> quotes are refused, and an accepted quote past its expiry is refused too. If you agree terms offline, mark the quote <code>accepted</code> first.",
     "pro.f3t": "Shipping confirmation guard",
     "pro.f3b": "— Shipping is not calculated or added automatically. For quotes with shipping-required products, the order is created <code>on-hold</code> with a shipping-review flag and an order note, and payment stays blocked until you enter the shipping cost and confirm it. If shipping is free, use the explicit FREE action. Shipping-required quotes need a saved customer address; virtual products can convert for guests.",
     "pro.f4t": "PDF quote export",
@@ -1170,8 +1170,8 @@
     "fcmp.r6": "Email notifications",
     "fcmp.r7": "Privacy tools (personal data export / erase)",
     "fcmp.r8": "Regular-price strikethrough (0.1.1, simple &amp; variable products without a sale price)",
-    "fcmp.r9": "1-click Quote-to-Order (accepted, unexpired quotes)",
-    "fcmp.r10": "Quote-snapshot pricing &amp; duplicate-order protection",
+    "fcmp.r9": "Quote-to-order conversion (accepted, unexpired quotes)",
+    "fcmp.r10": "Duplicate-order protection on conversion",
     "fcmp.r11": "Shipping confirmation guard (<code>on-hold</code> until confirmed)",
     "fcmp.r12": "PDF quote export",
     "fcmp.r13": "Per-account fixed pricing",
@@ -1197,10 +1197,10 @@
     "pr.c1.cta": "Download coming soon",
     "pr.c2.title": "Pro · 1 Site",
     "pr.c2.small": "/ year",
-    "pr.c2.desc": "Accepted/expired quote statuses &amp; expiry date workflow, 1-click Quote-to-Order, PDF quotes, per-account fixed pricing, CSV export. Planned pricing — final once Freemius store setup and checkout approval are complete; refund terms will be shown at Freemius checkout after the store opens.",
+    "pr.c2.desc": "Accepted/expired quote statuses &amp; expiry date workflow, quote-to-order conversion (accepted, unexpired quotes), PDF quotes, per-account fixed pricing, CSV export. Planned pricing — final once Freemius store setup and checkout approval are complete; refund terms will be shown at Freemius checkout after the store opens.",
     "pr.c2.l1": "Everything in Free Core",
     "pr.c2.l2": "Accepted / Expired quote statuses &amp; expiry date workflow",
-    "pr.c2.l3": "1-click Quote-to-Order (accepted, unexpired quotes)",
+    "pr.c2.l3": "Quote-to-order conversion (accepted, unexpired quotes)",
     "pr.c2.l4": "Shipping confirmation guard (<code>on-hold</code>)",
     "pr.c2.l5": "PDF quote export",
     "pr.c2.l6": "Per-account fixed pricing",
@@ -1233,7 +1233,7 @@
     "cmp.yes": "Yes",
     "cmp.no": "No",
     "cmp.yesLite": "Yes (Lite)",
-    "cmp.d1": "Per-account discounts &amp; fixed pricing + 1-click Quote-to-Order + PDF quotes + CSV export",
+    "cmp.d1": "Per-account discounts &amp; fixed pricing + quote-to-order conversion + PDF quotes + CSV export",
     "cmp.d2": "Quote requests &amp; PDFs (no per-account discounts)",
     "cmp.d3": "All-in-one wholesale suite",
     "cmp.d4": "Full enterprise wholesale suite",
@@ -1243,11 +1243,11 @@
     "faq.h2": "Frequently asked questions",
     "faq.lead": "Straight answers about features, pricing, licenses and support.",
     "faq.q1": "What is AccountQuote for WooCommerce?",
-    "faq.a1": "AccountQuote for WooCommerce is a WordPress and WooCommerce plugin for stores that sell to both retail shoppers and B2B trade accounts. The free core adds per-account discounts (0–90%) and a quote request workflow without changing your regular B2C checkout. The optional Pro add-on adds 1-click Quote-to-Order, a shipping confirmation guard, PDF quote export, per-account fixed pricing and CSV export.",
+    "faq.a1": "AccountQuote for WooCommerce is a WordPress and WooCommerce plugin for stores that sell to both retail shoppers and B2B trade accounts. The free core adds per-account discounts (0–90%) and a quote request workflow without changing your regular B2C checkout. The optional Pro add-on adds quote-to-order conversion for accepted, unexpired quotes, a shipping confirmation guard, PDF quote export, per-account fixed pricing and CSV export.",
     "faq.q2": "What is included in the free core?",
     "faq.a2": "Per-account discounts (0–90%), the quote request form and shortcode (<code>[qd_quote_form]</code>, or <code>[qd_quote_form product_id=&quot;123&quot;]</code> for a specific product), quote-only mode, the admin quote list with statuses (<code>new</code>, <code>replied</code>, <code>closed</code>), email notifications, and WordPress privacy tools support (personal data export and erase for quote data). Free Core 0.1.0 is the build submitted to WordPress.org review; 0.1.1 adds the regular-price strikethrough display for simple and variable products without a sale price. Pro adds the <code>accepted</code> and <code>expired</code> statuses and an expiry date workflow.",
     "faq.q3": "What does the Pro add-on include?",
-    "faq.a3": "The <code>accepted</code> and <code>expired</code> quote statuses and expiry date workflow; 1-click Quote-to-Order for accepted quotes that are still valid, with quote-snapshot pricing, duplicate-order protection and a payment link email; the <code>on-hold</code> shipping confirmation guard; PDF quote export; per-account fixed pricing; CSV export; and Freemius licensing with 1 year of updates and email support. Pro requires AccountQuote Free Core 0.1.0+ and WooCommerce.",
+    "faq.a3": "The <code>accepted</code> and <code>expired</code> quote statuses and expiry date workflow; quote-to-order conversion for accepted quotes that are still valid, with duplicate-order protection; the <code>on-hold</code> shipping confirmation guard; PDF quote export; per-account fixed pricing; CSV export; and Freemius licensing with 1 year of updates and email support. Pro requires AccountQuote Free Core 0.1.0+ and WooCommerce.",
     "faq.q4": "Which quotes can be converted to an order?",
     "faq.a4": "With the Pro add-on, only quotes with status <code>accepted</code> whose validity date has not passed. Quotes in <code>new</code>, <code>replied</code>, <code>expired</code> or <code>closed</code> status are refused, and an accepted quote whose expiry date has passed is refused as well. If you agree terms offline, mark the quote <code>accepted</code> first — that marking is the audit point. Each quote produces one order; a repeated or concurrent attempt is rejected and the existing order is kept.",
     "faq.q5": "Is shipping calculated or added automatically?",
@@ -1296,7 +1296,7 @@
     "cl.v100.badge": "Planned Pro 1.0.0 release · not on sale yet",
     "cl.v100.date": "Requires Free Core 0.1.0+ and WooCommerce",
     "cl.v100.i1": "<code>accepted</code> / <code>expired</code> quote statuses &amp; expiry date workflow.",
-    "cl.v100.i2": "1-click Quote-to-Order for <code>accepted</code>, unexpired quotes: quote-snapshot pricing, duplicate-order protection and a payment link email.",
+    "cl.v100.i2": "Quote-to-order conversion for <code>accepted</code>, unexpired quotes, with duplicate-order protection.",
     "cl.v100.i3": "Shipping confirmation guard: <code>on-hold</code> order with a shipping-review flag and order note; payment blocked until the shipping cost is confirmed; explicit FREE action for free shipping; saved address required for shipping-required products (virtual products may convert for guests).",
     "cl.v100.i4": "PDF quote export.",
     "cl.v100.i5": "Per-account fixed pricing.",
@@ -1327,7 +1327,7 @@
     "nav.all": "전체 제품",
     "hero.eyebrow": "JWON Company · AccountQuote for WooCommerce",
     "hero.h1": "대기업용 부대 기능 없이, 계정별 B2B 가격과 견적–주문 전환.",
-    "hero.p": "소매용 결제 흐름은 그대로 두고, B2B 구매자에게 계정별 할인과 정리된 견적–주문 파이프라인을 제공합니다. Core 플러그인으로 무료로 시작하고(WordPress.org 심사 제출·대기 중), Pro를 더하면 원클릭 견적–주문 전환, PDF 견적서, 계정별 고정가, CSV 내보내기를 쓸 수 있습니다.",
+    "hero.p": "소매용 결제 흐름은 그대로 두고, B2B 구매자에게 계정별 할인과 정리된 견적–주문 파이프라인을 제공합니다. Core 플러그인으로 무료로 시작하고(WordPress.org 심사 제출·대기 중), Pro를 더하면 수락·유효 견적의 견적–주문 전환, PDF 견적서, 계정별 고정가, CSV 내보내기를 쓸 수 있습니다.",
     "hero.cta1": "기능 살펴보기",
     "hero.cta2": "가격 보기",
     "hero.s1": "<strong>무료 Core 0.1.0</strong> — WordPress.org 심사 제출·대기 중",
@@ -1346,7 +1346,7 @@
     "step3.h": "견적에 회신",
     "step3.p": "각 견적을 <code>new</code>, <code>replied</code>, <code>closed</code> 상태로 처리하며 이메일 알림이 나갑니다. 무료 Core는 견적 요청과 회신까지 담당하고, Pro가 <code>accepted</code>·<code>expired</code> 상태와 만료일 워크플로를 더합니다.",
     "step4.h": "주문으로 전환(Pro)",
-    "step4.p": "승인되었고 유효기간이 남은 견적을 클릭 한 번으로 WooCommerce 주문으로 바꿉니다. 견적 시점 가격이 그대로 쓰이고 중복 주문이 차단됩니다. 배송비는 결제 요청 전에 별도로 확정합니다.",
+    "step4.p": "승인되었고 유효기간이 남은 견적을 관리자 견적 목록에서 WooCommerce 주문으로 바꿉니다. 중복 주문은 차단됩니다. 배송비는 결제 요청 전에 별도로 확정합니다.",
     "glance.h": "한눈에 보기",
     "glance.k1": "제품",
     "glance.v1": "AccountQuote for WooCommerce",
@@ -1390,8 +1390,8 @@
     "pro.sub": "견적–주문 자동화, 내보내기, 라이선스를 더합니다. AccountQuote 무료 Core 0.1.0 이상과 WooCommerce가 필요합니다.",
     "pro.f1t": "<code>Accepted</code> / <code>Expired</code> 견적 상태 및 만료일 워크플로",
     "pro.f1b": "— Pro가 <code>accepted</code>·<code>expired</code> 견적 상태와 만료일(유효기간) 워크플로를 더합니다. 주문 전환 단계가 기대는 상태입니다.",
-    "pro.f2t": "원클릭 견적–주문 전환",
-    "pro.f2b": "— 승인되었고 아직 유효한(유효기간이 지나지 않은) 견적을 WooCommerce 주문으로 바꾸고 구매자에게 결제 링크를 메일로 보냅니다. 주문은 견적 시점 가격 스냅샷으로 만들어지고, 반복하거나 동시에 시도해도 두 번째 주문이 생기지 않습니다. <code>new</code>, <code>replied</code>, <code>expired</code>, <code>closed</code> 견적은 거부되며, 만료일이 지난 승인 견적도 거부됩니다. 오프라인에서 조건에 합의했다면 먼저 견적을 <code>accepted</code>로 표시하세요.",
+    "pro.f2t": "견적–주문 전환(수락·유효 견적)",
+    "pro.f2b": "— 승인되었고 아직 유효한(유효기간이 지나지 않은) 견적을 WooCommerce 주문으로 바꿉니다. 반복하거나 동시에 시도해도 두 번째 주문이 생기지 않습니다. <code>new</code>, <code>replied</code>, <code>expired</code>, <code>closed</code> 견적은 거부되며, 만료일이 지난 승인 견적도 거부됩니다. 오프라인에서 조건에 합의했다면 먼저 견적을 <code>accepted</code>로 표시하세요.",
     "pro.f3t": "배송비 확인 절차",
     "pro.f3b": "— 배송비는 자동으로 계산되거나 합산되지 않습니다. 배송이 필요한 상품이 포함된 견적은 배송 검토 플래그와 주문 메모가 붙은 <code>on-hold</code> 주문으로 만들어지고, 배송비를 입력해 확인하기 전까지 결제가 막힙니다. 무료 배송이면 FREE 액션을 명시적으로 사용합니다. 배송이 필요한 견적에는 저장된 고객 주소가 필요하며, 가상 상품은 비회원도 전환할 수 있습니다.",
     "pro.f4t": "PDF 견적서 내보내기",
@@ -1416,8 +1416,8 @@
     "fcmp.r6": "이메일 알림",
     "fcmp.r7": "개인정보 도구(개인정보 내보내기 / 삭제)",
     "fcmp.r8": "정상가 취소선(0.1.1, 세일가 없는 단일·가변 상품)",
-    "fcmp.r9": "원클릭 견적–주문 전환(승인·미만료 견적)",
-    "fcmp.r10": "견적 시점 가격 및 중복 주문 차단",
+    "fcmp.r9": "견적–주문 전환(수락·유효 견적)",
+    "fcmp.r10": "중복 주문 차단",
     "fcmp.r11": "배송비 확인 절차(확인 전까지 <code>on-hold</code>)",
     "fcmp.r12": "PDF 견적서 내보내기",
     "fcmp.r13": "계정별 고정가",
@@ -1443,10 +1443,10 @@
     "pr.c1.cta": "다운로드 준비 중",
     "pr.c2.title": "Pro · 1사이트",
     "pr.c2.small": "/ 년",
-    "pr.c2.desc": "승인·만료 견적 상태와 만료일 워크플로, 원클릭 견적–주문 전환, PDF 견적서, 계정별 고정가, CSV 내보내기. 판매 전 계획 가격이며 Freemius 스토어 개설·체크아웃 승인 후 최종 확정됩니다. 환불 약관은 판매 개시 후 Freemius 결제 화면에 안내됩니다.",
+    "pr.c2.desc": "승인·만료 견적 상태와 만료일 워크플로, 견적–주문 전환(수락·유효 견적), PDF 견적서, 계정별 고정가, CSV 내보내기. 판매 전 계획 가격이며 Freemius 스토어 개설·체크아웃 승인 후 최종 확정됩니다. 환불 약관은 판매 개시 후 Freemius 결제 화면에 안내됩니다.",
     "pr.c2.l1": "무료 Core의 모든 기능",
     "pr.c2.l2": "승인·만료 견적 상태 및 만료일 워크플로",
-    "pr.c2.l3": "원클릭 견적–주문 전환(승인·미만료 견적)",
+    "pr.c2.l3": "견적–주문 전환(수락·유효 견적)",
     "pr.c2.l4": "배송비 확인 절차(<code>on-hold</code>)",
     "pr.c2.l5": "PDF 견적서 내보내기",
     "pr.c2.l6": "계정별 고정가",
@@ -1479,7 +1479,7 @@
     "cmp.yes": "예",
     "cmp.no": "아니요",
     "cmp.yesLite": "예(Lite)",
-    "cmp.d1": "계정별 할인·고정가 + 원클릭 견적–주문 + PDF 견적서 + CSV 내보내기",
+    "cmp.d1": "계정별 할인·고정가 + 견적–주문 전환 + PDF 견적서 + CSV 내보내기",
     "cmp.d2": "견적 요청 및 PDF (계정별 할인 미지원)",
     "cmp.d3": "올인원 도매 패키지",
     "cmp.d4": "엔터프라이즈급 도매 패키지 전체",
@@ -1489,11 +1489,11 @@
     "faq.h2": "자주 묻는 질문",
     "faq.lead": "기능, 가격, 라이선스, 지원에 대한 솔직한 답변.",
     "faq.q1": "AccountQuote for WooCommerce는 무엇인가요?",
-    "faq.a1": "AccountQuote for WooCommerce는 소매 고객과 B2B 거래처에 함께 판매하는 스토어를 위한 WordPress·WooCommerce 플러그인입니다. 무료 Core가 기존 B2C 결제 흐름을 바꾸지 않고 계정별 할인(0~90%)과 견적 요청 워크플로를 더합니다. 선택형 Pro 애드온은 원클릭 견적–주문 전환, 배송비 확인 절차, PDF 견적서 내보내기, 계정별 고정가, CSV 내보내기를 제공합니다.",
+    "faq.a1": "AccountQuote for WooCommerce는 소매 고객과 B2B 거래처에 함께 판매하는 스토어를 위한 WordPress·WooCommerce 플러그인입니다. 무료 Core가 기존 B2C 결제 흐름을 바꾸지 않고 계정별 할인(0~90%)과 견적 요청 워크플로를 더합니다. 선택형 Pro 애드온은 수락·유효 견적의 견적–주문 전환, 배송비 확인 절차, PDF 견적서 내보내기, 계정별 고정가, CSV 내보내기를 제공합니다.",
     "faq.q2": "무료 Core에는 무엇이 포함되나요?",
     "faq.a2": "계정별 할인(0~90%), 견적 요청 양식과 숏코드(<code>[qd_quote_form]</code>, 특정 상품은 <code>[qd_quote_form product_id=&quot;123&quot;]</code>), 견적 전용 모드, 상태가 있는 관리자 견적 목록(<code>new</code>, <code>replied</code>, <code>closed</code>), 이메일 알림, WordPress 개인정보 도구 지원(견적 데이터 개인정보 내보내기·삭제)이 포함됩니다. 무료 Core 0.1.0이 WordPress.org 심사에 제출된 빌드이고, 0.1.1이 세일가 없는 단일·가변 상품의 정상가 취소선 표시를 더합니다. Pro가 <code>accepted</code>·<code>expired</code> 상태와 만료일 워크플로를 추가합니다.",
     "faq.q3": "Pro 애드온에는 무엇이 포함되나요?",
-    "faq.a3": "<code>accepted</code>·<code>expired</code> 견적 상태와 만료일 워크플로, 유효한 승인 견적의 원클릭 견적–주문 전환(견적 시점 가격, 중복 주문 차단, 결제 링크 메일), <code>on-hold</code> 배송비 확인 절차, PDF 견적서 내보내기, 계정별 고정가, CSV 내보내기, 그리고 1년 업데이트와 이메일 지원이 포함된 Freemius 라이선스가 제공됩니다. Pro는 AccountQuote 무료 Core 0.1.0 이상과 WooCommerce가 필요합니다.",
+    "faq.a3": "<code>accepted</code>·<code>expired</code> 견적 상태와 만료일 워크플로, 유효한 승인 견적의 견적–주문 전환(중복 주문 차단), <code>on-hold</code> 배송비 확인 절차, PDF 견적서 내보내기, 계정별 고정가, CSV 내보내기, 그리고 1년 업데이트와 이메일 지원이 포함된 Freemius 라이선스가 제공됩니다. Pro는 AccountQuote 무료 Core 0.1.0 이상과 WooCommerce가 필요합니다.",
     "faq.q4": "어떤 견적을 주문으로 전환할 수 있나요?",
     "faq.a4": "Pro 애드온에서는 상태가 <code>accepted</code>이고 유효기간이 지나지 않은 견적만 가능합니다. <code>new</code>, <code>replied</code>, <code>expired</code>, <code>closed</code> 상태의 견적은 거부되고, 만료일이 지난 승인 견적도 거부됩니다. 오프라인에서 조건에 합의했다면 먼저 견적을 <code>accepted</code>로 표시하세요. 그 표시가 감사 기준점입니다. 견적 하나는 주문 하나를 만들며, 반복되거나 동시에 들어온 시도는 거부되고 기존 주문은 유지됩니다.",
     "faq.q5": "배송비가 자동으로 계산되거나 합산되나요?",
@@ -1542,7 +1542,7 @@
     "cl.v100.badge": "출시 예정 Pro 1.0.0 · 아직 판매 전",
     "cl.v100.date": "무료 Core 0.1.0 이상 및 WooCommerce 필요",
     "cl.v100.i1": "<code>accepted</code> / <code>expired</code> 견적 상태 및 만료일 워크플로.",
-    "cl.v100.i2": "<code>accepted</code>·미만료 견적의 원클릭 견적–주문 전환: 견적 시점 가격, 중복 주문 차단, 결제 링크 메일.",
+    "cl.v100.i2": "<code>accepted</code>·미만료 견적의 견적–주문 전환: 중복 주문 차단.",
     "cl.v100.i3": "배송비 확인 절차: 배송 검토 플래그와 주문 메모가 붙은 <code>on-hold</code> 주문, 배송비 확인 전 결제 차단, 무료 배송 시 FREE 액션, 배송 필요 상품은 저장된 주소 필요(가상 상품은 비회원 전환 가능).",
     "cl.v100.i4": "PDF 견적서 내보내기.",
     "cl.v100.i5": "계정별 고정가.",
@@ -1573,7 +1573,7 @@
     "nav.all": "すべての製品",
     "hero.eyebrow": "JWON Company · AccountQuote for WooCommerce",
     "hero.h1": "エンタープライズ向けの肥大化なしで、アカウント別B2B価格と見積〜受注を。",
-    "hero.p": "小売向けの決済フローはそのままに、B2Bバイヤーにはアカウント別割引と、すっきりとした見積〜受注のパイプラインを提供します。無料Coreプラグインで始め(WordPress.orgで審査中)、Proを追加するとワンクリック見積〜受注、PDF見積書、アカウント別固定価格、CSVエクスポートが使えます。",
+    "hero.p": "小売向けの決済フローはそのままに、B2Bバイヤーにはアカウント別割引と、すっきりとした見積〜受注のパイプラインを提供します。無料Coreプラグインで始め(WordPress.orgで審査中)、Proを追加すると承認済み・有効期限内見積の受注変換、PDF見積書、アカウント別固定価格、CSVエクスポートが使えます。",
     "hero.cta1": "機能を見る",
     "hero.cta2": "価格を見る",
     "hero.s1": "<strong>無料Core 0.1.0</strong> — WordPress.orgで審査中",
@@ -1592,7 +1592,7 @@
     "step3.h": "見積に返信する",
     "step3.p": "各見積を<code>new</code>、<code>replied</code>、<code>closed</code>のステータスで処理し、メール通知が送られます。無料Coreが見積依頼と返信を担い、Proが<code>accepted</code>と<code>expired</code>のステータスおよび有効期限ワークフローを追加します。",
     "step4.h": "受注に変換する(Pro)",
-    "step4.p": "有効期限内の承認済み見積をワンクリックでWooCommerceの受注に変換します。見積時点の価格スナップショットが使われ、重複受注は防止されます。送料は支払いリクエストの前に別途確定します。",
+    "step4.p": "有効期限内の承認済み見積を管理画面の見積一覧からWooCommerceの受注に変換します。重複受注は防止されます。送料は支払いリクエストの前に別途確定します。",
     "glance.h": "概要",
     "glance.k1": "製品",
     "glance.v1": "AccountQuote for WooCommerce",
@@ -1636,8 +1636,8 @@
     "pro.sub": "見積〜受注の自動化、エクスポート、ライセンスを追加します。AccountQuote無料Core 0.1.0以上とWooCommerceが必要です。",
     "pro.f1t": "<code>Accepted</code> / <code>Expired</code>の見積ステータスと有効期限ワークフロー",
     "pro.f1b": "— Proは<code>accepted</code>と<code>expired</code>の見積ステータス、および見積の有効期限(有効日)ワークフローを追加します。受注変換の前提となる状態です。",
-    "pro.f2t": "ワンクリック見積〜受注",
-    "pro.f2b": "— 有効期限内の承認済み見積をWooCommerceの受注に変換し、バイヤーに支払いリンクをメールします。受注は見積時点の価格スナップショットから作成され、繰り返しや同時の試行でも二重の受注は発生しません。<code>new</code>、<code>replied</code>、<code>expired</code>、<code>closed</code>の見積は拒否され、有効期限を過ぎた承認済み見積も拒否されます。オフラインで条件に合意した場合は、先に見積を<code>accepted</code>にしてください。",
+    "pro.f2t": "見積〜受注変換",
+    "pro.f2b": "— 有効期限内の承認済み見積をWooCommerceの受注に変換します。繰り返しや同時の試行でも二重の受注は発生しません。<code>new</code>、<code>replied</code>、<code>expired</code>、<code>closed</code>の見積は拒否され、有効期限を過ぎた承認済み見積も拒否されます。オフラインで条件に合意した場合は、先に見積を<code>accepted</code>にしてください。",
     "pro.f3t": "送料確認のガード",
     "pro.f3b": "— 送料は自動で計算・加算されません。送料が必要な商品を含む見積では、送料確認フラグと注文メモが付いた<code>on-hold</code>の受注が作成され、送料を入力して確認するまで支払いはブロックされます。送料無料の場合はFREEアクションを明示的に使います。送料が必要な見積には保存済みの顧客住所が必要で、バーチャル商品はゲストでも変換できます。",
     "pro.f4t": "PDF見積書のエクスポート",
@@ -1662,8 +1662,8 @@
     "fcmp.r6": "メール通知",
     "fcmp.r7": "プライバシーツール(個人データのエクスポート / 削除)",
     "fcmp.r8": "通常価格の取り消し線(0.1.1、セール価格のないシンプル商品・バリエーション商品)",
-    "fcmp.r9": "ワンクリック見積〜受注(承認済み・有効期限内の見積)",
-    "fcmp.r10": "見積時点の価格スナップショットと重複受注の防止",
+    "fcmp.r9": "見積〜受注変換(承認済み・有効期限内の見積)",
+    "fcmp.r10": "重複受注の防止",
     "fcmp.r11": "送料確認のガード(確認まで<code>on-hold</code>)",
     "fcmp.r12": "PDF見積書のエクスポート",
     "fcmp.r13": "アカウント別固定価格",
@@ -1689,10 +1689,10 @@
     "pr.c1.cta": "ダウンロード近日公開",
     "pr.c2.title": "Pro · 1サイト",
     "pr.c2.small": "/ 年",
-    "pr.c2.desc": "承認・期限切れの見積ステータスと有効期限ワークフロー、ワンクリック見積〜受注、PDF見積書、アカウント別固定価格、CSVエクスポート。販売前の計画価格で、Freemiusストア開設・チェックアウト承認後に確定します。返金規約は販売開始後、Freemiusの購入手続き画面に表示されます。",
+    "pr.c2.desc": "承認・期限切れの見積ステータスと有効期限ワークフロー、見積〜受注変換、PDF見積書、アカウント別固定価格、CSVエクスポート。販売前の計画価格で、Freemiusストア開設・チェックアウト承認後に確定します。返金規約は販売開始後、Freemiusの購入手続き画面に表示されます。",
     "pr.c2.l1": "無料Coreのすべての機能",
     "pr.c2.l2": "承認・期限切れの見積ステータスと有効期限ワークフロー",
-    "pr.c2.l3": "ワンクリック見積〜受注(承認済み・有効期限内の見積)",
+    "pr.c2.l3": "見積〜受注変換(承認済み・有効期限内の見積)",
     "pr.c2.l4": "送料確認のガード(<code>on-hold</code>)",
     "pr.c2.l5": "PDF見積書のエクスポート",
     "pr.c2.l6": "アカウント別固定価格",
@@ -1725,7 +1725,7 @@
     "cmp.yes": "対応",
     "cmp.no": "非対応",
     "cmp.yesLite": "対応(Lite)",
-    "cmp.d1": "アカウント別割引・固定価格 + ワンクリック見積〜受注 + PDF見積書 + CSVエクスポート",
+    "cmp.d1": "アカウント別割引・固定価格 + 見積〜受注変換 + PDF見積書 + CSVエクスポート",
     "cmp.d2": "見積依頼とPDF(アカウント別割引なし)",
     "cmp.d3": "オールインワンの卸売スイート",
     "cmp.d4": "エンタープライズ向け卸売スイート一式",
@@ -1735,11 +1735,11 @@
     "faq.h2": "よくある質問",
     "faq.lead": "機能、価格、ライセンス、サポートについての率直な回答。",
     "faq.q1": "AccountQuote for WooCommerceとは何ですか?",
-    "faq.a1": "AccountQuote for WooCommerceは、小売のお客様とB2B取引先の両方に販売するストア向けのWordPress・WooCommerceプラグインです。無料Coreは、通常のB2C決済フローを変えずに、アカウント別割引(0〜90%)と見積依頼のワークフローを追加します。オプションのProアドオンは、ワンクリック見積〜受注、送料確認のガード、PDF見積書のエクスポート、アカウント別固定価格、CSVエクスポートを提供します。",
+    "faq.a1": "AccountQuote for WooCommerceは、小売のお客様とB2B取引先の両方に販売するストア向けのWordPress・WooCommerceプラグインです。無料Coreは、通常のB2C決済フローを変えずに、アカウント別割引(0〜90%)と見積依頼のワークフローを追加します。オプションのProアドオンは、見積〜受注変換、送料確認のガード、PDF見積書のエクスポート、アカウント別固定価格、CSVエクスポートを提供します。",
     "faq.q2": "無料Coreには何が含まれますか?",
     "faq.a2": "アカウント別割引(0〜90%)、見積依頼フォームとショートコード(<code>[qd_quote_form]</code>、特定商品は<code>[qd_quote_form product_id=&quot;123&quot;]</code>)、見積専用モード、ステータス付きの管理画面の見積一覧(<code>new</code>、<code>replied</code>、<code>closed</code>)、メール通知、WordPressプライバシーツールの対応(見積データの個人データのエクスポートと削除)が含まれます。無料Core 0.1.0がWordPress.orgで審査中のビルドで、0.1.1がセール価格のないシンプル商品・バリエーション商品の通常価格の取り消し線表示を追加します。Proが<code>accepted</code>と<code>expired</code>のステータスおよび有効期限ワークフローを追加します。",
     "faq.q3": "Proアドオンには何が含まれますか?",
-    "faq.a3": "<code>accepted</code>と<code>expired</code>の見積ステータスと有効期限ワークフロー、有効期限内の承認済み見積のワンクリック見積〜受注(見積時点の価格スナップショット、重複受注の防止、支払いリンクのメール)、<code>on-hold</code>の送料確認のガード、PDF見積書のエクスポート、アカウント別固定価格、CSVエクスポート、そして1年間のアップデートとメールサポートを含むFreemiusライセンスが含まれます。ProはAccountQuote無料Core 0.1.0以上とWooCommerceが必要です。",
+    "faq.a3": "<code>accepted</code>と<code>expired</code>の見積ステータスと有効期限ワークフロー、有効期限内の承認済み見積の見積〜受注変換(重複受注の防止)、<code>on-hold</code>の送料確認のガード、PDF見積書のエクスポート、アカウント別固定価格、CSVエクスポート、そして1年間のアップデートとメールサポートを含むFreemiusライセンスが含まれます。ProはAccountQuote無料Core 0.1.0以上とWooCommerceが必要です。",
     "faq.q4": "どの見積を受注に変換できますか?",
     "faq.a4": "Proアドオンでは、ステータスが<code>accepted</code>で有効期限が過ぎていない見積のみです。<code>new</code>、<code>replied</code>、<code>expired</code>、<code>closed</code>の見積は拒否され、有効期限を過ぎた承認済み見積も拒否されます。オフラインで条件に合意した場合は、先に見積を<code>accepted</code>にしてください。この操作が監査の基準点になります。1つの見積から作成される受注は1件で、繰り返しや同時の試行は拒否され、既存の受注は保持されます。",
     "faq.q5": "送料は自動で計算・加算されますか?",
@@ -1788,7 +1788,7 @@
     "cl.v100.badge": "計画中のPro 1.0.0リリース · 現在は販売前",
     "cl.v100.date": "無料Core 0.1.0以上とWooCommerceが必要",
     "cl.v100.i1": "<code>accepted</code> / <code>expired</code>の見積ステータスと有効期限ワークフロー。",
-    "cl.v100.i2": "<code>accepted</code>で有効期限内の見積のワンクリック見積〜受注: 見積時点の価格スナップショット、重複受注の防止、支払いリンクのメール。",
+    "cl.v100.i2": "<code>accepted</code>で有効期限内の見積の見積〜受注変換: 重複受注の防止。",
     "cl.v100.i3": "送料確認のガード: 送料確認フラグと注文メモが付いた<code>on-hold</code>受注、送料確認までの支払いブロック、送料無料時のFREEアクション、送料が必要な商品には保存済み住所が必要(バーチャル商品はゲストでも変換可)。",
     "cl.v100.i4": "PDF見積書のエクスポート。",
     "cl.v100.i5": "アカウント別固定価格。",
@@ -1819,7 +1819,7 @@
     "nav.all": "Todos los productos",
     "hero.eyebrow": "JWON Company · AccountQuote for WooCommerce",
     "hero.h1": "Precios B2B por cuenta y presupuesto a pedido, sin la complejidad de las suites empresariales.",
-    "hero.p": "Mantenga intacto el proceso de compra minorista y ofrezca a sus clientes B2B descuentos por cuenta y un flujo ordenado de presupuesto a pedido. Empiece gratis con el plugin Core (en revisión en WordPress.org); añada Pro para el presupuesto a pedido en un clic, presupuestos en PDF, precios fijos por cuenta y exportación de CSV.",
+    "hero.p": "Mantenga intacto el proceso de compra minorista y ofrezca a sus clientes B2B descuentos por cuenta y un flujo ordenado de presupuesto a pedido. Empiece gratis con el plugin Core (en revisión en WordPress.org); añada Pro para la conversión de presupuesto a pedido (aceptados y vigentes), presupuestos en PDF, precios fijos por cuenta y exportación de CSV.",
     "hero.cta1": "Ver funciones",
     "hero.cta2": "Ver precios",
     "hero.s1": "<strong>Core gratuito 0.1.0</strong> — en revisión en WordPress.org",
@@ -1838,7 +1838,7 @@
     "step3.h": "Responda al presupuesto",
     "step3.p": "Gestione cada presupuesto con los estados <code>new</code>, <code>replied</code> y <code>closed</code>, con notificaciones por correo. El Core gratuito cubre solicitudes y respuestas; Pro añade los estados <code>accepted</code> y <code>expired</code> y el flujo de fecha de caducidad.",
     "step4.h": "Conviértalo en pedido (Pro)",
-    "step4.p": "Convierta presupuestos aceptados y aún vigentes en pedidos de WooCommerce con un clic, con el precio del presupuesto tal como se envió y protección frente a pedidos duplicados. El envío se confirma por separado antes de la solicitud de pago.",
+    "step4.p": "Convierta presupuestos aceptados y aún vigentes en pedidos de WooCommerce desde la lista de presupuestos del panel, con protección frente a pedidos duplicados. El envío se confirma por separado antes de la solicitud de pago.",
     "glance.h": "Resumen",
     "glance.k1": "Producto",
     "glance.v1": "AccountQuote for WooCommerce",
@@ -1882,8 +1882,8 @@
     "pro.sub": "Añade automatización de presupuesto a pedido, exportaciones y licencia. Requiere AccountQuote Core gratuito 0.1.0 o superior y WooCommerce.",
     "pro.f1t": "Estados de presupuesto <code>Accepted</code> / <code>Expired</code> y flujo de fecha de caducidad",
     "pro.f1b": "— Pro añade los estados de presupuesto <code>accepted</code> y <code>expired</code> y un flujo de fecha de caducidad (fecha de validez), los estados en los que se apoya la conversión.",
-    "pro.f2t": "Presupuesto a pedido en un clic",
-    "pro.f2b": "— Convierta presupuestos aceptados aún vigentes (cuya fecha de validez no ha pasado) en pedidos de WooCommerce y envíe al comprador un enlace de pago por correo. El pedido se crea con el precio del presupuesto tal como se envió, y los intentos repetidos o simultáneos no generan un segundo pedido. Se rechazan los presupuestos <code>new</code>, <code>replied</code>, <code>expired</code> y <code>closed</code>, y también un presupuesto aceptado cuya caducidad ya pasó. Si acuerda las condiciones fuera del sistema, marque antes el presupuesto como <code>accepted</code>.",
+    "pro.f2t": "Conversión de presupuesto a pedido",
+    "pro.f2b": "— Convierta presupuestos aceptados aún vigentes (cuya fecha de validez no ha pasado) en pedidos de WooCommerce desde la lista de presupuestos del panel. Los intentos repetidos o simultáneos no generan un segundo pedido. Se rechazan los presupuestos <code>new</code>, <code>replied</code>, <code>expired</code> y <code>closed</code>, y también un presupuesto aceptado cuya caducidad ya pasó. Si acuerda las condiciones fuera del sistema, marque antes el presupuesto como <code>accepted</code>.",
     "pro.f3t": "Confirmación de envío",
     "pro.f3b": "— El envío no se calcula ni se suma automáticamente. En presupuestos con productos que requieren envío, el pedido se crea como <code>on-hold</code> con una marca de revisión de envío y una nota de pedido, y el pago queda bloqueado hasta que introduzca el coste de envío y lo confirme. Si el envío es gratuito, use la acción FREE explícita. Los presupuestos con productos que requieren envío necesitan una dirección de cliente guardada; los productos virtuales pueden convertirse para invitados.",
     "pro.f4t": "Exportación de presupuestos en PDF",
@@ -1908,8 +1908,8 @@
     "fcmp.r6": "Notificaciones por correo",
     "fcmp.r7": "Herramientas de privacidad (exportación / borrado de datos personales)",
     "fcmp.r8": "Precio habitual tachado (0.1.1, productos simples y variables sin precio de oferta)",
-    "fcmp.r9": "Presupuesto a pedido en un clic (presupuestos aceptados y vigentes)",
-    "fcmp.r10": "Precio del presupuesto tal como se envió y protección frente a pedidos duplicados",
+    "fcmp.r9": "Conversión de presupuesto a pedido (aceptados y vigentes)",
+    "fcmp.r10": "Protección frente a pedidos duplicados",
     "fcmp.r11": "Confirmación de envío (<code>on-hold</code> hasta confirmar)",
     "fcmp.r12": "Exportación de presupuestos en PDF",
     "fcmp.r13": "Precios fijos por cuenta",
@@ -1935,10 +1935,10 @@
     "pr.c1.cta": "Descarga próximamente",
     "pr.c2.title": "Pro · 1 sitio",
     "pr.c2.small": "/ año",
-    "pr.c2.desc": "Estados de presupuesto aceptado/caducado y flujo de fecha de caducidad, presupuesto a pedido en un clic, presupuestos en PDF, precios fijos por cuenta, exportación de CSV. Precio planificado: se confirma tras configurar la tienda de Freemius y aprobar el pago; las condiciones de reembolso se mostrarán al pagar en Freemius cuando la tienda abra.",
+    "pr.c2.desc": "Estados de presupuesto aceptado/caducado y flujo de fecha de caducidad, conversión de presupuesto a pedido (aceptados y vigentes), presupuestos en PDF, precios fijos por cuenta, exportación de CSV. Precio planificado: se confirma tras configurar la tienda de Freemius y aprobar el pago; las condiciones de reembolso se mostrarán al pagar en Freemius cuando la tienda abra.",
     "pr.c2.l1": "Todo lo del Core gratuito",
     "pr.c2.l2": "Estados de presupuesto aceptado/caducado y flujo de fecha de caducidad",
-    "pr.c2.l3": "Presupuesto a pedido en un clic (presupuestos aceptados y vigentes)",
+    "pr.c2.l3": "Conversión de presupuesto a pedido (aceptados y vigentes)",
     "pr.c2.l4": "Confirmación de envío (<code>on-hold</code>)",
     "pr.c2.l5": "Exportación de presupuestos en PDF",
     "pr.c2.l6": "Precios fijos por cuenta",
@@ -1971,7 +1971,7 @@
     "cmp.yes": "Sí",
     "cmp.no": "No",
     "cmp.yesLite": "Sí (Lite)",
-    "cmp.d1": "Descuentos y precios fijos por cuenta + presupuesto a pedido en un clic + presupuestos en PDF + exportación de CSV",
+    "cmp.d1": "Descuentos y precios fijos por cuenta + conversión de presupuesto a pedido + presupuestos en PDF + exportación de CSV",
     "cmp.d2": "Solicitudes de presupuesto y PDF (sin descuentos por cuenta)",
     "cmp.d3": "Suite mayorista todo en uno",
     "cmp.d4": "Suite mayorista empresarial completa",
@@ -1981,11 +1981,11 @@
     "faq.h2": "Preguntas frecuentes",
     "faq.lead": "Respuestas directas sobre funciones, precios, licencias y soporte.",
     "faq.q1": "¿Qué es AccountQuote for WooCommerce?",
-    "faq.a1": "AccountQuote for WooCommerce es un plugin para WordPress y WooCommerce pensado para tiendas que venden tanto a particulares como a cuentas B2B. El Core gratuito añade descuentos por cuenta (0–90 %) y un flujo de solicitud de presupuesto sin cambiar el proceso de pago B2C habitual. El complemento Pro opcional añade presupuesto a pedido en un clic, confirmación de envío, exportación de presupuestos en PDF, precios fijos por cuenta y exportación de CSV.",
+    "faq.a1": "AccountQuote for WooCommerce es un plugin para WordPress y WooCommerce pensado para tiendas que venden tanto a particulares como a cuentas B2B. El Core gratuito añade descuentos por cuenta (0–90 %) y un flujo de solicitud de presupuesto sin cambiar el proceso de pago B2C habitual. El complemento Pro opcional añade conversión de presupuesto a pedido (aceptados y vigentes), confirmación de envío, exportación de presupuestos en PDF, precios fijos por cuenta y exportación de CSV.",
     "faq.q2": "¿Qué incluye el Core gratuito?",
     "faq.a2": "Descuentos por cuenta (0–90 %), el formulario de solicitud de presupuesto y su shortcode (<code>[qd_quote_form]</code>, o <code>[qd_quote_form product_id=&quot;123&quot;]</code> para un producto concreto), el modo solo presupuesto, la lista de presupuestos del panel con estados (<code>new</code>, <code>replied</code>, <code>closed</code>), notificaciones por correo y compatibilidad con las herramientas de privacidad de WordPress (exportación y borrado de datos personales de los presupuestos). El Core gratuito 0.1.0 es la versión enviada a revisión en WordPress.org; 0.1.1 añade el precio habitual tachado en productos simples y variables sin precio de oferta. Pro añade los estados <code>accepted</code> y <code>expired</code> y el flujo de fecha de caducidad.",
     "faq.q3": "¿Qué incluye el complemento Pro?",
-    "faq.a3": "Los estados de presupuesto <code>accepted</code> y <code>expired</code> y el flujo de fecha de caducidad; presupuesto a pedido en un clic para presupuestos aceptados aún vigentes, con el precio tal como se envió, protección frente a pedidos duplicados y un correo con enlace de pago; la confirmación de envío con pedido <code>on-hold</code>; exportación de presupuestos en PDF; precios fijos por cuenta; exportación de CSV; y licencia de Freemius con 1 año de actualizaciones y soporte por correo. Pro requiere AccountQuote Core gratuito 0.1.0 o superior y WooCommerce.",
+    "faq.a3": "Los estados de presupuesto <code>accepted</code> y <code>expired</code> y el flujo de fecha de caducidad; conversión de presupuesto a pedido para presupuestos aceptados aún vigentes, con protección frente a pedidos duplicados; la confirmación de envío con pedido <code>on-hold</code>; exportación de presupuestos en PDF; precios fijos por cuenta; exportación de CSV; y licencia de Freemius con 1 año de actualizaciones y soporte por correo. Pro requiere AccountQuote Core gratuito 0.1.0 o superior y WooCommerce.",
     "faq.q4": "¿Qué presupuestos se pueden convertir en pedido?",
     "faq.a4": "Con el complemento Pro, solo los presupuestos con estado <code>accepted</code> cuya fecha de validez no haya pasado. Se rechazan los presupuestos en estado <code>new</code>, <code>replied</code>, <code>expired</code> o <code>closed</code>, y también un presupuesto aceptado cuya fecha de caducidad ya pasó. Si acuerda las condiciones fuera del sistema, marque antes el presupuesto como <code>accepted</code>: esa marca es el punto de auditoría. Cada presupuesto genera un pedido; un intento repetido o simultáneo se rechaza y se conserva el pedido existente.",
     "faq.q5": "¿El envío se calcula o se suma automáticamente?",
@@ -2034,7 +2034,7 @@
     "cl.v100.badge": "Lanzamiento Pro 1.0.0 planificado · aún no a la venta",
     "cl.v100.date": "Requiere Core gratuito 0.1.0 o superior y WooCommerce",
     "cl.v100.i1": "Estados de presupuesto <code>accepted</code> / <code>expired</code> y flujo de fecha de caducidad.",
-    "cl.v100.i2": "Presupuesto a pedido en un clic para presupuestos <code>accepted</code> y vigentes: precio del presupuesto tal como se envió, protección frente a pedidos duplicados y correo con enlace de pago.",
+    "cl.v100.i2": "Conversión de presupuesto a pedido para presupuestos <code>accepted</code> y vigentes, con protección frente a pedidos duplicados.",
     "cl.v100.i3": "Confirmación de envío: pedido <code>on-hold</code> con marca de revisión de envío y nota de pedido; pago bloqueado hasta confirmar el coste de envío; acción FREE explícita para envío gratuito; dirección guardada obligatoria en productos que requieren envío (los productos virtuales pueden convertirse para invitados).",
     "cl.v100.i4": "Exportación de presupuestos en PDF.",
     "cl.v100.i5": "Precios fijos por cuenta.",
@@ -2065,7 +2065,7 @@
     "nav.all": "Alle Produkte",
     "hero.eyebrow": "JWON Company · AccountQuote for WooCommerce",
     "hero.h1": "Kontoindividuelle B2B-Preise und Angebot zu Auftrag – ohne den Ballast von Enterprise-Suiten.",
-    "hero.p": "Der reguläre Checkout bleibt unberührt, B2B-Kunden erhalten kontoindividuelle Rabatte und einen sauberen Ablauf vom Angebot zum Auftrag. Starten Sie kostenlos mit dem Core-Plugin (in Prüfung bei WordPress.org); mit Pro kommen Angebot zu Auftrag in einem Klick, PDF-Angebote, kontoindividuelle Festpreise und CSV-Export hinzu.",
+    "hero.p": "Der reguläre Checkout bleibt unberührt, B2B-Kunden erhalten kontoindividuelle Rabatte und einen sauberen Ablauf vom Angebot zum Auftrag. Starten Sie kostenlos mit dem Core-Plugin (in Prüfung bei WordPress.org); mit Pro kommen die Umwandlung akzeptierter, noch gültiger Angebote in Aufträge, PDF-Angebote, kontoindividuelle Festpreise und CSV-Export hinzu.",
     "hero.cta1": "Funktionen ansehen",
     "hero.cta2": "Preise ansehen",
     "hero.s1": "<strong>Kostenloser Core 0.1.0</strong> — in Prüfung bei WordPress.org",
@@ -2084,7 +2084,7 @@
     "step3.h": "Auf das Angebot antworten",
     "step3.p": "Bearbeiten Sie jedes Angebot über <code>new</code>, <code>replied</code> und <code>closed</code>, mit E-Mail-Benachrichtigungen. Der kostenlose Core deckt Anfragen und Antworten ab; Pro ergänzt die Status <code>accepted</code> und <code>expired</code> sowie einen Workflow für das Ablaufdatum.",
     "step4.h": "In einen Auftrag umwandeln (Pro)",
-    "step4.p": "Wandeln Sie akzeptierte, noch gültige Angebote mit einem Klick in WooCommerce-Aufträge um – mit dem Preis-Snapshot aus dem Angebot und Schutz vor Doppelaufträgen. Versandkosten werden vor der Zahlungsaufforderung separat bestätigt.",
+    "step4.p": "Wandeln Sie akzeptierte, noch gültige Angebote in der Angebotsliste im Admin in WooCommerce-Aufträge um – mit Schutz vor Doppelaufträgen. Versandkosten werden vor der Zahlungsaufforderung separat bestätigt.",
     "glance.h": "Auf einen Blick",
     "glance.k1": "Produkt",
     "glance.v1": "AccountQuote for WooCommerce",
@@ -2128,8 +2128,8 @@
     "pro.sub": "Ergänzt Automatisierung von Angebot zu Auftrag, Exporte und eine Lizenz. Erfordert AccountQuote Kostenloser Core 0.1.0+ und WooCommerce.",
     "pro.f1t": "Angebotsstatus <code>Accepted</code> / <code>Expired</code> und Workflow für das Ablaufdatum",
     "pro.f1b": "— Pro ergänzt die Angebotsstatus <code>accepted</code> und <code>expired</code> sowie einen Workflow für das Ablaufdatum (Gültigkeitsdatum) von Angeboten – die Zustände, auf denen die Umwandlung aufbaut.",
-    "pro.f2t": "Angebot zu Auftrag in einem Klick",
-    "pro.f2b": "— Wandeln Sie akzeptierte, noch gültige Angebote (Gültigkeitsdatum nicht überschritten) in WooCommerce-Aufträge um und senden Sie dem Kunden einen Zahlungslink per E-Mail. Der Auftrag entsteht aus dem Preis-Snapshot des Angebots, und wiederholte oder gleichzeitige Versuche erzeugen keinen zweiten Auftrag. Angebote mit Status <code>new</code>, <code>replied</code>, <code>expired</code> oder <code>closed</code> werden abgelehnt, ebenso ein akzeptiertes Angebot nach Ablauf. Wenn Sie Konditionen außerhalb des Systems vereinbaren, markieren Sie das Angebot zuerst als <code>accepted</code>.",
+    "pro.f2t": "Umwandlung von Angeboten in Aufträge",
+    "pro.f2b": "— Wandeln Sie akzeptierte, noch gültige Angebote (Gültigkeitsdatum nicht überschritten) in WooCommerce-Aufträge um. Wiederholte oder gleichzeitige Versuche erzeugen keinen zweiten Auftrag. Angebote mit Status <code>new</code>, <code>replied</code>, <code>expired</code> oder <code>closed</code> werden abgelehnt, ebenso ein akzeptiertes Angebot nach Ablauf. Wenn Sie Konditionen außerhalb des Systems vereinbaren, markieren Sie das Angebot zuerst als <code>accepted</code>.",
     "pro.f3t": "Versandbestätigung",
     "pro.f3b": "— Versandkosten werden nicht automatisch berechnet oder addiert. Bei Angeboten mit versandpflichtigen Produkten entsteht der Auftrag als <code>on-hold</code> mit Versandprüfungs-Flag und Auftragsnotiz; die Zahlung bleibt gesperrt, bis Sie die Versandkosten eingeben und bestätigen. Bei kostenlosem Versand nutzen Sie die ausdrückliche FREE-Aktion. Angebote mit versandpflichtigen Produkten benötigen eine gespeicherte Kundenadresse; virtuelle Produkte lassen sich auch für Gäste umwandeln.",
     "pro.f4t": "Export von PDF-Angeboten",
@@ -2154,8 +2154,8 @@
     "fcmp.r6": "E-Mail-Benachrichtigungen",
     "fcmp.r7": "Datenschutzwerkzeuge (Export / Löschung personenbezogener Daten)",
     "fcmp.r8": "Regulärer Preis durchgestrichen (0.1.1, einfache und variable Produkte ohne Angebotspreis)",
-    "fcmp.r9": "Angebot zu Auftrag in einem Klick (akzeptierte, noch gültige Angebote)",
-    "fcmp.r10": "Preis-Snapshot aus dem Angebot und Schutz vor Doppelaufträgen",
+    "fcmp.r9": "Umwandlung von Angeboten in Aufträge (akzeptierte, noch gültige)",
+    "fcmp.r10": "Schutz vor Doppelaufträgen",
     "fcmp.r11": "Versandbestätigung (<code>on-hold</code> bis zur Bestätigung)",
     "fcmp.r12": "Export von PDF-Angeboten",
     "fcmp.r13": "Kontoindividuelle Festpreise",
@@ -2181,10 +2181,10 @@
     "pr.c1.cta": "Download in Kürze",
     "pr.c2.title": "Pro · 1 Website",
     "pr.c2.small": "/ Jahr",
-    "pr.c2.desc": "Status „akzeptiert“/„abgelaufen“ und Workflow für das Ablaufdatum, Angebot zu Auftrag in einem Klick, PDF-Angebote, kontoindividuelle Festpreise, CSV-Export. Geplanter Preis — endgültig nach Freemius-Store-Einrichtung und Checkout-Genehmigung; Erstattungsbedingungen werden nach Eröffnung des Stores beim Freemius-Checkout angezeigt.",
+    "pr.c2.desc": "Status „akzeptiert“/„abgelaufen“ und Workflow für das Ablaufdatum, Umwandlung akzeptierter, noch gültiger Angebote in Aufträge, PDF-Angebote, kontoindividuelle Festpreise, CSV-Export. Geplanter Preis — endgültig nach Freemius-Store-Einrichtung und Checkout-Genehmigung; Erstattungsbedingungen werden nach Eröffnung des Stores beim Freemius-Checkout angezeigt.",
     "pr.c2.l1": "Alles aus dem kostenlosen Core",
     "pr.c2.l2": "Status „akzeptiert“/„abgelaufen“ und Workflow für das Ablaufdatum",
-    "pr.c2.l3": "Angebot zu Auftrag in einem Klick (akzeptierte, noch gültige Angebote)",
+    "pr.c2.l3": "Umwandlung von Angeboten in Aufträge (akzeptierte, noch gültige)",
     "pr.c2.l4": "Versandbestätigung (<code>on-hold</code>)",
     "pr.c2.l5": "Export von PDF-Angeboten",
     "pr.c2.l6": "Kontoindividuelle Festpreise",
@@ -2217,7 +2217,7 @@
     "cmp.yes": "Ja",
     "cmp.no": "Nein",
     "cmp.yesLite": "Ja (Lite)",
-    "cmp.d1": "Kontoindividuelle Rabatte und Festpreise + Angebot zu Auftrag in einem Klick + PDF-Angebote + CSV-Export",
+    "cmp.d1": "Kontoindividuelle Rabatte und Festpreise + Angebot-zu-Auftrag-Umwandlung + PDF-Angebote + CSV-Export",
     "cmp.d2": "Angebotsanfragen und PDFs (keine kontoindividuellen Rabatte)",
     "cmp.d3": "All-in-One-Großhandels-Suite",
     "cmp.d4": "Vollständige Enterprise-Großhandels-Suite",
@@ -2227,11 +2227,11 @@
     "faq.h2": "Häufig gestellte Fragen",
     "faq.lead": "Klare Antworten zu Funktionen, Preisen, Lizenzen und Support.",
     "faq.q1": "Was ist AccountQuote for WooCommerce?",
-    "faq.a1": "AccountQuote for WooCommerce ist ein WordPress- und WooCommerce-Plugin für Shops, die sowohl an Privatkunden als auch an B2B-Geschäftskunden verkaufen. Der kostenlose Core ergänzt kontoindividuelle Rabatte (0–90 %) und einen Angebotsanfrage-Workflow, ohne den regulären B2C-Checkout zu verändern. Das optionale Pro-Add-on ergänzt Angebot zu Auftrag in einem Klick, die Versandbestätigung, den Export von PDF-Angeboten, kontoindividuelle Festpreise und CSV-Export.",
+    "faq.a1": "AccountQuote for WooCommerce ist ein WordPress- und WooCommerce-Plugin für Shops, die sowohl an Privatkunden als auch an B2B-Geschäftskunden verkaufen. Der kostenlose Core ergänzt kontoindividuelle Rabatte (0–90 %) und einen Angebotsanfrage-Workflow, ohne den regulären B2C-Checkout zu verändern. Das optionale Pro-Add-on ergänzt die Umwandlung akzeptierter, noch gültiger Angebote in Aufträge, die Versandbestätigung, den Export von PDF-Angeboten, kontoindividuelle Festpreise und CSV-Export.",
     "faq.q2": "Was ist im kostenlosen Core enthalten?",
     "faq.a2": "Kontoindividuelle Rabatte (0–90 %), das Angebotsformular und der Shortcode (<code>[qd_quote_form]</code> bzw. <code>[qd_quote_form product_id=&quot;123&quot;]</code> für ein bestimmtes Produkt), der reine Angebotsmodus, die Angebotsliste im Admin mit Status (<code>new</code>, <code>replied</code>, <code>closed</code>), E-Mail-Benachrichtigungen und Unterstützung der WordPress-Datenschutzwerkzeuge (Export und Löschung personenbezogener Daten für Angebotsdaten). Kostenloser Core 0.1.0 ist der bei WordPress.org zur Prüfung eingereichte Build; 0.1.1 ergänzt den durchgestrichenen regulären Preis für einfache und variable Produkte ohne Angebotspreis. Pro ergänzt die Status <code>accepted</code> und <code>expired</code> sowie einen Workflow für das Ablaufdatum.",
     "faq.q3": "Was enthält das Pro-Add-on?",
-    "faq.a3": "Die Angebotsstatus <code>accepted</code> und <code>expired</code> sowie den Workflow für das Ablaufdatum; Angebot zu Auftrag in einem Klick für akzeptierte, noch gültige Angebote mit Preis-Snapshot, Schutz vor Doppelaufträgen und einer E-Mail mit Zahlungslink; die Versandbestätigung mit <code>on-hold</code>-Auftrag; den Export von PDF-Angeboten; kontoindividuelle Festpreise; CSV-Export; und Freemius-Lizenzierung mit 1 Jahr Updates und E-Mail-Support. Pro erfordert AccountQuote Kostenloser Core 0.1.0+ und WooCommerce.",
+    "faq.a3": "Die Angebotsstatus <code>accepted</code> und <code>expired</code> sowie den Workflow für das Ablaufdatum; die Umwandlung akzeptierter, noch gültiger Angebote in Aufträge mit Schutz vor Doppelaufträgen; die Versandbestätigung mit <code>on-hold</code>-Auftrag; den Export von PDF-Angeboten; kontoindividuelle Festpreise; CSV-Export; und Freemius-Lizenzierung mit 1 Jahr Updates und E-Mail-Support. Pro erfordert AccountQuote Kostenloser Core 0.1.0+ und WooCommerce.",
     "faq.q4": "Welche Angebote lassen sich in einen Auftrag umwandeln?",
     "faq.a4": "Mit dem Pro-Add-on nur Angebote mit Status <code>accepted</code>, deren Gültigkeitsdatum nicht überschritten ist. Angebote mit Status <code>new</code>, <code>replied</code>, <code>expired</code> oder <code>closed</code> werden abgelehnt, ebenso ein akzeptiertes Angebot nach Ablauf. Wenn Sie Konditionen außerhalb des Systems vereinbaren, markieren Sie das Angebot zuerst als <code>accepted</code> – diese Markierung ist der Prüfpunkt. Aus jedem Angebot entsteht ein Auftrag; ein wiederholter oder gleichzeitiger Versuch wird abgelehnt und der bestehende Auftrag bleibt erhalten.",
     "faq.q5": "Werden Versandkosten automatisch berechnet oder addiert?",
@@ -2280,7 +2280,7 @@
     "cl.v100.badge": "Geplantes Pro-1.0.0-Release · noch nicht im Verkauf",
     "cl.v100.date": "Erfordert Kostenlosen Core 0.1.0+ und WooCommerce",
     "cl.v100.i1": "Angebotsstatus <code>accepted</code> / <code>expired</code> und Workflow für das Ablaufdatum.",
-    "cl.v100.i2": "Angebot zu Auftrag in einem Klick für <code>accepted</code>-Angebote innerhalb der Gültigkeit: Preis-Snapshot aus dem Angebot, Schutz vor Doppelaufträgen und E-Mail mit Zahlungslink.",
+    "cl.v100.i2": "Umwandlung von <code>accepted</code>-Angeboten innerhalb der Gültigkeit in Aufträge, mit Schutz vor Doppelaufträgen.",
     "cl.v100.i3": "Versandbestätigung: <code>on-hold</code>-Auftrag mit Versandprüfungs-Flag und Auftragsnotiz; Zahlung gesperrt bis zur Bestätigung der Versandkosten; ausdrückliche FREE-Aktion bei kostenlosem Versand; gespeicherte Adresse für versandpflichtige Produkte erforderlich (virtuelle Produkte auch für Gäste umwandelbar).",
     "cl.v100.i4": "Export von PDF-Angeboten.",
     "cl.v100.i5": "Kontoindividuelle Festpreise.",

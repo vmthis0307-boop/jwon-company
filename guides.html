@@ -163,7 +163,7 @@
             "name": "Is there a free version of AccountQuote for WooCommerce?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, from the day WordPress.org approves the submission. The free core (0.1.0, submitted for WordPress.org review and still awaiting approval) includes per-account discounts (0–90%), the quote request form and shortcode ([qd_quote_form]), quote-only mode, admin quote statuses (new, replied, closed) and email notifications, and it becomes installable from WordPress.org once approved. The planned Pro 1.0.0 add-on adds the accepted and expired quote statuses and expiry date workflow, 1-click quote-to-order, per-account fixed pricing, PDF quote export and CSV export."
+              "text": "Yes, from the day WordPress.org approves the submission. The free core (0.1.0, submitted for WordPress.org review and still awaiting approval) includes per-account discounts (0–90%), the quote request form and shortcode ([qd_quote_form]), quote-only mode, admin quote statuses (new, replied, closed) and email notifications, and it becomes installable from WordPress.org once approved. The planned Pro 1.0.0 add-on adds the accepted and expired quote statuses and expiry date workflow, quote-to-order conversion for accepted, unexpired quotes, per-account fixed pricing, PDF quote export and CSV export."
             }
           },
           {
@@ -740,7 +740,7 @@
           <h4>What the free core does not do</h4>
           <p>Setting expectations up front avoids a broken workflow later:</p>
           <ul class="plain-list">
-            <li>It does not convert a quote into a WooCommerce order. The planned Pro 1.0.0 add-on adds 1-click Quote-to-Order for accepted, unexpired quotes, with guards that refuse variable-parent, grouped and external products and an unintended zero base price.</li>
+            <li>It does not convert a quote into a WooCommerce order. The planned Pro 1.0.0 add-on adds Quote-to-Order conversion for accepted, unexpired quotes, with guards that refuse variable-parent, grouped and external products and an unintended zero base price.</li>
             <li>It does not export PDF quotes. The planned Pro 1.0.0 add-on adds a clean buyer PDF; a logo or terms block is not part of it, and the export is refused for quotes that contain a grouped or external product.</li>
             <li>It does not price by WordPress user role or order quantity. Discounts are per account: a percentage (0–90%) in the free core, plus a fixed price per account in the Pro add-on.</li>
             <li>Quote and pricing data stay in your WordPress database. The free core does not add tracking or send quote data to another service.</li>
@@ -755,14 +755,14 @@
           <h3>How to Handle WooCommerce Shipping When Converting a B2B Quote to an Order</h3>
           <div class="answer-box">
             <div class="answer-label">Short answer</div>
-            <p>When a B2B quote becomes a WooCommerce order, shipping is often not part of the negotiated price. The planned AccountQuote Pro 1.0.0 add-on converts only <code>accepted</code> quotes whose validity date has not passed, builds the order from the quote's price snapshot, and — if the quote includes products that need shipping — creates the order as <strong><code>on-hold</code></strong> with a shipping-review flag. Payment is blocked twice until an admin either enters and confirms the shipping cost or explicitly confirms free shipping; only then does the order move to <code>pending</code> and a payment link go out. Shipping is never calculated automatically.</p>
+            <p>When a B2B quote becomes a WooCommerce order, shipping is often not part of the negotiated price. The planned AccountQuote Pro 1.0.0 add-on converts only <code>accepted</code> quotes whose validity date has not passed, creates the order for the quote's customer, and — if the quote includes products that need shipping — creates the order as <strong><code>on-hold</code></strong> with a shipping-review flag. Payment is blocked twice until an admin either enters and confirms the shipping cost or explicitly confirms free shipping; only then does the order move to <code>pending</code>. Shipping is never calculated automatically.</p>
           </div>
 
           <h4>Why shipping is the hard part of quote-to-order</h4>
           <p>Quotes are negotiated on product prices. Freight usually is not: it depends on pallets, destination, carrier rates or a flat agreement you keep offline. If a quote-to-order tool silently adds a live shipping rate, the order total can disagree with what the buyer signed. If it adds no shipping at all and lets the buyer pay immediately, the store can be stuck invoicing freight separately — or eating it.</p>
           <p>AccountQuote Pro takes a third path: <strong>it refuses to guess</strong>. Shipping is added by a human, on purpose, before the payment request is unlocked.</p>
 
-          <h4>What happens when you click &ldquo;Create Order &amp; Send Payment Link&rdquo;</h4>
+          <h4>What happens when you convert an accepted quote</h4>
           <ol class="steps">
             <li>
               <h5>Eligibility check</h5>
@@ -774,7 +774,7 @@
             </li>
             <li>
               <h5>Order creation</h5>
-              <p>WooCommerce creates the order from the quote's price snapshot, mapped to the customer's account; tax is recalculated on the customer's saved billing or shipping address. A repeated or concurrent attempt creates no second order — the quote is locked against a second conversion.</p>
+              <p>WooCommerce creates the order for the quote's customer account; tax is recalculated on the customer's saved billing or shipping address. A repeated or concurrent attempt creates no second order — the quote is locked against a second conversion.</p>
             </li>
             <li>
               <h5>Shipping review, not shipping calculation</h5>
@@ -857,7 +857,7 @@
               </tbody>
             </table>
           </div>
-          <p>Then send the customer the payment link. The customer sees guidance in My Account, in the email, and in the customer note written when the hold is released.</p>
+          <p>Then the order leaves hold: the customer sees the update in My Account and in the customer note written when the hold is released.</p>
 
           <h4>The flow at a glance</h4>
           <ol class="steps">
@@ -867,7 +867,7 @@
             </li>
             <li>
               <h5>Eligibility and address check</h5>
-              <p>A virtual-only quote converts to a <code>pending</code> order with a payment link. A quote with shippable products needs a saved customer address; without one, conversion is refused.</p>
+              <p>A virtual-only quote converts to a <code>pending</code> order the buyer can pay. A quote with shippable products needs a saved customer address; without one, conversion is refused.</p>
             </li>
             <li>
               <h5>Shipping review hold</h5>
@@ -895,7 +895,7 @@
           <h3>AccountQuote vs. B2BKing vs. Wholesale Suite vs. WholesaleX: Lean Quoting Without Suite Bloat (2026)</h3>
           <div class="answer-box">
             <div class="answer-label">Short answer</div>
-            <p>If all you need is a B2B quoting workflow beside a working B2C checkout — per-account pricing, a quote request form, and a one-click convert of accepted quotes into orders with shipping checked first — <strong>AccountQuote</strong> is planned as the leanest paid option at <strong>$49/year (1 site) or $99/year (5 sites), excl. VAT</strong>, with a free core submitted for WordPress.org review; those prices are planned, and they become final only when the Freemius store setup and checkout approval are complete. <strong><a href="https://getwholesalex.com/pricing/" target="_blank" rel="noopener noreferrer">WholesaleX</a> ($129/yr, 1 site)</strong>, <strong><a href="https://kingsplugins.com/woocommerce-wholesale/b2bking/pricing/" target="_blank" rel="noopener noreferrer">B2BKing</a> ($199/yr introductory, 1 site; $299.50 regular)</strong>, and <strong><a href="https://wholesalesuiteplugin.com/bundle/" target="_blank" rel="noopener noreferrer">Wholesale Suite</a> ($299/yr introductory, All Access Bundle; $598 regular)</strong> are broader wholesale suites: <strong>First-year $129–$299/yr list ($103–$299/yr as shown at check); renewal $129–$598/yr at regular rates</strong> (WholesaleX $129, B2BKing $299.50, Wholesale Suite Bundle $598). They bring more features (and a higher first-year and renewal bill), which only pays off if you will use those features.</p>
+            <p>If all you need is a B2B quoting workflow beside a working B2C checkout — per-account pricing, a quote request form, and a conversion of accepted quotes into orders with shipping checked first — <strong>AccountQuote</strong> is planned as the leanest paid option at <strong>$49/year (1 site) or $99/year (5 sites), excl. VAT</strong>, with a free core submitted for WordPress.org review; those prices are planned, and they become final only when the Freemius store setup and checkout approval are complete. <strong><a href="https://getwholesalex.com/pricing/" target="_blank" rel="noopener noreferrer">WholesaleX</a> ($129/yr, 1 site)</strong>, <strong><a href="https://kingsplugins.com/woocommerce-wholesale/b2bking/pricing/" target="_blank" rel="noopener noreferrer">B2BKing</a> ($199/yr introductory, 1 site; $299.50 regular)</strong>, and <strong><a href="https://wholesalesuiteplugin.com/bundle/" target="_blank" rel="noopener noreferrer">Wholesale Suite</a> ($299/yr introductory, All Access Bundle; $598 regular)</strong> are broader wholesale suites: <strong>First-year $129–$299/yr list ($103–$299/yr as shown at check); renewal $129–$598/yr at regular rates</strong> (WholesaleX $129, B2BKing $299.50, Wholesale Suite Bundle $598). They bring more features (and a higher first-year and renewal bill), which only pays off if you will use those features.</p>
           </div>
 
           <h4>The 2026 price and scope table (1 site, USD, excl. tax)</h4>
@@ -995,7 +995,7 @@
                   <td>Suite-dependent</td>
                 </tr>
                 <tr>
-                  <td>1-click quote → order + payment link</td>
+                  <td>Quote → order conversion</td>
                   <td>Planned — Pro 1.0.0 (accepted and unexpired only; product-type and zero-price guards apply)</td>
                   <td>Suite-dependent</td>
                 </tr>
@@ -1075,7 +1075,7 @@
           <h3>AccountQuote vs WholesaleX (2026): Lean Quoting vs an All-in-One Wholesale Toolkit</h3>
           <div class="answer-box">
             <div class="answer-label">Short answer</div>
-            <p>AccountQuote is a narrow quoting tool: per-account discounts in a free core, plus a planned Pro 1.0.0 add-on (planned $49/year for one site, not on sale yet) that turns an accepted, unexpired quote into an order with a payment link and holds shipping for review. <a href="https://getwholesalex.com/pricing/" target="_blank" rel="noopener noreferrer">WholesaleX</a> ($129/year list for one site) is an all-in-one wholesale toolkit — pricing rules, bulk order form, wallet, subaccounts and a quote conversation. Choose by scope, not by feature count.</p>
+            <p>AccountQuote is a narrow quoting tool: per-account discounts in a free core, plus a planned Pro 1.0.0 add-on (planned $49/year for one site, not on sale yet) that turns an accepted, unexpired quote into an order and holds shipping for review. <a href="https://getwholesalex.com/pricing/" target="_blank" rel="noopener noreferrer">WholesaleX</a> ($129/year list for one site) is an all-in-one wholesale toolkit — pricing rules, bulk order form, wallet, subaccounts and a quote conversation. Choose by scope, not by feature count.</p>
           </div>
           <h4>Price (1 site, USD, excl. tax, read December 17, 2026)</h4>
           <div class="table-scroll">
@@ -1152,7 +1152,7 @@
                 </tr>
                 <tr>
                   <td>Turning a quote into an order</td>
-                  <td>Admin-side: one click on an <code>accepted</code> quote whose validity date has not passed builds the order from the quote's price snapshot and emails the buyer a payment link; a repeated or concurrent click does not create a second order</td>
+                  <td>Admin-side: converting an <code>accepted</code> quote whose validity date has not passed creates the order for the quote's customer; a repeated or concurrent attempt does not create a second order</td>
                   <td>The vendor's feature page states that accepted offers can be converted into WooCommerce orders within the quote conversation</td>
                 </tr>
                 <tr>
@@ -1195,7 +1195,7 @@
               <ul>
                 <li><strong>The quote path is free.</strong> Quote requests, statuses (<code>new</code>, <code>replied</code>, <code>closed</code>) and email alerts are in the free core, not behind a paid plan; Pro adds the <code>accepted</code>/<code>expired</code> statuses and the expiry date workflow.</li>
                 <li><strong>Per-account pricing without roles.</strong> One percentage per customer account (0–90%) in the free core, plus a fixed price per account in Pro.</li>
-                <li><strong>The conversion is admin-side and sends the payment link.</strong> For accepted, unexpired quotes only — no rebuilding the order in the WooCommerce admin.</li>
+                <li><strong>The conversion is admin-side.</strong> For accepted, unexpired quotes only — no rebuilding the order in the WooCommerce admin.</li>
                 <li><strong>Shipping is confirmed by a human before money moves.</strong> Shippable quotes convert to <code>on-hold</code> orders and payment stays blocked until you set the shipping cost.</li>
                 <li><strong>Smaller bill on planned pricing.</strong> $49/year planned for one site against $129/year list.</li>
               </ul>
@@ -1207,7 +1207,7 @@
 
           <h4>Who should choose which</h4>
           <ul class="plain-list">
-            <li><strong>Choose AccountQuote</strong> if the store is mostly B2C with a set of trade accounts, you need per-account prices and a quote request path that leaves the B2C cart and checkout untouched, you want the accepted quote to become an order with a payment link, and you will not use a bulk order grid or a wallet.</li>
+            <li><strong>Choose AccountQuote</strong> if the store is mostly B2C with a set of trade accounts, you need per-account prices and a quote request path that leaves the B2C cart and checkout untouched, you want the accepted quote to become an order, and you will not use a bulk order grid or a wallet.</li>
             <li><strong>Choose WholesaleX</strong> if the store is B2B-first, buyers order from a product grid, you want price rules by role and quantity in one toolkit, and the higher yearly bill is covered by features you will actually switch on.</li>
             <li><strong>A useful test</strong>: list the five pricing rules you will configure in the next month. If any of them is &ldquo;quantity above X&rdquo;, &ldquo;cart over Y&rdquo; or &ldquo;this payment method&rdquo;, AccountQuote cannot express it — go to WholesaleX.</li>
           </ul>
@@ -1290,8 +1290,8 @@
                 </tr>
                 <tr>
                   <td>Turning it into an order</td>
-                  <td>Admin-side one click on an <code>accepted</code>, unexpired quote; the order is built from the quote's price snapshot and the buyer gets a payment link</td>
-                  <td>The buyer adds the offer to the cart and checks out. B2BKing's support team stated in an August 2025 reply that there is no direct one-click conversion without customer involvement; an invoice gateway can take orders without immediate payment</td>
+                  <td>Admin-side conversion of an <code>accepted</code>, unexpired quote into an order</td>
+                  <td>The buyer adds the offer to the cart and checks out. B2BKing's support team stated in an August 2025 reply that there is no direct quote-to-order conversion without customer involvement; an invoice gateway can take orders without immediate payment</td>
                 </tr>
                 <tr>
                   <td>Shipping</td>
@@ -1332,7 +1332,7 @@
               <h4>Where AccountQuote is the better buy</h4>
               <ul>
                 <li><strong>Quote requests without buying a suite.</strong> The quote path with the free core statuses (<code>new</code>, <code>replied</code>, <code>closed</code>) is in the free core; Pro adds <code>accepted</code>/<code>expired</code> statuses and the expiry date workflow. In B2BKing the quote button is a Pro feature.</li>
-                <li><strong>The admin keeps the last step.</strong> You convert an accepted, unexpired quote yourself and send the payment link, instead of waiting for the buyer to go back to the cart.</li>
+                <li><strong>The admin keeps the last step.</strong> You convert an accepted, unexpired quote yourself, instead of waiting for the buyer to go back to the cart.</li>
                 <li><strong>Shipping is confirmed before the buyer can pay.</strong> Shippable quotes become <code>on-hold</code> orders with payment blocked at two WooCommerce filter layers until you set the shipping cost.</li>
                 <li><strong>A small bill for a small job</strong> — a planned $49/year for one site against $199/year introductory ($299.50 list).</li>
               </ul>
@@ -1437,7 +1437,7 @@
                 </tr>
                 <tr>
                   <td>Turning a quote into an order</td>
-                  <td>Admin-side one click on an <code>accepted</code>, unexpired quote; order built from the price snapshot; payment link emailed; repeat clicks create no second order</td>
+                  <td>Admin-side conversion of an <code>accepted</code>, unexpired quote; the order is created for the quote's customer; repeat attempts create no second order</td>
                   <td>Convert the quote into a WooCommerce order once it is approved, keeping the items and quantities already agreed</td>
                 </tr>
                 <tr>
@@ -1482,7 +1482,7 @@
               <ul>
                 <li><strong>You are not running a wholesale program.</strong> AccountQuote prices named accounts and handles quotes; it does not ask you to set up roles, price levels or approval flows.</li>
                 <li><strong>You want the quote path to sit beside a working B2C checkout.</strong> Quote requests are stored as quotes, not cart items, so the retail cart and checkout are untouched.</li>
-                <li><strong>The admin keeps the last step.</strong> Converting an accepted, unexpired quote and emailing the payment link is one click, and shipping is confirmed before the buyer can pay.</li>
+                <li><strong>The admin keeps the last step.</strong> You convert an accepted, unexpired quote yourself, and shipping is confirmed before the buyer can pay.</li>
                 <li><strong>Per-account prices instead of a wholesale role.</strong> Wholesale Suite's free Wholesale Prices plugin works by giving customers a &ldquo;Wholesale Customer&rdquo; role and setting wholesale prices for that role; AccountQuote's free core sets a percentage on the individual customer account, so two trade accounts can have different prices without separate roles.</li>
                 <li><strong>The bill matches the job</strong> — a planned $49/year for one site, with quote requests already in the free core, against $99/year for the Quotes plugin alone or $299/year for the bundle.</li>
               </ul>
@@ -1555,7 +1555,7 @@
           </details>
           <details class="faq-item">
             <summary>Is there a free version of AccountQuote for WooCommerce?</summary>
-            <p>Yes, from the day WordPress.org approves the submission. The free core (0.1.0, submitted for WordPress.org review and still awaiting approval) includes per-account discounts (0–90%), the quote request form and shortcode ([qd_quote_form]), quote-only mode, admin quote statuses (new, replied, closed) and email notifications, and it becomes installable from WordPress.org once approved. The planned Pro 1.0.0 add-on adds the accepted and expired quote statuses and expiry date workflow, 1-click quote-to-order, per-account fixed pricing, PDF quote export and CSV export.</p>
+            <p>Yes, from the day WordPress.org approves the submission. The free core (0.1.0, submitted for WordPress.org review and still awaiting approval) includes per-account discounts (0–90%), the quote request form and shortcode ([qd_quote_form]), quote-only mode, admin quote statuses (new, replied, closed) and email notifications, and it becomes installable from WordPress.org once approved. The planned Pro 1.0.0 add-on adds the accepted and expired quote statuses and expiry date workflow, quote-to-order conversion for accepted, unexpired quotes, per-account fixed pricing, PDF quote export and CSV export.</p>
           </details>
           <details class="faq-item">
             <summary>Does AccountQuote price by WordPress user role or order quantity?</summary>
