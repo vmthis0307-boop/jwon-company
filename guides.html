@@ -114,7 +114,7 @@
             "name": "Which quotes can be converted into WooCommerce orders?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "With the Pro add-on (1.0.0), only quotes in accepted status whose validity date has not passed. New, replied, expired and closed quotes are refused, and an expired quote is refused even if its status still reads accepted. If terms were agreed offline, mark the quote accepted first."
+              "text": "With the planned Pro 1.0.0 add-on, only quotes in accepted status whose validity date has not passed. New, replied, expired and closed quotes are refused, and an expired quote is refused even if its status still reads accepted. Conversion is also refused when a quote line points at a variable parent, a grouped product or an external product, and when a product's base price is 0.00 with no explicit fixed or agreed price set (an intentional 0.00 free item is allowed). The PDF export refuses grouped and external products by the same rule. If terms were agreed offline, mark the quote accepted first."
             }
           },
           {
@@ -146,7 +146,7 @@
             "name": "Is AccountQuote really $49 per year?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. AccountQuote Pro is $49 per year for one site and $99 per year for five sites, excluding VAT, with a free core plugin submitted for WordPress.org review. Payments and invoices are handled by Freemius (Merchant of Record); refund terms are shown at Freemius checkout."
+              "text": "Not yet. $49 per year for one site and $99 per year for five sites, excluding VAT, is planned pricing, and it becomes final only once the Freemius store setup and checkout approval are complete. The free core plugin is submitted for WordPress.org review. When the store opens, payments and invoices will be handled by Freemius (Merchant of Record) and refund terms will be shown at Freemius checkout."
             }
           },
           {
@@ -154,7 +154,7 @@
             "name": "How does AccountQuote compare with B2BKing's price?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "B2BKing's Startup plan for one site is $199 per year at the introductory rate (normally $299.50), while AccountQuote Pro is $49 per year. B2BKing is a broader suite with features such as group pricing and subaccounts that AccountQuote does not implement."
+              "text": "B2BKing's Startup plan for one site is $199 per year at the introductory rate (normally $299.50), while AccountQuote Pro is planned at $49 per year. B2BKing is a broader suite with features such as group pricing and subaccounts that AccountQuote does not implement."
             }
           },
           {
@@ -162,7 +162,7 @@
             "name": "Is there a free version of AccountQuote for WooCommerce?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. The free core (0.1.0, submitted for WordPress.org review) includes per-account discounts (0–90%), the quote request form and shortcode ([qd_quote_form]), quote-only mode, admin quote statuses (new, replied, closed) and email notifications. The Pro add-on adds the accepted and expired quote statuses and expiry date workflow, 1-click quote-to-order, per-account fixed pricing, PDF quote export and CSV export."
+              "text": "Yes, from the day WordPress.org approves the submission. The free core (0.1.0, submitted for WordPress.org review and still awaiting approval) includes per-account discounts (0–90%), the quote request form and shortcode ([qd_quote_form]), quote-only mode, admin quote statuses (new, replied, closed) and email notifications, and it becomes installable from WordPress.org once approved. The planned Pro 1.0.0 add-on adds the accepted and expired quote statuses and expiry date workflow, 1-click quote-to-order, per-account fixed pricing, PDF quote export and CSV export."
             }
           },
           {
@@ -178,7 +178,7 @@
             "name": "Is AccountQuote cheaper than WholesaleX?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "On list price, yes: AccountQuote Pro is $49 per year for one site and WholesaleX is $129 per year for one site, both excluding tax. WholesaleX's pricing page showed a promotional $103 per year when checked on December 17, 2026, and states that renewals are at full price. WholesaleX also includes features AccountQuote does not, such as a bulk order form, wallet, subaccounts and group or quantity price rules."
+              "text": "On planned pricing, yes: AccountQuote Pro is planned at $49 per year for one site and WholesaleX is $129 per year for one site, both excluding tax; the AccountQuote figure becomes final only when the Freemius store and checkout are approved. WholesaleX's pricing page showed a promotional $103 per year when checked on December 17, 2026, and states that renewals are at full price. WholesaleX also includes features AccountQuote does not, such as a bulk order form, wallet, subaccounts and group or quantity price rules."
             }
           },
           {
@@ -316,6 +316,17 @@
       color: var(--ink-secondary);
     }
     .status-strip strong { color: var(--ink); font-weight: 600; }
+    .release-note {
+      margin-top: 26px;
+      padding: 16px 20px;
+      border: 1px solid #fde68a;
+      background: #fffbeb;
+      border-radius: 8px;
+      max-width: 880px;
+    }
+    .release-note p { margin: 0; font-size: 13.5px; line-height: 1.62; color: var(--ink-secondary); }
+    .release-note p + p { margin-top: 8px; }
+    .release-note strong { color: var(--ink); }
     section { padding: 72px 0; }
     .section-subtle {
       background: var(--bg-subtle);
@@ -567,9 +578,14 @@
         <a class="btn btn-outline" href="#faq">FAQ</a>
       </div>
       <div class="status-strip">
-        <span><strong>Free Core 0.1.0</strong> — submitted to WordPress.org review</span>
-        <span><strong>Pro 1.0.0</strong> — checkout opening soon</span>
+        <span><strong>Free Core 0.1.0</strong> — submitted for WordPress.org review, awaiting approval</span>
+        <span><strong>Pro</strong> — planned 1.0.0 release candidate, not on sale</span>
+        <span><strong>Prices</strong> — planned pricing, not a live offer</span>
         <span><strong>Last updated</strong> — December 17, 2026</span>
+      </div>
+      <div class="release-note">
+        <p><strong>Not on sale yet.</strong> The free core 0.1.0 has been submitted for WordPress.org review and is awaiting approval: until that approval it cannot be found, installed or updated from WordPress.org. Pro 1.0.0 is a planned release (a release candidate, not yet available for purchase).</p>
+        <p>The $49 and $99 annual prices are planned pricing, not a live offer — they become final only when the Freemius store is set up and the checkout application is approved. Payment, tax and invoice handling through Freemius (Merchant of Record), the refund terms that will be shown at Freemius checkout, license activation and Pro email support all start from that point. Every guide below is written so it stays correct on the day the plugin is published.</p>
       </div>
     </div>
   </header>
@@ -614,7 +630,7 @@
       <div class="wrap">
         <div class="section-label">Practical guides</div>
         <h2>AccountQuote guides for WooCommerce B2B quoting</h2>
-        <p class="lead">Three self-contained guides based on AccountQuote Free Core 0.1.0 (submitted to WordPress.org review) and Pro 1.0.0 (checkout opening soon).</p>
+        <p class="lead">Three self-contained guides based on AccountQuote Free Core 0.1.0 (submitted for WordPress.org review, awaiting approval) and the planned Pro 1.0.0 release (a release candidate that is not yet on sale).</p>
 
         <article class="article" id="quote-request">
           <div class="article-meta">
@@ -624,7 +640,7 @@
           <h3>How to Let B2B Customers Request a Quote in WooCommerce Without Breaking Checkout</h3>
           <div class="answer-box">
             <div class="answer-label">Short answer</div>
-            <p>You can let B2B customers request quotes in WooCommerce without touching the B2C checkout by keeping quotes on a separate path from the cart: store quote requests as quotes in the admin (not as orders), apply negotiated prices as per-account discounts on the product price, and use a quote-only catalog mode for products that should never reach checkout. A free plugin such as AccountQuote for WooCommerce does this without creating extra WordPress user roles or overriding cart totals.</p>
+            <p>You can let B2B customers request quotes in WooCommerce without touching the B2C checkout by keeping quotes on a separate path from the cart: store quote requests as quotes in the admin (not as orders), apply negotiated prices as per-account discounts on the product price, and use a quote-only catalog mode for products that should never reach checkout. A free plugin such as AccountQuote for WooCommerce does this without creating extra WordPress user roles or overriding cart totals; its free core is submitted for WordPress.org review, so it can be installed from WordPress.org only once that submission is approved.</p>
           </div>
 
           <h4>Why B2B quote requests usually break checkout</h4>
@@ -668,7 +684,7 @@
                   <td>Admin quote list</td>
                 </tr>
                 <tr>
-                  <td>Quote statuses (Pro 1.0.0)</td>
+                  <td>Quote statuses (planned Pro 1.0.0)</td>
                   <td>Adds <code>accepted</code> and <code>expired</code>, with an expiry date workflow</td>
                   <td>Admin quote list</td>
                 </tr>
@@ -681,7 +697,7 @@
           <ol class="steps">
             <li>
               <h5>Install the free core plugin and keep your theme as is</h5>
-              <p>Install AccountQuote for WooCommerce (free core 0.1.0, submitted for WordPress.org review). It works alongside WooCommerce and does not change your existing cart or checkout templates.</p>
+              <p>Install AccountQuote for WooCommerce (free core 0.1.0) from WordPress.org <strong>once the submission is approved</strong>. The build submitted for review is 0.1.0; while it is awaiting approval it cannot be searched for or installed from WordPress.org, so this step starts on the day the plugin is approved and published. Once installed, it works alongside WooCommerce and does not change your existing cart or checkout templates.</p>
             </li>
             <li>
               <h5>Choose one of two ways a product can be sold</h5>
@@ -690,7 +706,7 @@
             <li>
               <h5>Set a per-account discount instead of creating roles</h5>
               <p>Open the customer's account in WordPress and set the per-account discount percentage (0–90%). That percentage is applied to the price this account sees. It is not a coupon and it does not rewrite the cart — so a customer with a discount still checks out normally, and a guest or retail account sees the regular price.</p>
-              <p>If a customer needs a fixed negotiated price rather than a percentage, the Pro add-on adds per-account fixed pricing; the free core covers percentage discounts.</p>
+              <p>If a customer needs a fixed negotiated price rather than a percentage, the planned Pro 1.0.0 add-on adds per-account fixed pricing; the free core covers percentage discounts.</p>
             </li>
             <li>
               <h5>Place the quote request form</h5>
@@ -699,7 +715,7 @@
             <li>
               <h5>Work the quote statuses</h5>
               <p>Every quote has a status. The statuses in the free core are <code>new</code> (just submitted, not answered yet), <code>replied</code> (you have sent a price or answer to the customer) and <code>closed</code> (finished once the quote has been handled). Email notifications tell you when a request arrives and let you reply.</p>
-              <p>The <code>accepted</code> and <code>expired</code> statuses and the expiry date (validity date) workflow are added by the Pro add-on (1.0.0); they matter once you convert accepted quotes into orders. A quote is a record between your store and the customer, kept in the admin quote list — it is not posted publicly and does not create an order.</p>
+              <p>The <code>accepted</code> and <code>expired</code> statuses and the expiry date (validity date) workflow are added by the planned Pro 1.0.0 add-on; they matter once you convert accepted quotes into orders. A quote is a record between your store and the customer, kept in the admin quote list — it is not posted publicly and does not create an order.</p>
             </li>
             <li>
               <h5>Show the discount clearly next to the regular price</h5>
@@ -711,8 +727,8 @@
           <h4>What the free core does not do</h4>
           <p>Setting expectations up front avoids a broken workflow later:</p>
           <ul class="plain-list">
-            <li>It does not convert a quote into a WooCommerce order. The Pro add-on adds 1-click Quote-to-Order for accepted, unexpired quotes.</li>
-            <li>It does not export PDF quotes. The Pro add-on adds a clean buyer PDF; a logo or terms block is not part of it.</li>
+            <li>It does not convert a quote into a WooCommerce order. The planned Pro 1.0.0 add-on adds 1-click Quote-to-Order for accepted, unexpired quotes, with guards that refuse variable-parent, grouped and external products and an unintended zero base price.</li>
+            <li>It does not export PDF quotes. The planned Pro 1.0.0 add-on adds a clean buyer PDF; a logo or terms block is not part of it, and the export is refused for quotes that contain a grouped or external product.</li>
             <li>It does not price by WordPress user role or order quantity. Discounts are per account: a percentage (0–90%) in the free core, plus a fixed price per account in the Pro add-on.</li>
             <li>Quote and pricing data stay in your WordPress database. The free core does not add tracking or send quote data to another service.</li>
           </ul>
@@ -726,7 +742,7 @@
           <h3>How to Handle WooCommerce Shipping When Converting a B2B Quote to an Order</h3>
           <div class="answer-box">
             <div class="answer-label">Short answer</div>
-            <p>When a B2B quote becomes a WooCommerce order, shipping is often not part of the negotiated price. AccountQuote Pro 1.0.0 converts only <code>accepted</code> quotes whose validity date has not passed, builds the order from the quote's price snapshot, and — if the quote includes products that need shipping — creates the order as <strong><code>on-hold</code></strong> with a shipping-review flag. Payment is blocked twice until an admin either enters and confirms the shipping cost or explicitly confirms free shipping; only then does the order move to <code>pending</code> and a payment link go out. Shipping is never calculated automatically.</p>
+            <p>When a B2B quote becomes a WooCommerce order, shipping is often not part of the negotiated price. The planned AccountQuote Pro 1.0.0 add-on converts only <code>accepted</code> quotes whose validity date has not passed, builds the order from the quote's price snapshot, and — if the quote includes products that need shipping — creates the order as <strong><code>on-hold</code></strong> with a shipping-review flag. Payment is blocked twice until an admin either enters and confirms the shipping cost or explicitly confirms free shipping; only then does the order move to <code>pending</code> and a payment link go out. Shipping is never calculated automatically.</p>
           </div>
 
           <h4>Why shipping is the hard part of quote-to-order</h4>
@@ -756,6 +772,52 @@
               <p>Until the flag is cleared, payment is blocked at two layers: <code>woocommerce_order_needs_payment</code> and <code>woocommerce_valid_order_statuses_for_payment</code> (priority 1000). Even a logged-in customer visiting My Account cannot pay an unconfirmed shipping total.</p>
             </li>
           </ol>
+
+          <h4>What the conversion and the PDF export refuse</h4>
+          <p>Two guards run before any order exists: one on the quote, one on the products inside it. A refused attempt reports a code, creates no order and leaves no half-built order behind.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Guard</th>
+                  <th>Refused when</th>
+                  <th>Code reported</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Quote status and validity</td>
+                  <td>The quote is not <code>accepted</code>, or its validity date has passed — including a quote that still reads <code>accepted</code> after expiry</td>
+                  <td>Status refusal</td>
+                </tr>
+                <tr>
+                  <td>Variable parent</td>
+                  <td>A quote line points at a <code>variable</code> parent. The refusal holds even when an agreed price is set; a line pointing at a variation of that product converts normally</td>
+                  <td><code>qd_pro_variable_product</code></td>
+                </tr>
+                <tr>
+                  <td>Grouped product</td>
+                  <td>A quote line points at a <code>grouped</code> product</td>
+                  <td><code>qd_pro_grouped_product</code></td>
+                </tr>
+                <tr>
+                  <td>External product</td>
+                  <td>A quote line points at an <code>external</code> (affiliate) product</td>
+                  <td><code>qd_pro_external_product</code></td>
+                </tr>
+                <tr>
+                  <td>Zero base price</td>
+                  <td>The product's base price is <code>0.00</code> and no explicit fixed or agreed price is set. An intentional free item, where 0.00 is the price you set on purpose, is allowed</td>
+                  <td><code>qd_pro_zero_price</code></td>
+                </tr>
+                <tr>
+                  <td>PDF export</td>
+                  <td>A quote contains a <code>grouped</code> or <code>external</code> product; the export is refused by the same rule, so no PDF is produced</td>
+                  <td><code>qd_pro_grouped_product</code> / <code>qd_pro_external_product</code></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
           <h4>How the admin confirms shipping</h4>
           <div class="table-scroll">
@@ -820,7 +882,7 @@
           <h3>AccountQuote vs. B2BKing vs. Wholesale Suite vs. WholesaleX: Lean Quoting Without Suite Bloat (2026)</h3>
           <div class="answer-box">
             <div class="answer-label">Short answer</div>
-            <p>If all you need is a B2B quoting workflow beside a working B2C checkout — per-account pricing, a quote request form, and a one-click convert of accepted quotes into orders with shipping checked first — <strong>AccountQuote</strong> is the leanest paid option at <strong>$49/year (1 site) or $99/year (5 sites), excl. VAT</strong>, with a free core submitted for WordPress.org review. <strong>WholesaleX ($129/yr, 1 site)</strong>, <strong>B2BKing ($199/yr introductory, 1 site)</strong>, and <strong>Wholesale Suite ($299/yr introductory, All Access Bundle)</strong> are broader wholesale suites: they bring more features (and a higher first-year and renewal bill), which only pays off if you will use those features.</p>
+            <p>If all you need is a B2B quoting workflow beside a working B2C checkout — per-account pricing, a quote request form, and a one-click convert of accepted quotes into orders with shipping checked first — <strong>AccountQuote</strong> is planned as the leanest paid option at <strong>$49/year (1 site) or $99/year (5 sites), excl. VAT</strong>, with a free core submitted for WordPress.org review; those prices are planned, and they become final only when the Freemius store setup and checkout approval are complete. <strong>WholesaleX ($129/yr, 1 site)</strong>, <strong>B2BKing ($199/yr introductory, 1 site)</strong>, and <strong>Wholesale Suite ($299/yr introductory, All Access Bundle)</strong> are broader wholesale suites: they bring more features (and a higher first-year and renewal bill), which only pays off if you will use those features.</p>
           </div>
 
           <h4>The 2026 price and scope table (1 site, USD, excl. tax)</h4>
@@ -838,10 +900,10 @@
               <tbody>
                 <tr class="ours">
                   <td>AccountQuote</td>
-                  <td>Free core + Pro $49/yr ($99/yr for 5 sites)</td>
-                  <td>Yes (0.1.0, submitted for review)</td>
-                  <td>Per-account discounts + quote request; Pro adds conversion, PDF, CSV export</td>
-                  <td>Yes — accepted, unexpired quotes; shipping held for review (Pro 1.0.0)</td>
+                  <td>Free core + Pro $49/yr planned ($99/yr planned for 5 sites) — not on sale yet</td>
+                  <td>Submitted for review (0.1.0); available on WordPress.org only after approval</td>
+                  <td>Per-account discounts + quote request; planned Pro 1.0.0 adds conversion, PDF, CSV export</td>
+                  <td>Planned for Pro 1.0.0 — accepted, unexpired quotes; shipping held for review</td>
                 </tr>
                 <tr>
                   <td>WholesaleX</td>
@@ -871,7 +933,7 @@
 
           <p><strong>Price notes (checked December 17, 2026):</strong></p>
           <ul class="plain-list">
-            <li><strong>AccountQuote Pro</strong>: $49/year for 1 site, $99/year for 5 sites, excl. VAT. Payments, tax and invoices are handled by Freemius (Merchant of Record); refund terms are shown at Freemius checkout. Free core support is via the WordPress.org support forum; Pro includes email support. When the license term ends, Pro stays in <code>allow</code> mode: installed Pro features and your data keep working, while plugin updates and email support end; renewing restores them.</li>
+            <li><strong>AccountQuote Pro (planned 1.0.0)</strong>: planned pricing of $49/year for 1 site and $99/year for 5 sites, excl. VAT. This is not a live price: it becomes the final price when the Freemius store setup and checkout approval are complete. From that point on, payments, tax and invoices are planned to be handled by Freemius (Merchant of Record) and refund terms will be shown at Freemius checkout. Free core support is the WordPress.org support forum; Pro email support starts when the store goes live. When the license term ends, Pro is designed to stay in <code>allow</code> mode: installed Pro features and your data keep working, while plugin updates and email support end; renewing restores them.</li>
             <li><strong>WholesaleX</strong> (getwholesalex.com/pricing/): 1 Site $129/yr list (the page also showed a promotional $103/yr, −20%, at the time of check); 5 Sites $199/yr, 20 Sites $299/yr. The vendor states that renewals are at full price.</li>
             <li><strong>B2BKing</strong> (kingsplugins.com): Startup 1 site $199/yr (normally $299.50, &ldquo;30% off today&rdquo;), Pro 3 sites $299/yr, Developer $449/yr. The vendor states that renewals are at full price.</li>
             <li><strong>Wholesale Suite</strong> (wholesalesuiteplugin.com): All Access Bundle $299/yr (normally $598, 50% off introductory; includes Wholesale Prices Premium, Order Form, Lead Capture, Payments and Quotes). Wholesale Quotes alone is $99/yr for one site at the introductory price (normally $198), and $199/yr for the multi-site license (normally $398). A directory-listed Growth Bundle at $148.50/yr for one site covers Prices Premium, Order Form and Lead Capture only — not the Quotes or Payments plugins.</li>
@@ -896,7 +958,7 @@
                 </tr>
                 <tr>
                   <td>Per-account fixed price</td>
-                  <td>Yes — Pro</td>
+                  <td>Planned — Pro 1.0.0</td>
                   <td>Usually via group price rules</td>
                 </tr>
                 <tr>
@@ -916,27 +978,27 @@
                 </tr>
                 <tr>
                   <td><code>accepted</code> / <code>expired</code> statuses &amp; expiry date workflow</td>
-                  <td>Yes — Pro 1.0.0</td>
+                  <td>Planned — Pro 1.0.0</td>
                   <td>Suite-dependent</td>
                 </tr>
                 <tr>
                   <td>1-click quote → order + payment link</td>
-                  <td>Yes — Pro 1.0.0 (accepted and unexpired only)</td>
+                  <td>Planned — Pro 1.0.0 (accepted and unexpired only; product-type and zero-price guards apply)</td>
                   <td>Suite-dependent</td>
                 </tr>
                 <tr>
                   <td>Shipping hold before payment</td>
-                  <td>Yes — Pro (<code>on-hold</code> + 2 payment guards)</td>
+                  <td>Planned — Pro 1.0.0 (<code>on-hold</code> + 2 payment guards)</td>
                   <td>Suite-dependent</td>
                 </tr>
                 <tr>
                   <td>PDF quote export</td>
-                  <td>Yes — Pro: clean buyer PDF (no logo or terms block)</td>
+                  <td>Planned — Pro 1.0.0: clean buyer PDF (no logo or terms block)</td>
                   <td>Suite module (vendor-styled PDFs)</td>
                 </tr>
                 <tr>
                   <td>CSV export</td>
-                  <td>Export only (Pro); no import</td>
+                  <td>Export only (planned Pro 1.0.0); no import</td>
                   <td>Suite-dependent</td>
                 </tr>
                 <tr>
@@ -956,13 +1018,13 @@
                 </tr>
                 <tr>
                   <td>First-year cost, 1 site</td>
-                  <td>$0 free core / $49 Pro</td>
-                  <td>$129–$299 introductory</td>
+                  <td>$0 free core / $49 planned Pro</td>
+                  <td>$129–$299 introductory ($129 WholesaleX, $199 B2BKing, $299 Wholesale Suite Bundle)</td>
                 </tr>
                 <tr>
                   <td>Renewal cost, 1 site</td>
-                  <td>$49/yr (same price)</td>
-                  <td>$199–$598/yr at regular rates</td>
+                  <td>$49/yr, the same as the planned entry price</td>
+                  <td>$129–$598/yr at regular rates ($129 WholesaleX, $299.50 B2BKing, $598 Wholesale Suite Bundle)</td>
                 </tr>
               </tbody>
             </table>
@@ -983,7 +1045,7 @@
             <li><strong>Choose AccountQuote</strong> if you run a WooCommerce store that is mostly B2C with a set of trade accounts, need per-account pricing and a quote request path that leaves checkout alone, and want to convert accepted quotes into orders with shipping checked — without paying for a full wholesale suite.</li>
             <li><strong>Choose WholesaleX ($129/yr)</strong> if you want an all-in-one wholesale bundle at a lower first-year price than B2BKing or Wholesale Suite and will use features like bulk order form, wallet or subaccounts.</li>
             <li><strong>Choose B2BKing ($199/yr intro; renews at $299.50)</strong> if you need a full B2B suite: 139+ advertised features, group and quantity price rules, quotes, tax exemption and subaccounts in one plugin.</li>
-            <li><strong>Choose Wholesale Suite ($299/yr intro; renews at $598)</strong> if you want a modular set — wholesale prices, order form, lead capture, payments (NET terms) and quotes — with no site-count cap in the bundle.</li>
+            <li><strong>Choose Wholesale Suite ($299/yr intro; renews at $598)</strong> if you want a modular set — wholesale prices, order form, lead capture, payments (NET terms) and quotes — with no site-count cap in the bundle. Its Quotes plugin alone is $99/yr introductory (normally $198).</li>
           </ul>
         </article>
       </div>
@@ -1000,7 +1062,7 @@
           <h3>AccountQuote vs WholesaleX (2026): Lean Quoting vs an All-in-One Wholesale Toolkit</h3>
           <div class="answer-box">
             <div class="answer-label">Short answer</div>
-            <p>AccountQuote is a narrow quoting tool: per-account discounts in a free core, plus a Pro add-on ($49/year for one site) that turns an accepted, unexpired quote into an order with a payment link and holds shipping for review. WholesaleX ($129/year list for one site) is an all-in-one wholesale toolkit — pricing rules, bulk order form, wallet, subaccounts and a quote conversation. Choose by scope, not by feature count.</p>
+            <p>AccountQuote is a narrow quoting tool: per-account discounts in a free core, plus a planned Pro 1.0.0 add-on (planned $49/year for one site, not on sale yet) that turns an accepted, unexpired quote into an order with a payment link and holds shipping for review. WholesaleX ($129/year list for one site) is an all-in-one wholesale toolkit — pricing rules, bulk order form, wallet, subaccounts and a quote conversation. Choose by scope, not by feature count.</p>
           </div>
           <h4>Price (1 site, USD, excl. tax, read December 17, 2026)</h4>
           <div class="table-scroll">
@@ -1011,17 +1073,17 @@
               <tbody>
                 <tr>
                   <td>Free version</td>
-                  <td>Free core 0.1.0 (submitted for WordPress.org review)</td>
+                  <td>Free core 0.1.0 (submitted for WordPress.org review; not yet available on WordPress.org)</td>
                   <td>Free plugin on WordPress.org (basic product discount, price hiding, B2B/B2C/hybrid store mode)</td>
                 </tr>
                 <tr class="ours">
                   <td>Paid entry, 1 site</td>
-                  <td>$49/year (Pro 1.0.0)</td>
+                  <td>$49/year planned (Pro 1.0.0 release candidate, not on sale)</td>
                   <td>$129/year list — the page showed $103/year (−20%) at the time of check</td>
                 </tr>
                 <tr>
                   <td>5 sites</td>
-                  <td>$99/year</td>
+                  <td>$99/year planned</td>
                   <td>$199/year list ($139 shown at check)</td>
                 </tr>
                 <tr>
@@ -1036,17 +1098,17 @@
                 </tr>
                 <tr>
                   <td>What the paid year includes</td>
-                  <td>1 year of plugin updates and email support</td>
+                  <td>Planned: 1 year of plugin updates and email support from launch</td>
                   <td>1 year of updates and support (support tier differs by plan)</td>
                 </tr>
                 <tr>
                   <td>Renewal</td>
-                  <td>$49/year, same as the entry price</td>
+                  <td>$49/year, the same as the planned entry price</td>
                   <td>Vendor states that all renewals are at full price</td>
                 </tr>
                 <tr>
                   <td>Payments</td>
-                  <td>Freemius (Merchant of Record); refund terms are shown at Freemius checkout</td>
+                  <td>Planned via Freemius (Merchant of Record) once store setup and checkout approval are complete; refund terms will be shown at Freemius checkout</td>
                   <td>Paddle (vendor page)</td>
                 </tr>
               </tbody>
@@ -1122,7 +1184,7 @@
                 <li><strong>Per-account pricing without roles.</strong> One percentage per customer account (0–90%) in the free core, plus a fixed price per account in Pro.</li>
                 <li><strong>The conversion is admin-side and sends the payment link.</strong> For accepted, unexpired quotes only — no rebuilding the order in the WooCommerce admin.</li>
                 <li><strong>Shipping is confirmed by a human before money moves.</strong> Shippable quotes convert to <code>on-hold</code> orders and payment stays blocked until you set the shipping cost.</li>
-                <li><strong>Smaller bill.</strong> $49/year for one site against $129/year list.</li>
+                <li><strong>Smaller bill on planned pricing.</strong> $49/year planned for one site against $129/year list.</li>
               </ul>
             </div>
           </div>
@@ -1143,7 +1205,7 @@
           <h3>AccountQuote vs B2BKing (2026): A Quote Add-On vs a Full B2B Suite</h3>
           <div class="answer-box">
             <div class="answer-label">Short answer</div>
-            <p>B2BKing is a full B2B suite: customer groups, business registration, tax exemption, invoice payments, bulk order form and 139+ advertised features, with quotes handled as emailed or downloadable offers the buyer adds to the cart. AccountQuote is much smaller — per-account pricing, a quote request path and an admin-side conversion at $49/year for one site, with a free core that already includes quote requests.</p>
+            <p>B2BKing is a full B2B suite: customer groups, business registration, tax exemption, invoice payments, bulk order form and 139+ advertised features, with quotes handled as emailed or downloadable offers the buyer adds to the cart. AccountQuote is much smaller — per-account pricing, a quote request path and an admin-side conversion at a planned $49/year for one site, with a free core (awaiting WordPress.org approval) that already includes quote requests.</p>
           </div>
           <h4>Price (1 site, USD, excl. tax, read December 17, 2026)</h4>
           <div class="table-scroll">
@@ -1154,17 +1216,17 @@
               <tbody>
                 <tr>
                   <td>Free version</td>
-                  <td>Free core 0.1.0 (submitted for WordPress.org review): per-account discounts, quote requests, quote-only mode, statuses, email alerts</td>
+                  <td>Free core 0.1.0 (submitted for WordPress.org review; not yet available on WordPress.org): per-account discounts, quote requests, quote-only mode, statuses, email alerts</td>
                   <td>B2BKing Core — free plugin on WordPress.org: wholesale prices, customer groups, payment and shipping per group, CRM and reports — quote requests are a paid feature</td>
                 </tr>
                 <tr class="ours">
                   <td>Paid entry, 1 site</td>
-                  <td>$49/year (Pro 1.0.0)</td>
+                  <td>$49/year planned (Pro 1.0.0 release candidate, not on sale)</td>
                   <td>$199/year Startup — normally $299.50 (&ldquo;30% off today&rdquo; at check)</td>
                 </tr>
                 <tr>
                   <td>3 sites</td>
-                  <td>$99/year (5-site license)</td>
+                  <td>$99/year planned (5-site license)</td>
                   <td>$299/year Pro — normally $449.50</td>
                 </tr>
                 <tr>
@@ -1174,17 +1236,17 @@
                 </tr>
                 <tr>
                   <td>What the paid year includes</td>
-                  <td>1 year of plugin updates and email support</td>
+                  <td>Planned: 1 year of plugin updates and email support from launch</td>
                   <td>1 year of plugin updates and support for the licensed number of websites</td>
                 </tr>
                 <tr>
                   <td>Renewal</td>
-                  <td>$49/year, same as the entry price</td>
+                  <td>$49/year, the same as the planned entry price</td>
                   <td>Vendor states that all renewals are at full price</td>
                 </tr>
                 <tr>
                   <td>Payments</td>
-                  <td>Freemius (Merchant of Record); refund terms are shown at Freemius checkout</td>
+                  <td>Planned via Freemius (Merchant of Record) once store setup and checkout approval are complete; refund terms will be shown at Freemius checkout</td>
                   <td>Vendor checkout</td>
                 </tr>
               </tbody>
@@ -1259,7 +1321,7 @@
                 <li><strong>Quote requests without buying a suite.</strong> The quote path with the free core statuses (<code>new</code>, <code>replied</code>, <code>closed</code>) is in the free core; Pro adds <code>accepted</code>/<code>expired</code> statuses and the expiry date workflow. In B2BKing the quote button is a Pro feature.</li>
                 <li><strong>The admin keeps the last step.</strong> You convert an accepted, unexpired quote yourself and send the payment link, instead of waiting for the buyer to go back to the cart.</li>
                 <li><strong>Shipping is confirmed before the buyer can pay.</strong> Shippable quotes become <code>on-hold</code> orders with payment blocked at two WooCommerce filter layers until you set the shipping cost.</li>
-                <li><strong>A small bill for a small job</strong> — $49/year for one site against $199/year introductory ($299.50 list).</li>
+                <li><strong>A small bill for a small job</strong> — a planned $49/year for one site against $199/year introductory ($299.50 list).</li>
               </ul>
             </div>
           </div>
@@ -1280,7 +1342,7 @@
           <h3>AccountQuote vs Wholesale Suite (2026): One Quote Plugin vs a Five-Plugin Bundle</h3>
           <div class="answer-box">
             <div class="answer-label">Short answer</div>
-            <p>Wholesale Suite sells wholesale in modules: a five-plugin bundle at $299/year introductory (normally $598, no site-count cap), or its Wholesale Quotes plugin alone at $99/year for one site. AccountQuote is one small plugin plus a Pro add-on at $49/year for one site, built around per-account pricing and a quote → order step — not around wholesale price levels, NET terms or registration approvals.</p>
+            <p>Wholesale Suite sells wholesale in modules: a five-plugin bundle at $299/year introductory (normally $598, no site-count cap), or its Wholesale Quotes plugin alone at $99/year for one site. AccountQuote is one small plugin plus a Pro add-on planned at $49/year for one site, built around per-account pricing and a quote → order step — not around wholesale price levels, NET terms or registration approvals.</p>
           </div>
           <h4>Price (USD, excl. tax, read December 17, 2026)</h4>
           <div class="table-scroll">
@@ -1291,17 +1353,17 @@
               <tbody>
                 <tr>
                   <td>Free version</td>
-                  <td>Free core 0.1.0 (submitted for WordPress.org review)</td>
+                  <td>Free core 0.1.0 (submitted for WordPress.org review; not yet available on WordPress.org)</td>
                   <td>Wholesale Prices — free plugin on WordPress.org (wholesale pricing by customer role; no quotes)</td>
                 </tr>
                 <tr class="ours">
                   <td>Quote capability, entry price</td>
-                  <td>$0 — quote requests are in the free core; Pro $49/year adds conversion, PDF and CSV export</td>
+                  <td>$0 — quote requests are in the free core; planned Pro 1.0.0 at $49/year adds conversion, PDF and CSV export</td>
                   <td>Wholesale Quotes single site $99/year (normally $198)</td>
                 </tr>
                 <tr>
                   <td>More sites</td>
-                  <td>$99/year for 5 sites</td>
+                  <td>$99/year planned for 5 sites</td>
                   <td>Quotes plugin multi-site license $199/year (normally $398)</td>
                 </tr>
                 <tr>
@@ -1311,17 +1373,17 @@
                 </tr>
                 <tr>
                   <td>What the paid year includes</td>
-                  <td>1 year of plugin updates and email support</td>
+                  <td>Planned: 1 year of plugin updates and email support from launch</td>
                   <td>1 year of updates and email support</td>
                 </tr>
                 <tr>
                   <td>Renewal</td>
-                  <td>$49/year, same as the entry price</td>
+                  <td>$49/year, the same as the planned entry price</td>
                   <td>Vendor states that all renewals are at full price</td>
                 </tr>
                 <tr>
                   <td>Payments</td>
-                  <td>Freemius (Merchant of Record); refund terms are shown at Freemius checkout</td>
+                  <td>Planned via Freemius (Merchant of Record) once store setup and checkout approval are complete; refund terms will be shown at Freemius checkout</td>
                   <td>Vendor checkout</td>
                 </tr>
               </tbody>
@@ -1409,7 +1471,7 @@
                 <li><strong>You want the quote path to sit beside a working B2C checkout.</strong> Quote requests are stored as quotes, not cart items, so the retail cart and checkout are untouched.</li>
                 <li><strong>The admin keeps the last step.</strong> Converting an accepted, unexpired quote and emailing the payment link is one click, and shipping is confirmed before the buyer can pay.</li>
                 <li><strong>Per-account prices instead of a wholesale role.</strong> Wholesale Suite's free Wholesale Prices plugin works by giving customers a &ldquo;Wholesale Customer&rdquo; role and setting wholesale prices for that role; AccountQuote's free core sets a percentage on the individual customer account, so two trade accounts can have different prices without separate roles.</li>
-                <li><strong>The bill matches the job</strong> — $49/year for one site, with quote requests already in the free core, against $99/year for the Quotes plugin alone or $299/year for the bundle.</li>
+                <li><strong>The bill matches the job</strong> — a planned $49/year for one site, with quote requests already in the free core, against $99/year for the Quotes plugin alone or $299/year for the bundle.</li>
               </ul>
             </div>
           </div>
@@ -1456,7 +1518,7 @@
           </details>
           <details class="faq-item">
             <summary>Which quotes can be converted into WooCommerce orders?</summary>
-            <p>With the Pro add-on (1.0.0), only quotes in accepted status whose validity date has not passed. New, replied, expired and closed quotes are refused, and an expired quote is refused even if its status still reads accepted. If terms were agreed offline, mark the quote accepted first.</p>
+            <p>With the planned Pro 1.0.0 add-on, only quotes in accepted status whose validity date has not passed. New, replied, expired and closed quotes are refused, and an expired quote is refused even if its status still reads accepted. Conversion is also refused when a quote line points at a variable parent, a grouped product or an external product, and when a product's base price is 0.00 with no explicit fixed or agreed price set (an intentional 0.00 free item is allowed). The PDF export refuses grouped and external products by the same rule. If terms were agreed offline, mark the quote accepted first.</p>
           </details>
           <details class="faq-item">
             <summary>How is shipping handled when a quote becomes an order?</summary>
@@ -1472,15 +1534,15 @@
           </details>
           <details class="faq-item">
             <summary>Is AccountQuote really $49 per year?</summary>
-            <p>Yes. AccountQuote Pro is $49 per year for one site and $99 per year for five sites, excluding VAT, with a free core plugin submitted for WordPress.org review. Payments and invoices are handled by Freemius (Merchant of Record); refund terms are shown at Freemius checkout.</p>
+            <p>Not yet. $49 per year for one site and $99 per year for five sites, excluding VAT, is planned pricing, and it becomes final only once the Freemius store setup and checkout approval are complete. The free core plugin is submitted for WordPress.org review. When the store opens, payments and invoices will be handled by Freemius (Merchant of Record) and refund terms will be shown at Freemius checkout.</p>
           </details>
           <details class="faq-item">
             <summary>How does AccountQuote compare with B2BKing's price?</summary>
-            <p>B2BKing's Startup plan for one site is $199 per year at the introductory rate (normally $299.50), while AccountQuote Pro is $49 per year. B2BKing is a broader suite with features such as group pricing and subaccounts that AccountQuote does not implement.</p>
+            <p>B2BKing's Startup plan for one site is $199 per year at the introductory rate (normally $299.50), while AccountQuote Pro is planned at $49 per year. B2BKing is a broader suite with features such as group pricing and subaccounts that AccountQuote does not implement.</p>
           </details>
           <details class="faq-item">
             <summary>Is there a free version of AccountQuote for WooCommerce?</summary>
-            <p>Yes. The free core (0.1.0, submitted for WordPress.org review) includes per-account discounts (0–90%), the quote request form and shortcode ([qd_quote_form]), quote-only mode, admin quote statuses (new, replied, closed) and email notifications. The Pro add-on adds the accepted and expired quote statuses and expiry date workflow, 1-click quote-to-order, per-account fixed pricing, PDF quote export and CSV export.</p>
+            <p>Yes, from the day WordPress.org approves the submission. The free core (0.1.0, submitted for WordPress.org review and still awaiting approval) includes per-account discounts (0–90%), the quote request form and shortcode ([qd_quote_form]), quote-only mode, admin quote statuses (new, replied, closed) and email notifications, and it becomes installable from WordPress.org once approved. The planned Pro 1.0.0 add-on adds the accepted and expired quote statuses and expiry date workflow, 1-click quote-to-order, per-account fixed pricing, PDF quote export and CSV export.</p>
           </details>
           <details class="faq-item">
             <summary>Does AccountQuote price by WordPress user role or order quantity?</summary>
@@ -1488,7 +1550,7 @@
           </details>
           <details class="faq-item">
             <summary>Is AccountQuote cheaper than WholesaleX?</summary>
-            <p>On list price, yes: AccountQuote Pro is $49 per year for one site and WholesaleX is $129 per year for one site, both excluding tax. WholesaleX's pricing page showed a promotional $103 per year when checked on December 17, 2026, and states that renewals are at full price. WholesaleX also includes features AccountQuote does not, such as a bulk order form, wallet, subaccounts and group or quantity price rules.</p>
+            <p>On planned pricing, yes: AccountQuote Pro is planned at $49 per year for one site and WholesaleX is $129 per year for one site, both excluding tax; the AccountQuote figure becomes final only when the Freemius store and checkout are approved. WholesaleX's pricing page showed a promotional $103 per year when checked on December 17, 2026, and states that renewals are at full price. WholesaleX also includes features AccountQuote does not, such as a bulk order form, wallet, subaccounts and group or quantity price rules.</p>
           </details>
           <details class="faq-item">
             <summary>Is Wholesale Suite $299 or $99?</summary>
@@ -1510,16 +1572,16 @@
         <img src="assets/jwon-logo.png" alt="JWON Company" style="width:20px; height:20px;" />
         <span><strong>JWON Company</strong> · Lean tools that do one B2B job cleanly.</span>
       </div>
-      <div>Support: Free Core — WordPress.org support forum · Pro — email · Refund terms shown at Freemius checkout</div>
+      <div>Support: Free Core — WordPress.org support forum · Pro — email, from store launch · Refund terms shown at Freemius checkout once the store is open</div>
     </div>
     <div class="wrap">
-      <p class="footer-note">Payments, tax and invoices are handled by Freemius (Merchant of Record). VAT is added at checkout.</p>
+      <p class="footer-note">Payments, tax and invoices are planned to be handled by Freemius (Merchant of Record) once store setup and checkout approval are complete. VAT is added at checkout.</p>
       <p class="footer-note">
         <a href="index.html">JWON Company home</a> ·
         <a href="accountquote.html">AccountQuote product page</a> ·
         <a href="#guides">Guides</a> · <a href="#compare">Compare</a> · <a href="#faq">FAQ</a>
       </p>
-      <p class="footer-note">AccountQuote facts reflect Free Core 0.1.0 (submitted for WordPress.org review) and Pro 1.0.0 (checkout opening soon). Competitor prices were read on the vendors' official pricing pages on December 17, 2026 and may change.</p>
+      <p class="footer-note">AccountQuote facts reflect Free Core 0.1.0 (submitted for WordPress.org review, awaiting approval) and the planned Pro 1.0.0 release (a release candidate that is not on sale). Competitor prices were read on the vendors' official pricing pages on December 17, 2026 and may change.</p>
     </div>
   </footer>
 
