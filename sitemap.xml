@@ -18,4 +18,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url><loc>https://vmthis0307-boop.github.io/jwon-company/kits/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://vmthis0307-boop.github.io/jwon-company/kits/a1-quote-invoice-kit.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://vmthis0307-boop.github.io/jwon-company/kits/a2-contract-po-delivery-kit.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://vmthis0307-boop.github.io/jwon-company/kits/bundle-b2b-document-kit.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://vmthis0307-boop.github.io/jwon-company/kits/c1-creator-sponsorship-kit.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://vmthis0307-boop.github.io/jwon-company/kits/c2-freelancer-tax-ledger.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
