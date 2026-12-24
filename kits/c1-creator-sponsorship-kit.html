@@ -41,7 +41,9 @@
       "sku": "C-1",
       "description": "Offline single-file HTML calculator for creator sponsorship rates and quotes: six channel types, six follower tiers, five option add-ons, five currencies, quote number with 14-day validity, tax/VAT/withholding lines, 500-quote archive, CSV and JSON backup, A4 or US Letter PDF. Reference rate guide only.",
       "image": [
-        "https://vmthis0307-boop.github.io/jwon-company/kits/assets/cover-c1-creator-sponsorship.png"
+        "https://vmthis0307-boop.github.io/jwon-company/kits/assets/cover-c1-creator-sponsorship.png",
+        "https://vmthis0307-boop.github.io/jwon-company/kits/assets/shots/c1-calculator.png",
+        "https://vmthis0307-boop.github.io/jwon-company/kits/assets/shots/c1-quote.png"
       ],
       "brand": {
         "@type": "Brand",
@@ -115,6 +117,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Tax / VAT / Withholding has three modes: No tax — flat fee; VAT 10% added — invoice total; Withholding 10% — net payout. The 10% rates are examples. Currencies are USD ($, default), EUR, GBP, JPY and KRW; switching the currency does not convert at an exchange rate. The archive holds up to 500 quotes. At the limit a warning badge and banner appear and saving a new quote is blocked; existing records are never deleted automatically, and you can still load and update an existing quote. Print or save the quote as PDF on A4 (default) or US Letter."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to know HTML or coding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Unzip the file and double-click creator-sponsorship-quote-tool-en.html to open it in Chrome, Edge, Firefox or Safari. You only type into a form — you never see or edit code."
           }
         }
       ]
@@ -393,6 +403,56 @@ td a:hover { text-decoration: underline; }
 .footer-links a:hover { color: var(--ink); text-decoration: underline; }
 .footer-note { margin: 16px 0 0; font-size: 12.5px; line-height: 1.6; max-width: 880px; }
 
+
+/* ---------- v2: hero bullets, gallery, comparison, legal ---------- */
+.hero-bullets { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 8px; max-width: 620px; }
+.hero-bullets li { position: relative; padding-left: 24px; font-size: 15px; line-height: 1.5; color: var(--ink); }
+.hero-bullets li::before { content: ""; position: absolute; left: 4px; top: 0.5em; width: 9px; height: 5px; border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(-45deg); }
+.cta-micro { margin: 10px 0 0; font-size: 13px; color: var(--ink-secondary); }
+.assurance { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 12px 0 0; padding: 0; list-style: none; font-size: 13px; font-weight: 600; color: var(--ink-secondary); }
+.assurance li { display: inline-flex; align-items: center; gap: 6px; }
+.assurance li + li::before { content: "\00b7"; color: #94a3b8; margin-right: 8px; font-weight: 400; }
+.shots-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.shots-grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.shot { margin: 0; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: #ffffff; display: flex; flex-direction: column; }
+.shot > a { display: block; background: var(--navy); }
+.shot img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+.shot figcaption { padding: 12px 16px 14px; font-size: 13.5px; line-height: 1.5; color: var(--ink-secondary); }
+.shot figcaption strong { display: block; font-size: 14px; color: var(--ink); margin-bottom: 2px; }
+.vs { width: 100%; border-collapse: collapse; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: #ffffff; }
+.vs th, .vs td { text-align: left; vertical-align: top; font-size: 14px; border-bottom: 1px solid var(--border); padding: 12px 16px; }
+.vs th { background: var(--bg-subtle); font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-muted); }
+.vs td.free { color: var(--ink-muted); width: 46%; }
+.vs td.ours { color: var(--ink); font-weight: 500; }
+.vs tbody tr:last-child td { border-bottom: 0; }
+.vs-close { margin: 18px 0 0; font-size: 15.5px; color: var(--ink); }
+.vs-sample { margin: 8px 0 0; font-size: 14px; color: var(--ink-secondary); }
+.upsell { margin: 24px 0 0; padding: 20px 24px; border: 1px solid var(--border-strong); border-radius: var(--radius); background: #ffffff; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; }
+.upsell p { margin: 0; font-size: 14.5px; color: var(--ink-secondary); max-width: 640px; }
+.upsell strong { color: var(--ink); }
+.table-scroll.compare { border: 0; overflow: visible; border-radius: 0; }
+@media (max-width: 900px) { .shots-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) {
+  .hero-bullets li { font-size: 14.5px; }
+  .shots-grid, .shots-grid.two { grid-template-columns: 1fr; }
+  .vs thead { display: none; }
+  .vs, .vs tbody, .vs tr, .vs td { display: block; width: 100%; }
+  .vs { border: 0; background: transparent; }
+  .vs tr { border: 1px solid var(--border); border-radius: 8px; margin-bottom: 10px; overflow: hidden; background: #ffffff; }
+  .vs td { border-bottom: 0; padding: 10px 14px; font-size: 13.5px; }
+  .vs td::before { content: attr(data-label); display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 2px; }
+  .vs td.free { width: 100%; background: var(--bg-subtle); color: var(--ink-secondary); }
+  .table-scroll.compare table { min-width: 0; border: 0; border-radius: 0; background: transparent; }
+  .compare thead { display: none; }
+  .compare table, .compare tbody, .compare tr, .compare td { display: block; width: 100%; }
+  .compare tbody tr { border: 1px solid var(--border); border-radius: var(--radius); background: #ffffff; margin-bottom: 12px; overflow: hidden; }
+  .compare td { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 9px 14px; font-size: 13.5px; border-bottom: 1px solid var(--border); text-align: right; }
+  .compare td::before { content: attr(data-label); flex: 0 0 auto; font-size: 11.5px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-muted); text-align: left; }
+  .compare td:first-child { display: block; text-align: left; background: var(--bg-subtle); }
+  .compare td:first-child::before { display: none; }
+  .compare td:last-child { border-bottom: 0; font-weight: 800; font-size: 15px; }
+}
+
 /* Responsive */
 @media (max-width: 900px) {
   .hero-grid { grid-template-columns: 1fr; gap: 32px; }
@@ -442,18 +502,29 @@ td a:hover { text-decoration: underline; }
       </ol>
     </nav>
 
-    <section class="hero">
+        <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <p class="eyebrow">Offline Creator HTML Kit · C-1</p>
+          <p class="eyebrow">Offline Creator HTML Kit · C-1 · For creators &amp; talent managers</p>
           <h1>Creator Sponsorship Rate &amp; Quote HTML Kit</h1>
-          <p class="hero-lead">One offline HTML file for creator sponsorship rates and quotes — 6 channels, 5 option add-ons, 5 currencies, VAT or withholding, A4 or US Letter PDF, a quote archive, CSV and JSON backup. No account, no server, no subscription.</p>
-          <p class="price"><span class="price-amount">$19</span> <span class="price-meta">USD · one-time · no subscription</span></p>
+          <p class="hero-lead">Build a sponsorship quote from a rate calculator and send it brand-ready — 6 channel types, 5 option add-ons, 5 currencies, VAT or withholding, and a 500-quote archive in one offline HTML file. No coding, no account, no subscription.</p>
+          <ul class="hero-bullets">
+            <li>Enter channel, follower tier and average views — get a reference rate and a line-item quote</li>
+            <li>Options stay linked to the calculator in both directions — usage, exclusivity, revisions, rush</li>
+            <li>Print or save as A4 / US Letter PDF · saved quotes with status and CSV export</li>
+          </ul>
+          <p class="price"><span class="price-amount">$19</span> <span class="price-meta">USD · one-time · 14-day refund</span></p>
           <div class="hero-actions">
             <a class="btn btn-primary btn-lg" href="https://payhip.com/b/KVuBi">Buy on Payhip — $19</a>
-            <a class="btn btn-outline btn-lg" href="#included">What's included</a>
+            <a class="btn btn-outline btn-lg" href="samples/c1-sample-sponsorship-quote.pdf" target="_blank" rel="noopener">Preview a sample quote (PDF)</a>
           </div>
-          <p class="hero-note">Instant ZIP download after payment · Single HTML file · No account, server or subscription</p>
+          <p class="cta-micro">Checkout securely on Payhip · one-time payment · PayPal or credit/debit card</p>
+          <p class="hero-note">Instant ZIP download after payment · Single HTML file · Works in Chrome, Edge, Firefox or Safari — no coding needed</p>
+          <ul class="assurance" aria-label="At a glance">
+            <li>No coding</li>
+            <li>No account</li>
+            <li>Works 100% offline</li>
+          </ul>
         </div>
         <figure class="hero-media">
           <div class="cover-frame">
@@ -471,6 +542,54 @@ td a:hover { text-decoration: underline; }
           <div class="spec"><dt>Currencies</dt><dd>5</dd></div>
           <div class="spec"><dt>Quote archive</dt><dd>500</dd></div>
         </dl>
+      </div>
+    </section>
+
+    <section id="preview" class="section-subtle">
+      <div class="wrap">
+        <p class="section-label">What it looks like</p>
+        <h2>Real screens from the kit</h2>
+        <p class="lead">Every image is a capture of the actual HTML file with sample data. <a href="samples/c1-sample-sponsorship-quote.pdf" target="_blank" rel="noopener">Open the sample Sponsorship Quote PDF</a> for the real print output.</p>
+        <div class="shots-grid">
+          <figure class="shot">
+            <a href="assets/shots/c1-calculator.png" target="_blank" rel="noopener" aria-label="Open the full-size screenshot: The rate calculator">
+              <picture><source srcset="assets/shots/c1-calculator.webp" type="image/webp" /><img src="assets/shots/c1-calculator.png" alt="Screenshot of the sponsorship rate calculator showing a recommended quote of $1,950 with a line-by-line breakdown." width="1440" height="900" loading="lazy" decoding="async" /></picture>
+            </a>
+            <figcaption><strong>The rate calculator</strong>Channel, tier, views and add-ons turn into a reference quote.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/shots/c1-quote.png" target="_blank" rel="noopener" aria-label="Open the full-size screenshot: The brand-ready quote">
+              <picture><source srcset="assets/shots/c1-quote.webp" type="image/webp" /><img src="assets/shots/c1-quote.png" alt="Screenshot of the sponsorship quote editor with a live brand-ready quote preview." width="1440" height="900" loading="lazy" decoding="async" /></picture>
+            </a>
+            <figcaption><strong>The brand-ready quote</strong>Options stay linked to the calculator — quote number, validity and usage terms included.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/shots/c1-archive.png" target="_blank" rel="noopener" aria-label="Open the full-size screenshot: Quote archive">
+              <picture><source srcset="assets/shots/c1-archive.webp" type="image/webp" /><img src="assets/shots/c1-archive.png" alt="Screenshot of the sponsorship quote archive listing two saved quotes with totals." width="1440" height="900" loading="lazy" decoding="async" /></picture>
+            </a>
+            <figcaption><strong>Quote archive</strong>Saved quotes with status, fees and tax — up to 500 records.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="why">
+      <div class="wrap">
+        <p class="section-label">Why $19</p>
+        <h2>Why $19 instead of a free template?</h2>
+        <p class="lead">A free spreadsheet or doc template saves $19 once — and costs you every time you quote a brand.</p>
+        <table class="vs">
+          <thead><tr><th scope="col">A free template</th><th scope="col">This kit</th></tr></thead>
+          <tbody>
+            <tr><td class="free" data-label="A free template">A spreadsheet you rebuild for every brand</td><td class="ours" data-label="This kit">Rate calculator returns a base production rate and a reference range from channel, tier and average views</td></tr>
+            <tr><td class="free" data-label="A free template">You remember or renegotiate add-on pricing</td><td class="ours" data-label="This kit">5 option add-ons — usage, exclusivity, difficulty, revisions, rush — priced as line items on the quote</td></tr>
+            <tr><td class="free" data-label="A free template">You type the quote in a document editor</td><td class="ours" data-label="This kit">Brand-ready quote with quote number, 14-day validity, rights and usage terms and signature lines</td></tr>
+            <tr><td class="free" data-label="A free template">You track which quote was settled where</td><td class="ours" data-label="This kit">Archive of up to 500 quotes with Proposed → Confirmed → Delivered → Settled status and CSV export</td></tr>
+            <tr><td class="free" data-label="A free template">Another app to open, sign in to or keep installed</td><td class="ours" data-label="This kit">Runs in the browser you already have — no install, no account, no server, no subscription</td></tr>
+          </tbody>
+        </table>
+        <p class="vs-close"><strong>$19 once. 14-day full refund. Yours to use for your own business.</strong></p>
+        <p class="vs-sample">Not sure yet? <a href="samples/c1-sample-sponsorship-quote.pdf" target="_blank" rel="noopener">Open a real sample Sponsorship Quote PDF</a> — this is the actual print output of the kit.</p>
       </div>
     </section>
 
@@ -494,25 +613,7 @@ td a:hover { text-decoration: underline; }
       </div>
     </section>
 
-    <section id="scope">
-      <div class="wrap">
-        <p class="section-label">Honest scope</p>
-        <h2>What it does not do</h2>
-        <p class="lead">So you can judge the fit before you buy.</p>
-        <ul class="not-list">
-          <li>No cloud sync, online payments or payment links, e-signature, client portal or accounting software integration.</li>
-          <li>It does not negotiate with brands, file taxes for you or guarantee a booking.</li>
-          <li>The rate range is a reference guide only and does not guarantee earnings. Not legal or tax advice.</li>
-          <li>The HTML file itself may not be resold, redistributed or shared.</li>
-        </ul>
-        <div class="note-box">
-          <p><strong>Reference rate guide only — does not guarantee earnings; not legal or tax advice.</strong> The calculator returns a reference range from your inputs and the published formula. It does not guarantee an actual sponsorship rate or earnings. Actual rates vary with the brand, negotiation, content quality and market conditions. The per-currency rate tables are illustrative reference figures, not live exchange rates. Tax treatment depends on your business type and jurisdiction; the 10% VAT and withholding rates are examples. The paid-partnership disclosure wording is an example — presenting it and final compliance are the creator&#x27;s responsibility.</p>
-          <p><strong>Your data stays on this device.</strong> Quotes and settings are stored only in the local storage of the browser you are using on this device. There is no account, cloud or sync. Clearing browser data or using a private or incognito window loses saved records — keep a JSON backup.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="delivery" class="section-subtle">
+    <section id="delivery">
       <div class="wrap">
         <p class="section-label">Delivery, license &amp; refund</p>
         <h2>What you get after checkout</h2>
@@ -535,9 +636,27 @@ td a:hover { text-decoration: underline; }
           </div>
           <div class="info-card">
             <h3>Refund</h3>
-            <p>If the kit is not right for you, reply to your purchase receipt within 14 days of delivery for a full refund.</p>
+            <p>If the kit is not right for you, reply to your purchase receipt (or email hello.jwoncompany@gmail.com) within 14 days of delivery for a full refund.</p>
             <p>Checkout, payment and receipts are handled by Payhip in USD; local taxes may be added at checkout.</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="scope" class="section-subtle">
+      <div class="wrap">
+        <p class="section-label">Honest scope</p>
+        <h2>What it does not do</h2>
+        <p class="lead">So you can judge the fit before you buy.</p>
+        <ul class="not-list">
+          <li>No cloud sync, online payments or payment links, e-signature, client portal or accounting software integration.</li>
+          <li>It does not negotiate with brands, file taxes for you or guarantee a booking.</li>
+          <li>The rate range is a reference guide only and does not guarantee earnings. Not legal or tax advice.</li>
+          <li>The HTML file itself may not be resold, redistributed or shared.</li>
+        </ul>
+        <div class="note-box">
+          <p><strong>Reference rate guide only — does not guarantee earnings; not legal or tax advice.</strong> The calculator returns a reference range from your inputs and the published formula. It does not guarantee an actual sponsorship rate or earnings. Actual rates vary with the brand, negotiation, content quality and market conditions. The per-currency rate tables are illustrative reference figures, not live exchange rates. Tax treatment depends on your business type and jurisdiction; the 10% VAT and withholding rates are examples. The paid-partnership disclosure wording is an example — presenting it and final compliance are the creator&#x27;s responsibility.</p>
+          <p><strong>Your data stays on this device.</strong> Quotes and settings are stored only in the local storage of the browser you are using on this device. There is no account, cloud or sync. Clearing browser data or using a private or incognito window loses saved records — keep a JSON backup.</p>
         </div>
       </div>
     </section>
@@ -551,6 +670,7 @@ td a:hover { text-decoration: underline; }
           <details><summary>Does the calculator guarantee the rate I can charge? Is it legal or tax advice?</summary><p>No. Reference rate guide only — does not guarantee earnings; not legal or tax advice. The calculator returns a reference range from your inputs and the published formula; it does not guarantee an actual sponsorship rate or earnings. Actual rates vary with the brand, negotiation, content quality and market conditions. Each currency has its own illustrative reference rate table, not live exchange rates. Tax treatment depends on your business type and jurisdiction; the 10% VAT and withholding rates are examples. Confirm the rules for your own jurisdiction with a tax professional.</p></details>
           <details><summary>Where are my quotes stored? Can I move them to another device?</summary><p>Quotes and settings are stored only in the local storage of the browser you are using on this device. There is no account, cloud or sync. Clearing browser data or using a private or incognito window loses saved records. Use JSON Backup to save your archive and settings to one file and JSON Restore on the other computer or browser.</p></details>
           <details><summary>How do the tax toggle, currencies and the 500-quote limit work?</summary><p>Tax / VAT / Withholding has three modes: No tax — flat fee; VAT 10% added — invoice total; Withholding 10% — net payout. The 10% rates are examples. Currencies are USD ($, default), EUR, GBP, JPY and KRW; switching the currency does not convert at an exchange rate. The archive holds up to 500 quotes. At the limit a warning badge and banner appear and saving a new quote is blocked; existing records are never deleted automatically, and you can still load and update an existing quote. Print or save the quote as PDF on A4 (default) or US Letter.</p></details>
+          <details><summary>Do I need to know HTML or coding?</summary><p>No. Unzip the file and double-click creator-sponsorship-quote-tool-en.html to open it in Chrome, Edge, Firefox or Safari. You only type into a form — you never see or edit code.</p></details>
         </div>
       </div>
     </section>
@@ -611,10 +731,11 @@ td a:hover { text-decoration: underline; }
         <a href="index.html">All kits</a>
         <a href="https://payhip.com/jwoncompany">Payhip store</a>
         <a href="mailto:hello.jwoncompany@gmail.com">hello.jwoncompany@gmail.com</a>
+        <a href="legal.html">Legal</a>
       </nav>
     </div>
     <div class="wrap">
-      <p class="footer-note">Checkout and receipts are handled by Payhip. Prices are in USD; local taxes may be added at checkout.</p>
+      <p class="footer-note">Checkout and receipts are handled by Payhip. Prices are in USD; local taxes may be added at checkout. <a href="legal.html">Terms, privacy and refunds</a>.</p>
     </div>
   </footer>
 </body>

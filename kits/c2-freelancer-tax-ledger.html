@@ -41,7 +41,9 @@
       "sku": "C-2",
       "description": "Offline single-file HTML calculator and income ledger for freelancers: Gross to Net, Target Net to Gross and Withholding vs Invoice modes, custom 0–60% tax reserve rate, rounding, 500-entry income ledger, five currencies, CSV and JSON backup, A4 or US Letter PDF. Not tax or accounting advice.",
       "image": [
-        "https://vmthis0307-boop.github.io/jwon-company/kits/assets/cover-c2-freelancer-tax.png"
+        "https://vmthis0307-boop.github.io/jwon-company/kits/assets/cover-c2-freelancer-tax.png",
+        "https://vmthis0307-boop.github.io/jwon-company/kits/assets/shots/c2-calculator.png",
+        "https://vmthis0307-boop.github.io/jwon-company/kits/assets/shots/c2-ledger.png"
       ],
       "brand": {
         "@type": "Brand",
@@ -115,6 +117,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The Tax Reserve / Withholding % has five presets (10%, 15%, 20%, 25%, 30%) and accepts any custom rate from 0% to 60% with up to two decimals (default 20%). Rounding (Down, Nearest or Up) applies in the currency's smallest unit. Currencies are USD ($, default), EUR, GBP, JPY and KRW; switching the currency does not convert at an exchange rate, and totals are grouped by currency. The ledger holds up to 500 entries. At the limit a warning badge and banner appear and adding a new entry is blocked; existing records are never deleted automatically, and you can still delete existing entries. Print or save as PDF on A4 (default) or US Letter."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to know HTML or coding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Unzip the file and double-click freelancer-tax-income-tool-en.html to open it in Chrome, Edge, Firefox or Safari. You only type into a form — you never see or edit code."
           }
         }
       ]
@@ -393,6 +403,56 @@ td a:hover { text-decoration: underline; }
 .footer-links a:hover { color: var(--ink); text-decoration: underline; }
 .footer-note { margin: 16px 0 0; font-size: 12.5px; line-height: 1.6; max-width: 880px; }
 
+
+/* ---------- v2: hero bullets, gallery, comparison, legal ---------- */
+.hero-bullets { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 8px; max-width: 620px; }
+.hero-bullets li { position: relative; padding-left: 24px; font-size: 15px; line-height: 1.5; color: var(--ink); }
+.hero-bullets li::before { content: ""; position: absolute; left: 4px; top: 0.5em; width: 9px; height: 5px; border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(-45deg); }
+.cta-micro { margin: 10px 0 0; font-size: 13px; color: var(--ink-secondary); }
+.assurance { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 12px 0 0; padding: 0; list-style: none; font-size: 13px; font-weight: 600; color: var(--ink-secondary); }
+.assurance li { display: inline-flex; align-items: center; gap: 6px; }
+.assurance li + li::before { content: "\00b7"; color: #94a3b8; margin-right: 8px; font-weight: 400; }
+.shots-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.shots-grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.shot { margin: 0; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: #ffffff; display: flex; flex-direction: column; }
+.shot > a { display: block; background: var(--navy); }
+.shot img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+.shot figcaption { padding: 12px 16px 14px; font-size: 13.5px; line-height: 1.5; color: var(--ink-secondary); }
+.shot figcaption strong { display: block; font-size: 14px; color: var(--ink); margin-bottom: 2px; }
+.vs { width: 100%; border-collapse: collapse; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: #ffffff; }
+.vs th, .vs td { text-align: left; vertical-align: top; font-size: 14px; border-bottom: 1px solid var(--border); padding: 12px 16px; }
+.vs th { background: var(--bg-subtle); font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-muted); }
+.vs td.free { color: var(--ink-muted); width: 46%; }
+.vs td.ours { color: var(--ink); font-weight: 500; }
+.vs tbody tr:last-child td { border-bottom: 0; }
+.vs-close { margin: 18px 0 0; font-size: 15.5px; color: var(--ink); }
+.vs-sample { margin: 8px 0 0; font-size: 14px; color: var(--ink-secondary); }
+.upsell { margin: 24px 0 0; padding: 20px 24px; border: 1px solid var(--border-strong); border-radius: var(--radius); background: #ffffff; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; }
+.upsell p { margin: 0; font-size: 14.5px; color: var(--ink-secondary); max-width: 640px; }
+.upsell strong { color: var(--ink); }
+.table-scroll.compare { border: 0; overflow: visible; border-radius: 0; }
+@media (max-width: 900px) { .shots-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) {
+  .hero-bullets li { font-size: 14.5px; }
+  .shots-grid, .shots-grid.two { grid-template-columns: 1fr; }
+  .vs thead { display: none; }
+  .vs, .vs tbody, .vs tr, .vs td { display: block; width: 100%; }
+  .vs { border: 0; background: transparent; }
+  .vs tr { border: 1px solid var(--border); border-radius: 8px; margin-bottom: 10px; overflow: hidden; background: #ffffff; }
+  .vs td { border-bottom: 0; padding: 10px 14px; font-size: 13.5px; }
+  .vs td::before { content: attr(data-label); display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 2px; }
+  .vs td.free { width: 100%; background: var(--bg-subtle); color: var(--ink-secondary); }
+  .table-scroll.compare table { min-width: 0; border: 0; border-radius: 0; background: transparent; }
+  .compare thead { display: none; }
+  .compare table, .compare tbody, .compare tr, .compare td { display: block; width: 100%; }
+  .compare tbody tr { border: 1px solid var(--border); border-radius: var(--radius); background: #ffffff; margin-bottom: 12px; overflow: hidden; }
+  .compare td { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 9px 14px; font-size: 13.5px; border-bottom: 1px solid var(--border); text-align: right; }
+  .compare td::before { content: attr(data-label); flex: 0 0 auto; font-size: 11.5px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-muted); text-align: left; }
+  .compare td:first-child { display: block; text-align: left; background: var(--bg-subtle); }
+  .compare td:first-child::before { display: none; }
+  .compare td:last-child { border-bottom: 0; font-weight: 800; font-size: 15px; }
+}
+
 /* Responsive */
 @media (max-width: 900px) {
   .hero-grid { grid-template-columns: 1fr; gap: 32px; }
@@ -442,18 +502,29 @@ td a:hover { text-decoration: underline; }
       </ol>
     </nav>
 
-    <section class="hero">
+        <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <p class="eyebrow">Offline Freelancer HTML Kit · C-2</p>
+          <p class="eyebrow">Offline Freelancer HTML Kit · C-2 · For freelancers &amp; self-employed professionals</p>
           <h1>Freelancer Tax Reserve &amp; Income Ledger HTML Kit</h1>
-          <p class="hero-lead">One offline HTML file for freelancer tax reserves and an income ledger — three calculator modes, a custom Tax Reserve / Withholding rate (10%, 15%, 20%, 25%, 30% presets or 0% to 60%), 5 currencies, A4 or US Letter PDF, CSV and JSON backup. No account, no server, no subscription.</p>
-          <p class="price"><span class="price-amount">$19</span> <span class="price-meta">USD · one-time · no subscription</span></p>
+          <p class="hero-lead">Set aside the right amount for tax on every payment — a tax reserve calculator and an income ledger in one offline HTML file, with your own rate from 0% to 60%, 5 currencies, A4 or US Letter PDF, CSV and JSON backup. No coding, no account, no subscription.</p>
+          <ul class="hero-bullets">
+            <li>Gross → Net, Target Net → Gross and Withholding vs Invoice in three calculator modes</li>
+            <li>Ledger entries show the deduction and net income for you — monthly and yearly totals</li>
+            <li>Up to 500 entries · CSV export and one-file JSON backup</li>
+          </ul>
+          <p class="price"><span class="price-amount">$19</span> <span class="price-meta">USD · one-time · 14-day refund</span></p>
           <div class="hero-actions">
             <a class="btn btn-primary btn-lg" href="https://payhip.com/b/D7aIe">Buy on Payhip — $19</a>
-            <a class="btn btn-outline btn-lg" href="#included">What's included</a>
+            <a class="btn btn-outline btn-lg" href="samples/c2-sample-tax-ledger.pdf" target="_blank" rel="noopener">Preview a sample ledger (PDF)</a>
           </div>
-          <p class="hero-note">Instant ZIP download after payment · Single HTML file · No account, server or subscription</p>
+          <p class="cta-micro">Checkout securely on Payhip · one-time payment · PayPal or credit/debit card</p>
+          <p class="hero-note">Instant ZIP download after payment · Single HTML file · Works in Chrome, Edge, Firefox or Safari — no coding needed</p>
+          <ul class="assurance" aria-label="At a glance">
+            <li>No coding</li>
+            <li>No account</li>
+            <li>Works 100% offline</li>
+          </ul>
         </div>
         <figure class="hero-media">
           <div class="cover-frame">
@@ -471,6 +542,54 @@ td a:hover { text-decoration: underline; }
           <div class="spec"><dt>Currencies</dt><dd>5</dd></div>
           <div class="spec"><dt>Ledger entries</dt><dd>500</dd></div>
         </dl>
+      </div>
+    </section>
+
+    <section id="preview" class="section-subtle">
+      <div class="wrap">
+        <p class="section-label">What it looks like</p>
+        <h2>Real screens from the kit</h2>
+        <p class="lead">Every image is a capture of the actual HTML file with sample data. <a href="samples/c2-sample-tax-ledger.pdf" target="_blank" rel="noopener">Open the sample ledger PDF</a> for the real print output.</p>
+        <div class="shots-grid">
+          <figure class="shot">
+            <a href="assets/shots/c2-calculator.png" target="_blank" rel="noopener" aria-label="Open the full-size screenshot: The tax reserve calculator">
+              <picture><source srcset="assets/shots/c2-calculator.webp" type="image/webp" /><img src="assets/shots/c2-calculator.png" alt="Screenshot of the tax reserve calculator showing a $5,000 gross contract, a $1,000 reserve at 20% and $4,000 net income." width="1440" height="900" loading="lazy" decoding="async" /></picture>
+            </a>
+            <figcaption><strong>The tax reserve calculator</strong>Gross contract amount in — reserve and net income out.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/shots/c2-ledger.png" target="_blank" rel="noopener" aria-label="Open the full-size screenshot: The income ledger">
+              <picture><source srcset="assets/shots/c2-ledger.webp" type="image/webp" /><img src="assets/shots/c2-ledger.png" alt="Screenshot of the income ledger showing summary cards for gross, tax reserve, net income and outstanding amounts." width="1440" height="900" loading="lazy" decoding="async" /></picture>
+            </a>
+            <figcaption><strong>The income ledger</strong>Add entries and see totals, pending amounts and the yearly table.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/shots/c2-list.png" target="_blank" rel="noopener" aria-label="Open the full-size screenshot: Ledger records">
+              <picture><source srcset="assets/shots/c2-list.webp" type="image/webp" /><img src="assets/shots/c2-list.png" alt="Screenshot of the ledger list showing December and November 2026 entries with withholding and invoice types." width="1440" height="900" loading="lazy" decoding="async" /></picture>
+            </a>
+            <figcaption><strong>Ledger records</strong>Each entry shows type, deduction, net and paid or pending status, grouped by month.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="why">
+      <div class="wrap">
+        <p class="section-label">Why $19</p>
+        <h2>Why $19 instead of a free template?</h2>
+        <p class="lead">A free spreadsheet template saves $19 once — and costs you every time you update it.</p>
+        <table class="vs">
+          <thead><tr><th scope="col">A free template</th><th scope="col">This kit</th></tr></thead>
+          <tbody>
+            <tr><td class="free" data-label="A free template">A spreadsheet you rebuild every year</td><td class="ours" data-label="This kit">Three calculator modes — Gross → Net, Target Net → Gross, Withholding vs Invoice</td></tr>
+            <tr><td class="free" data-label="A free template">You guess the percentage to set aside</td><td class="ours" data-label="This kit">Your own reserve rate from 0% to 60% (or the 10–30% presets), rounded the way you choose</td></tr>
+            <tr><td class="free" data-label="A free template">You add up income by hand</td><td class="ours" data-label="This kit">Ledger with deduction and net income per entry, monthly and yearly totals, pending vs paid</td></tr>
+            <tr><td class="free" data-label="A free template">Your records only exist on one sheet</td><td class="ours" data-label="This kit">Up to 500 entries, CSV export with a spreadsheet-formula guard, one-file JSON backup</td></tr>
+            <tr><td class="free" data-label="A free template">Another app to open, sign in to or keep installed</td><td class="ours" data-label="This kit">Runs in the browser you already have — no install, no account, no server, no subscription</td></tr>
+          </tbody>
+        </table>
+        <p class="vs-close"><strong>$19 once. 14-day full refund. Yours to use for your own business.</strong></p>
+        <p class="vs-sample">Not sure yet? <a href="samples/c2-sample-tax-ledger.pdf" target="_blank" rel="noopener">Open a real sample ledger PDF</a> — this is the actual print output of the kit.</p>
       </div>
     </section>
 
@@ -494,25 +613,7 @@ td a:hover { text-decoration: underline; }
       </div>
     </section>
 
-    <section id="scope">
-      <div class="wrap">
-        <p class="section-label">Honest scope</p>
-        <h2>What it does not do</h2>
-        <p class="lead">So you can judge the fit before you buy.</p>
-        <ul class="not-list">
-          <li>No cloud sync, online payments or payment links, e-signature, client portal or accounting software integration.</li>
-          <li>It does not file taxes, calculate what you legally owe or give tax advice. It is a calculator and ledger, not accounting or tax filing software.</li>
-          <li>It is not connected to a tax authority.</li>
-          <li>The HTML file itself may not be resold, redistributed or shared.</li>
-        </ul>
-        <div class="note-box">
-          <p><strong>Reference estimate only — not tax or accounting advice.</strong> The tax reserve percentage, rounding mode and sales tax rate are estimates you choose; they are not a tax filing or an assessment of what you owe. Rules for US 1099 income, UK self-assessment, EU VAT and other jurisdictions differ by country, income and entity. Confirm your situation with a qualified tax professional. Sales tax / VAT on an invoice is collected from the client and remitted, so it is not your own income.</p>
-          <p><strong>Your data stays on this device.</strong> Entries and settings are stored only in the local storage of the browser you are using on this device. There is no account, cloud or sync. Clearing browser data or using a private or incognito window loses saved records — keep a JSON backup.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="delivery" class="section-subtle">
+    <section id="delivery">
       <div class="wrap">
         <p class="section-label">Delivery, license &amp; refund</p>
         <h2>What you get after checkout</h2>
@@ -535,9 +636,27 @@ td a:hover { text-decoration: underline; }
           </div>
           <div class="info-card">
             <h3>Refund</h3>
-            <p>If the kit is not right for you, reply to your purchase receipt within 14 days of delivery for a full refund.</p>
+            <p>If the kit is not right for you, reply to your purchase receipt (or email hello.jwoncompany@gmail.com) within 14 days of delivery for a full refund.</p>
             <p>Checkout, payment and receipts are handled by Payhip in USD; local taxes may be added at checkout.</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="scope" class="section-subtle">
+      <div class="wrap">
+        <p class="section-label">Honest scope</p>
+        <h2>What it does not do</h2>
+        <p class="lead">So you can judge the fit before you buy.</p>
+        <ul class="not-list">
+          <li>No cloud sync, online payments or payment links, e-signature, client portal or accounting software integration.</li>
+          <li>It does not file taxes, calculate what you legally owe or give tax advice. It is a calculator and ledger, not accounting or tax filing software.</li>
+          <li>It is not connected to a tax authority.</li>
+          <li>The HTML file itself may not be resold, redistributed or shared.</li>
+        </ul>
+        <div class="note-box">
+          <p><strong>Reference estimate only — not tax or accounting advice.</strong> The tax reserve percentage, rounding mode and sales tax rate are estimates you choose; they are not a tax filing or an assessment of what you owe. Rules for US 1099 income, UK self-assessment, EU VAT and other jurisdictions differ by country, income and entity. Confirm your situation with a qualified tax professional. Sales tax / VAT on an invoice is collected from the client and remitted, so it is not your own income.</p>
+          <p><strong>Your data stays on this device.</strong> Entries and settings are stored only in the local storage of the browser you are using on this device. There is no account, cloud or sync. Clearing browser data or using a private or incognito window loses saved records — keep a JSON backup.</p>
         </div>
       </div>
     </section>
@@ -551,6 +670,7 @@ td a:hover { text-decoration: underline; }
           <details><summary>Does the tool tell me what tax I legally owe? Is this tax or accounting advice?</summary><p>No. Reference estimate only — not tax or accounting advice. The tax reserve percentage, rounding mode and sales tax rate are estimates you choose; the tool does not file taxes or assess what you owe. Rules for US 1099 income, UK self-assessment, EU VAT and other jurisdictions differ by country, income and entity. Confirm your situation with a qualified tax professional. Sales tax / VAT on an invoice is collected from the client and remitted, so it is not your own income.</p></details>
           <details><summary>Where are my ledger records stored? Can I use them on another computer?</summary><p>Entries and settings are stored only in the local storage of the browser you are using on this device. There is no account, cloud or sync. Clearing browser data or using a private or incognito window loses saved records. Use JSON Backup to save the whole ledger and settings to one file and JSON Restore on the other computer or browser.</p></details>
           <details><summary>How do the custom tax rate, currencies and the 500-entry limit work?</summary><p>The Tax Reserve / Withholding % has five presets (10%, 15%, 20%, 25%, 30%) and accepts any custom rate from 0% to 60% with up to two decimals (default 20%). Rounding (Down, Nearest or Up) applies in the currency&#x27;s smallest unit. Currencies are USD ($, default), EUR, GBP, JPY and KRW; switching the currency does not convert at an exchange rate, and totals are grouped by currency. The ledger holds up to 500 entries. At the limit a warning badge and banner appear and adding a new entry is blocked; existing records are never deleted automatically, and you can still delete existing entries. Print or save as PDF on A4 (default) or US Letter.</p></details>
+          <details><summary>Do I need to know HTML or coding?</summary><p>No. Unzip the file and double-click freelancer-tax-income-tool-en.html to open it in Chrome, Edge, Firefox or Safari. You only type into a form — you never see or edit code.</p></details>
         </div>
       </div>
     </section>
@@ -611,10 +731,11 @@ td a:hover { text-decoration: underline; }
         <a href="index.html">All kits</a>
         <a href="https://payhip.com/jwoncompany">Payhip store</a>
         <a href="mailto:hello.jwoncompany@gmail.com">hello.jwoncompany@gmail.com</a>
+        <a href="legal.html">Legal</a>
       </nav>
     </div>
     <div class="wrap">
-      <p class="footer-note">Checkout and receipts are handled by Payhip. Prices are in USD; local taxes may be added at checkout.</p>
+      <p class="footer-note">Checkout and receipts are handled by Payhip. Prices are in USD; local taxes may be added at checkout. <a href="legal.html">Terms, privacy and refunds</a>.</p>
     </div>
   </footer>
 </body>

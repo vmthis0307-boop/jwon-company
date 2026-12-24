@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Offline B2B Document Kit Bundle — JWON Company</title>
-  <meta name="description" content="Two offline single-file HTML kits — Quote &amp; Invoice Pro Kit plus Contract, PO &amp; Delivery Statement Kit. $29 one-time (both separately $38). No subscription." />
+  <meta name="description" content="Two offline single-file HTML kits: Quote &amp; Invoice Pro Kit plus Contract, PO &amp; Delivery Statement Kit. $29 one-time (separately $38). No subscription." />
   <meta name="robots" content="index,follow" />
   <link rel="canonical" href="https://vmthis0307-boop.github.io/jwon-company/kits/bundle-b2b-document-kit.html" />
   <link rel="icon" type="image/png" sizes="48x48" href="assets/jwon-logo-48.png" />
@@ -41,7 +41,9 @@
       "sku": "A-1+A-2",
       "description": "Two offline single-file HTML kits: Offline B2B Quote & Invoice Pro Kit (quotes, invoices, 31 currencies, archives) and Contract, PO & Delivery Statement HTML Kit (purchase orders, delivery statements and service agreements). Two ZIP files, eight files. $29 one-time.",
       "image": [
-        "https://vmthis0307-boop.github.io/jwon-company/kits/assets/cover-bundle-a1-a2.png"
+        "https://vmthis0307-boop.github.io/jwon-company/kits/assets/cover-bundle-a1-a2.png",
+        "https://vmthis0307-boop.github.io/jwon-company/kits/assets/shots/a1-quote.png",
+        "https://vmthis0307-boop.github.io/jwon-company/kits/assets/shots/a2-editor.png"
       ],
       "brand": {
         "@type": "Brand",
@@ -115,6 +117,22 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "No. The Service Agreement, Purchase Order and Delivery Statement are standard template drafts for reference only — not legal or tax advice. The 10% VAT calculation is an example. Review by a qualified professional is recommended before signing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to know HTML or coding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Unzip each file and double-click the HTML files to open them in Chrome, Edge, Firefox or Safari. You only type into forms — you never see or edit code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is this different from a free Word or Excel template?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Free templates are blank files you retype for each document. In this bundle, data is shared within each kit (quote to invoice in Kit 1; client, supplier and items across the Purchase Order, Delivery Statement and Service Agreement in Kit 2), documents are numbered automatically, tax is calculated, and local archives plus CSV and JSON backups keep the records. Sample PDFs are available before you buy."
           }
         }
       ]
@@ -393,6 +411,56 @@ td a:hover { text-decoration: underline; }
 .footer-links a:hover { color: var(--ink); text-decoration: underline; }
 .footer-note { margin: 16px 0 0; font-size: 12.5px; line-height: 1.6; max-width: 880px; }
 
+
+/* ---------- v2: hero bullets, gallery, comparison, legal ---------- */
+.hero-bullets { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 8px; max-width: 620px; }
+.hero-bullets li { position: relative; padding-left: 24px; font-size: 15px; line-height: 1.5; color: var(--ink); }
+.hero-bullets li::before { content: ""; position: absolute; left: 4px; top: 0.5em; width: 9px; height: 5px; border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(-45deg); }
+.cta-micro { margin: 10px 0 0; font-size: 13px; color: var(--ink-secondary); }
+.assurance { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 12px 0 0; padding: 0; list-style: none; font-size: 13px; font-weight: 600; color: var(--ink-secondary); }
+.assurance li { display: inline-flex; align-items: center; gap: 6px; }
+.assurance li + li::before { content: "\00b7"; color: #94a3b8; margin-right: 8px; font-weight: 400; }
+.shots-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.shots-grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.shot { margin: 0; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: #ffffff; display: flex; flex-direction: column; }
+.shot > a { display: block; background: var(--navy); }
+.shot img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+.shot figcaption { padding: 12px 16px 14px; font-size: 13.5px; line-height: 1.5; color: var(--ink-secondary); }
+.shot figcaption strong { display: block; font-size: 14px; color: var(--ink); margin-bottom: 2px; }
+.vs { width: 100%; border-collapse: collapse; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: #ffffff; }
+.vs th, .vs td { text-align: left; vertical-align: top; font-size: 14px; border-bottom: 1px solid var(--border); padding: 12px 16px; }
+.vs th { background: var(--bg-subtle); font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-muted); }
+.vs td.free { color: var(--ink-muted); width: 46%; }
+.vs td.ours { color: var(--ink); font-weight: 500; }
+.vs tbody tr:last-child td { border-bottom: 0; }
+.vs-close { margin: 18px 0 0; font-size: 15.5px; color: var(--ink); }
+.vs-sample { margin: 8px 0 0; font-size: 14px; color: var(--ink-secondary); }
+.upsell { margin: 24px 0 0; padding: 20px 24px; border: 1px solid var(--border-strong); border-radius: var(--radius); background: #ffffff; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; }
+.upsell p { margin: 0; font-size: 14.5px; color: var(--ink-secondary); max-width: 640px; }
+.upsell strong { color: var(--ink); }
+.table-scroll.compare { border: 0; overflow: visible; border-radius: 0; }
+@media (max-width: 900px) { .shots-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) {
+  .hero-bullets li { font-size: 14.5px; }
+  .shots-grid, .shots-grid.two { grid-template-columns: 1fr; }
+  .vs thead { display: none; }
+  .vs, .vs tbody, .vs tr, .vs td { display: block; width: 100%; }
+  .vs { border: 0; background: transparent; }
+  .vs tr { border: 1px solid var(--border); border-radius: 8px; margin-bottom: 10px; overflow: hidden; background: #ffffff; }
+  .vs td { border-bottom: 0; padding: 10px 14px; font-size: 13.5px; }
+  .vs td::before { content: attr(data-label); display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 2px; }
+  .vs td.free { width: 100%; background: var(--bg-subtle); color: var(--ink-secondary); }
+  .table-scroll.compare table { min-width: 0; border: 0; border-radius: 0; background: transparent; }
+  .compare thead { display: none; }
+  .compare table, .compare tbody, .compare tr, .compare td { display: block; width: 100%; }
+  .compare tbody tr { border: 1px solid var(--border); border-radius: var(--radius); background: #ffffff; margin-bottom: 12px; overflow: hidden; }
+  .compare td { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 9px 14px; font-size: 13.5px; border-bottom: 1px solid var(--border); text-align: right; }
+  .compare td::before { content: attr(data-label); flex: 0 0 auto; font-size: 11.5px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-muted); text-align: left; }
+  .compare td:first-child { display: block; text-align: left; background: var(--bg-subtle); }
+  .compare td:first-child::before { display: none; }
+  .compare td:last-child { border-bottom: 0; font-weight: 800; font-size: 15px; }
+}
+
 /* Responsive */
 @media (max-width: 900px) {
   .hero-grid { grid-template-columns: 1fr; gap: 32px; }
@@ -442,18 +510,29 @@ td a:hover { text-decoration: underline; }
       </ol>
     </nav>
 
-    <section class="hero">
+        <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <p class="eyebrow">Offline B2B HTML Bundle · A-1 + A-2</p>
+          <p class="eyebrow">Offline B2B HTML Bundle · A-1 + A-2 · 2 kits, 5 documents</p>
           <h1>Offline B2B Document Kit Bundle</h1>
-          <p class="hero-lead">Two offline HTML kits in one bundle — Offline B2B Quote &amp; Invoice Pro Kit (31 currencies, quote to invoice, logo and layouts) and Contract, PO &amp; Delivery Statement HTML Kit (three documents in one file). One-time $29 USD, no subscription.</p>
-          <p class="price"><span class="price-amount">$29</span> <span class="price-meta">USD · one-time · no subscription</span></p>
+          <p class="hero-lead">The full paperwork set for a freelance or small B2B business: send a quote, turn it into an invoice, then issue the Purchase Order, Delivery Statement and Service Agreement — from two offline HTML files. $29 once for both kits instead of $38 — save $9. No coding, no account, no subscription.</p>
+          <ul class="hero-bullets">
+            <li>5 documents from 2 files — Quote, Invoice, Purchase Order, Delivery Statement, Service Agreement</li>
+            <li>Quote becomes an invoice in one click · 31 currencies in Kit 1, 12 in Kit 2 · your logo on every document</li>
+            <li>A4 / US Letter PDF · client and item catalogs, document archives · one-file JSON backup for each kit</li>
+          </ul>
+          <p class="price"><span class="price-amount">$29</span> <span class="price-meta">USD · one-time · save $9 vs $38 · 14-day refund</span></p>
           <div class="hero-actions">
-            <a class="btn btn-primary btn-lg" href="https://payhip.com/b/VdLgp">Buy on Payhip — $29</a>
-            <a class="btn btn-outline btn-lg" href="#included">What's included</a>
+            <a class="btn btn-primary btn-lg" href="https://payhip.com/b/VdLgp">Buy the bundle on Payhip — $29</a>
+            <a class="btn btn-outline btn-lg" href="samples/a2-sample-purchase-order.pdf" target="_blank" rel="noopener">Preview sample output (PDF)</a>
           </div>
-          <p class="hero-note">Instant ZIP download after payment · Two single-file HTML apps · No account, server or subscription</p>
+          <p class="cta-micro">Checkout securely on Payhip · one-time payment · PayPal or credit/debit card</p>
+          <p class="hero-note">Instant download after payment · 2 ZIPs, 8 files · Works in Chrome, Edge, Firefox or Safari — no coding needed</p>
+          <ul class="assurance" aria-label="At a glance">
+            <li>No coding</li>
+            <li>No account</li>
+            <li>Works 100% offline</li>
+          </ul>
         </div>
         <figure class="hero-media">
           <div class="cover-frame">
@@ -471,6 +550,59 @@ td a:hover { text-decoration: underline; }
           <div class="spec"><dt>Currencies</dt><dd>31 + 12</dd></div>
           <div class="spec"><dt>Paper sizes</dt><dd>A4 &amp; US Letter</dd></div>
         </dl>
+      </div>
+    </section>
+
+    <section id="preview" class="section-subtle">
+      <div class="wrap">
+        <p class="section-label">What it looks like</p>
+        <h2>Real screens from the kit</h2>
+        <p class="lead">Every image is a capture of the actual HTML files with sample data. <a href="samples/a1-sample-quote.pdf" target="_blank" rel="noopener">Open a sample Quote PDF</a> or <a href="samples/a2-sample-purchase-order.pdf" target="_blank" rel="noopener">a sample Purchase Order PDF</a> for the real print output.</p>
+        <div class="shots-grid">
+          <figure class="shot">
+            <a href="assets/shots/a1-quote.png" target="_blank" rel="noopener" aria-label="Open the full-size screenshot: Kit 1 — Quote &amp; Invoice Pro">
+              <picture><source srcset="assets/shots/a1-quote.webp" type="image/webp" /><img src="assets/shots/a1-quote.png" alt="Screenshot of Kit 1 showing a quotation being edited with a live preview." width="1440" height="900" loading="lazy" decoding="async" /></picture>
+            </a>
+            <figcaption><strong>Kit 1 — Quote &amp; Invoice Pro</strong>Quote editor with live preview and your logo.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/shots/a1-invoice.png" target="_blank" rel="noopener" aria-label="Open the full-size screenshot: Kit 1 — Quote to invoice">
+              <picture><source srcset="assets/shots/a1-invoice.webp" type="image/webp" /><img src="assets/shots/a1-invoice.png" alt="Screenshot of Kit 1 showing an invoice converted from a quote." width="1440" height="900" loading="lazy" decoding="async" /></picture>
+            </a>
+            <figcaption><strong>Kit 1 — Quote to invoice</strong>One click converts the quote; balance due is calculated.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/shots/a2-editor.png" target="_blank" rel="noopener" aria-label="Open the full-size screenshot: Kit 2 — Contract, PO &amp; Delivery Statement">
+              <picture><source srcset="assets/shots/a2-editor.webp" type="image/webp" /><img src="assets/shots/a2-editor.png" alt="Screenshot of Kit 2 showing the Purchase Order builder and its live preview." width="1440" height="900" loading="lazy" decoding="async" /></picture>
+            </a>
+            <figcaption><strong>Kit 2 — Contract, PO &amp; Delivery Statement</strong>The builder with the live preview of a Purchase Order.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/shots/a2-print.png" target="_blank" rel="noopener" aria-label="Open the full-size screenshot: Kit 2 — printed Purchase Order">
+              <picture><source srcset="assets/shots/a2-print.webp" type="image/webp" /><img src="assets/shots/a2-print.png" alt="Screenshot of the printed Purchase Order page from Kit 2." width="1440" height="900" loading="lazy" decoding="async" /></picture>
+            </a>
+            <figcaption><strong>Kit 2 — printed Purchase Order</strong>The real A4 PDF output with totals and Tax/VAT.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="why">
+      <div class="wrap">
+        <p class="section-label">Why $19</p>
+        <h2>Why $19 instead of a free template?</h2>
+        <p class="lead">Buy the two B2B kits separately: $19 + $19 = $38. <strong>Bundle: $29 → save $9.</strong> Here is what the $29 buys compared with a free template.</p>
+        <table class="vs">
+          <thead><tr><th scope="col">A free template</th><th scope="col">This kit</th></tr></thead>
+          <tbody>
+            <tr><td class="free" data-label="A free template">Two separate kits at $19 each — $38</td><td class="ours" data-label="This kit">Both B2B kits for $29 — save $9, one checkout, two ZIPs</td></tr>
+            <tr><td class="free" data-label="A free template">A free template covers one document at most</td><td class="ours" data-label="This kit">Five documents — Quote, Invoice, Purchase Order, Delivery Statement and Service Agreement</td></tr>
+            <tr><td class="free" data-label="A free template">You retype the same client details in each document</td><td class="ours" data-label="This kit">Shared data within each kit — quote to invoice in Kit 1; client, supplier and items across all three documents in Kit 2</td></tr>
+            <tr><td class="free" data-label="A free template">Another app to open, sign in to or keep installed</td><td class="ours" data-label="This kit">Runs in the browser you already have — no install, no account, no server, no subscription</td></tr>
+          </tbody>
+        </table>
+        <p class="vs-close"><strong>$29 once. 14-day full refund. Yours to use for your own business.</strong></p>
+        <p class="vs-sample">Not sure yet? <a href="samples/a2-sample-purchase-order.pdf" target="_blank" rel="noopener">See a sample Purchase Order PDF</a> and <a href="samples/a1-sample-quote.pdf" target="_blank" rel="noopener">a sample Quote PDF</a>.</p>
       </div>
     </section>
 
@@ -492,26 +624,7 @@ td a:hover { text-decoration: underline; }
       </div>
     </section>
 
-    <section id="scope">
-      <div class="wrap">
-        <p class="section-label">Honest scope</p>
-        <h2>What it does not do</h2>
-        <p class="lead">So you can judge the fit before you buy.</p>
-        <ul class="not-list">
-          <li>No cloud sync or device-to-device sync, no online payments or payment links, no e-signature, no client portal and no accounting software integration.</li>
-          <li>Neither kit is accounting software, and neither issues Korean electronic tax invoices (e-tax invoices) or sends anything to a tax authority.</li>
-          <li>The Service Agreement, Purchase Order and Delivery Statement are standard template drafts for reference only — not legal or tax advice.</li>
-          <li>The HTML files may not be resold, redistributed or shared.</li>
-        </ul>
-        <div class="note-box">
-          <p><strong>Templates are drafts — not legal or tax advice.</strong> The Service Agreement, Purchase Order and Delivery Statement produced by Kit 2 are standard template drafts for reference only. The 10% VAT calculation is an example. Review by a qualified professional is recommended before signing.</p>
-          <p><strong>Each kit has its own licence.</strong> Kit 1 (Quote &amp; Invoice Pro) is licensed for use within your own business, on devices you control. Kit 2 (Contract, PO &amp; Delivery Statement) is a one-person-or-one-business, perpetual toolkit licence. In both kits the documents you create are yours to send to clients; the HTML files may not be resold, redistributed, shared or sublicensed.</p>
-          <p><strong>Your data stays on this device.</strong> Records are stored only in the local storage of the browser you use. Clearing browser data or using a private or incognito window loses saved records — keep a JSON backup from each kit.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="delivery" class="section-subtle">
+    <section id="delivery">
       <div class="wrap">
         <p class="section-label">Delivery, license &amp; refund</p>
         <h2>What you get after checkout</h2>
@@ -542,9 +655,28 @@ td a:hover { text-decoration: underline; }
           </div>
           <div class="info-card">
             <h3>Refund</h3>
-            <p>If the bundle is not right for you, reply to your purchase receipt within 14 days of delivery for a full refund.</p>
+            <p>If the bundle is not right for you, reply to your purchase receipt (or email hello.jwoncompany@gmail.com) within 14 days of delivery for a full refund.</p>
             <p>Checkout, payment and receipts are handled by Payhip in USD; local taxes may be added at checkout.</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="scope" class="section-subtle">
+      <div class="wrap">
+        <p class="section-label">Honest scope</p>
+        <h2>What it does not do</h2>
+        <p class="lead">So you can judge the fit before you buy.</p>
+        <ul class="not-list">
+          <li>No cloud sync or device-to-device sync, no online payments or payment links, no e-signature, no client portal and no accounting software integration.</li>
+          <li>Neither kit is accounting software, and neither issues Korean electronic tax invoices (e-tax invoices) or sends anything to a tax authority.</li>
+          <li>The Service Agreement, Purchase Order and Delivery Statement are standard template drafts for reference only — not legal or tax advice.</li>
+          <li>The HTML files may not be resold, redistributed or shared.</li>
+        </ul>
+        <div class="note-box">
+          <p><strong>Templates are drafts — not legal or tax advice.</strong> The Service Agreement, Purchase Order and Delivery Statement produced by Kit 2 are standard template drafts for reference only. The 10% VAT calculation is an example. Review by a qualified professional is recommended before signing.</p>
+          <p><strong>Each kit has its own licence.</strong> Kit 1 (Quote &amp; Invoice Pro) is licensed for use within your own business, on devices you control. Kit 2 (Contract, PO &amp; Delivery Statement) is a one-person-or-one-business, perpetual toolkit licence. In both kits the documents you create are yours to send to clients; the HTML files may not be resold, redistributed, shared or sublicensed.</p>
+          <p><strong>Your data stays on this device.</strong> Records are stored only in the local storage of the browser you use. Clearing browser data or using a private or incognito window loses saved records — keep a JSON backup from each kit.</p>
         </div>
       </div>
     </section>
@@ -558,6 +690,8 @@ td a:hover { text-decoration: underline; }
           <details><summary>How much do I save with the bundle?</summary><p>Each kit is $19 separately ($38 for both). The bundle is $29 one-time — $9 less than buying both kits on their own.</p></details>
           <details><summary>Can I use the kits on another computer?</summary><p>Records are stored only in the local storage of the browser you are using on that device. Use JSON Backup in each kit to save its records to one file, and JSON Restore on the other computer or browser. There is no account, cloud or sync.</p></details>
           <details><summary>Are the contract templates legal advice?</summary><p>No. The Service Agreement, Purchase Order and Delivery Statement are standard template drafts for reference only — not legal or tax advice. The 10% VAT calculation is an example. Review by a qualified professional is recommended before signing.</p></details>
+          <details><summary>Do I need to know HTML or coding?</summary><p>No. Unzip each file and double-click the HTML files to open them in Chrome, Edge, Firefox or Safari. You only type into forms — you never see or edit code.</p></details>
+          <details><summary>How is this different from a free Word or Excel template?</summary><p>Free templates are blank files you retype for each document. In this bundle, data is shared within each kit (quote to invoice in Kit 1; client, supplier and items across the Purchase Order, Delivery Statement and Service Agreement in Kit 2), documents are numbered automatically, tax is calculated, and local archives plus CSV and JSON backups keep the records. Sample PDFs are available before you buy.</p></details>
         </div>
       </div>
     </section>
@@ -618,10 +752,11 @@ td a:hover { text-decoration: underline; }
         <a href="index.html">All kits</a>
         <a href="https://payhip.com/jwoncompany">Payhip store</a>
         <a href="mailto:hello.jwoncompany@gmail.com">hello.jwoncompany@gmail.com</a>
+        <a href="legal.html">Legal</a>
       </nav>
     </div>
     <div class="wrap">
-      <p class="footer-note">Checkout and receipts are handled by Payhip. Prices are in USD; local taxes may be added at checkout.</p>
+      <p class="footer-note">Checkout and receipts are handled by Payhip. Prices are in USD; local taxes may be added at checkout. <a href="legal.html">Terms, privacy and refunds</a>.</p>
     </div>
   </footer>
 </body>

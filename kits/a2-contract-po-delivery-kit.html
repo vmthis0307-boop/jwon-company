@@ -41,7 +41,10 @@
       "sku": "A-2",
       "description": "Offline single-file HTML kit for Purchase Orders, Delivery Statements and Service Agreements: three tabs in one file, three payment terms, revision rounds, three IP ownership options, a confidentiality toggle, three Tax/VAT modes, 12 currencies, 500-record catalogs, CSV export, JSON backup and A4 or US Letter PDF. Templates are drafts, not legal or tax advice.",
       "image": [
-        "https://vmthis0307-boop.github.io/jwon-company/kits/assets/cover-a2-contract-po.png"
+        "https://vmthis0307-boop.github.io/jwon-company/kits/assets/cover-a2-contract-po.png",
+        "https://vmthis0307-boop.github.io/jwon-company/kits/assets/shots/a2-editor.png",
+        "https://vmthis0307-boop.github.io/jwon-company/kits/assets/shots/a2-contract.png",
+        "https://vmthis0307-boop.github.io/jwon-company/kits/assets/shots/a2-print.png"
       ],
       "brand": {
         "@type": "Brand",
@@ -115,6 +118,22 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The document archive, client catalog and item catalog each hold up to 500 records. At the limit a warning badge and banner appear and saving or adding a new record is blocked; existing records are never deleted automatically, and you can still edit existing documents and update existing clients or items. There are 12 currencies (USD, EUR, GBP, CAD, AUD, SGD, HKD, CHF, JPY, KRW, CNY, THB; JPY and KRW without decimals) with no exchange-rate conversion. Print or save as PDF on A4 (default) or US Letter."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to know HTML or coding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Unzip the file and double-click the HTML file to open it in Chrome, Edge, Firefox or Safari. You only type into a form — you never see or edit code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is this different from a free Word or Excel template?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A free template is a blank file you retype for every client. This kit keeps the client, supplier and item details you entered across all three documents, numbers documents automatically (PO-YYYYMMDD-001), calculates Tax/VAT in 12 currencies, and keeps up to 500 documents, clients and items in a local archive with CSV export and JSON backup. You can open the sample Purchase Order PDF before buying."
           }
         }
       ]
@@ -393,6 +412,56 @@ td a:hover { text-decoration: underline; }
 .footer-links a:hover { color: var(--ink); text-decoration: underline; }
 .footer-note { margin: 16px 0 0; font-size: 12.5px; line-height: 1.6; max-width: 880px; }
 
+
+/* ---------- v2: hero bullets, gallery, comparison, legal ---------- */
+.hero-bullets { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 8px; max-width: 620px; }
+.hero-bullets li { position: relative; padding-left: 24px; font-size: 15px; line-height: 1.5; color: var(--ink); }
+.hero-bullets li::before { content: ""; position: absolute; left: 4px; top: 0.5em; width: 9px; height: 5px; border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(-45deg); }
+.cta-micro { margin: 10px 0 0; font-size: 13px; color: var(--ink-secondary); }
+.assurance { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 12px 0 0; padding: 0; list-style: none; font-size: 13px; font-weight: 600; color: var(--ink-secondary); }
+.assurance li { display: inline-flex; align-items: center; gap: 6px; }
+.assurance li + li::before { content: "\00b7"; color: #94a3b8; margin-right: 8px; font-weight: 400; }
+.shots-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.shots-grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.shot { margin: 0; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: #ffffff; display: flex; flex-direction: column; }
+.shot > a { display: block; background: var(--navy); }
+.shot img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+.shot figcaption { padding: 12px 16px 14px; font-size: 13.5px; line-height: 1.5; color: var(--ink-secondary); }
+.shot figcaption strong { display: block; font-size: 14px; color: var(--ink); margin-bottom: 2px; }
+.vs { width: 100%; border-collapse: collapse; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: #ffffff; }
+.vs th, .vs td { text-align: left; vertical-align: top; font-size: 14px; border-bottom: 1px solid var(--border); padding: 12px 16px; }
+.vs th { background: var(--bg-subtle); font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-muted); }
+.vs td.free { color: var(--ink-muted); width: 46%; }
+.vs td.ours { color: var(--ink); font-weight: 500; }
+.vs tbody tr:last-child td { border-bottom: 0; }
+.vs-close { margin: 18px 0 0; font-size: 15.5px; color: var(--ink); }
+.vs-sample { margin: 8px 0 0; font-size: 14px; color: var(--ink-secondary); }
+.upsell { margin: 24px 0 0; padding: 20px 24px; border: 1px solid var(--border-strong); border-radius: var(--radius); background: #ffffff; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; }
+.upsell p { margin: 0; font-size: 14.5px; color: var(--ink-secondary); max-width: 640px; }
+.upsell strong { color: var(--ink); }
+.table-scroll.compare { border: 0; overflow: visible; border-radius: 0; }
+@media (max-width: 900px) { .shots-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) {
+  .hero-bullets li { font-size: 14.5px; }
+  .shots-grid, .shots-grid.two { grid-template-columns: 1fr; }
+  .vs thead { display: none; }
+  .vs, .vs tbody, .vs tr, .vs td { display: block; width: 100%; }
+  .vs { border: 0; background: transparent; }
+  .vs tr { border: 1px solid var(--border); border-radius: 8px; margin-bottom: 10px; overflow: hidden; background: #ffffff; }
+  .vs td { border-bottom: 0; padding: 10px 14px; font-size: 13.5px; }
+  .vs td::before { content: attr(data-label); display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 2px; }
+  .vs td.free { width: 100%; background: var(--bg-subtle); color: var(--ink-secondary); }
+  .table-scroll.compare table { min-width: 0; border: 0; border-radius: 0; background: transparent; }
+  .compare thead { display: none; }
+  .compare table, .compare tbody, .compare tr, .compare td { display: block; width: 100%; }
+  .compare tbody tr { border: 1px solid var(--border); border-radius: var(--radius); background: #ffffff; margin-bottom: 12px; overflow: hidden; }
+  .compare td { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 9px 14px; font-size: 13.5px; border-bottom: 1px solid var(--border); text-align: right; }
+  .compare td::before { content: attr(data-label); flex: 0 0 auto; font-size: 11.5px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-muted); text-align: left; }
+  .compare td:first-child { display: block; text-align: left; background: var(--bg-subtle); }
+  .compare td:first-child::before { display: none; }
+  .compare td:last-child { border-bottom: 0; font-weight: 800; font-size: 15px; }
+}
+
 /* Responsive */
 @media (max-width: 900px) {
   .hero-grid { grid-template-columns: 1fr; gap: 32px; }
@@ -442,18 +511,29 @@ td a:hover { text-decoration: underline; }
       </ol>
     </nav>
 
-    <section class="hero">
+        <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <p class="eyebrow">Offline B2B HTML Kit · A-2</p>
+          <p class="eyebrow">Offline B2B HTML Kit · A-2 · For freelancers &amp; small B2B firms</p>
           <h1>Contract, PO &amp; Delivery Statement HTML Kit</h1>
-          <p class="hero-lead">One offline HTML file for purchase orders, delivery statements and service agreements — 12 currencies, three Tax/VAT modes, A4 or US Letter PDF, client and item catalogs, CSV and JSON backup. No account, no server, no subscription.</p>
-          <p class="price"><span class="price-amount">$19</span> <span class="price-meta">USD · one-time · no subscription</span></p>
+          <p class="hero-lead">Write a client-ready Purchase Order, Delivery Statement and Service Agreement from one offline HTML file — with your logo, in 12 currencies and with Tax/VAT calculated for you. No coding, no account, no subscription.</p>
+          <ul class="hero-bullets">
+            <li>Three documents, one tab switch — enter the client, items and terms once</li>
+            <li>Print or save as A4 / US Letter PDF with your logo and document numbers (PO-YYYYMMDD-001)</li>
+            <li>Saved documents, clients and items stay on your computer — up to 500 each</li>
+          </ul>
+          <p class="price"><span class="price-amount">$19</span> <span class="price-meta">USD · one-time · 14-day refund</span></p>
           <div class="hero-actions">
             <a class="btn btn-primary btn-lg" href="https://payhip.com/b/FJQXY">Buy on Payhip — $19</a>
-            <a class="btn btn-outline btn-lg" href="#included">What's included</a>
+            <a class="btn btn-outline btn-lg" href="samples/a2-sample-purchase-order.pdf" target="_blank" rel="noopener">Preview a sample Purchase Order (PDF)</a>
           </div>
-          <p class="hero-note">Instant ZIP download after payment · Single HTML file · No account, server or subscription</p>
+          <p class="cta-micro">Checkout securely on Payhip · one-time payment · PayPal or credit/debit card</p>
+          <p class="hero-note">Instant ZIP download after payment · Single HTML file · Works in Chrome, Edge, Firefox or Safari — no coding needed</p>
+          <ul class="assurance" aria-label="At a glance">
+            <li>No coding</li>
+            <li>No account</li>
+            <li>Works 100% offline</li>
+          </ul>
         </div>
         <figure class="hero-media">
           <div class="cover-frame">
@@ -474,6 +554,60 @@ td a:hover { text-decoration: underline; }
       </div>
     </section>
 
+    <section id="preview" class="section-subtle">
+      <div class="wrap">
+        <p class="section-label">What it looks like</p>
+        <h2>Real screens from the kit</h2>
+        <p class="lead">Every image is a capture of the actual HTML file with sample data. <a href="samples/a2-sample-purchase-order.pdf" target="_blank" rel="noopener">Open the sample Purchase Order PDF</a> or <a href="samples/a2-sample-service-agreement.pdf" target="_blank" rel="noopener">the Service Agreement PDF</a> for the real print output.</p>
+        <div class="shots-grid">
+          <figure class="shot">
+            <a href="assets/shots/a2-editor.png" target="_blank" rel="noopener" aria-label="Open the full-size screenshot: The builder">
+              <picture><source srcset="assets/shots/a2-editor.webp" type="image/webp" /><img src="assets/shots/a2-editor.png" alt="Screenshot of the Contract, PO and Delivery Statement builder showing a filled Purchase Order form beside its live print preview." width="1440" height="900" loading="lazy" decoding="async" /></picture>
+            </a>
+            <figcaption><strong>The builder</strong>Purchase Order tab — form on the left, live print preview on the right.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/shots/a2-print.png" target="_blank" rel="noopener" aria-label="Open the full-size screenshot: The printed Purchase Order">
+              <picture><source srcset="assets/shots/a2-print.webp" type="image/webp" /><img src="assets/shots/a2-print.png" alt="Screenshot of the printed Purchase Order page with client and supplier blocks, item table and a $4,334.00 total." width="1440" height="900" loading="lazy" decoding="async" /></picture>
+            </a>
+            <figcaption><strong>The printed Purchase Order</strong>The real PDF output, A4 — totals, Tax/VAT line and signature boxes.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/shots/a2-contract.png" target="_blank" rel="noopener" aria-label="Open the full-size screenshot: The Service Agreement">
+              <picture><source srcset="assets/shots/a2-contract.webp" type="image/webp" /><img src="assets/shots/a2-contract.png" alt="Screenshot of the Service Agreement tab with the agreement terms and live preview." width="1440" height="900" loading="lazy" decoding="async" /></picture>
+            </a>
+            <figcaption><strong>The Service Agreement</strong>Same client, supplier and items — one tab switch, no retyping.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/shots/a2-archive.png" target="_blank" rel="noopener" aria-label="Open the full-size screenshot: Saved documents">
+              <picture><source srcset="assets/shots/a2-archive.webp" type="image/webp" /><img src="assets/shots/a2-archive.png" alt="Screenshot of the Saved documents archive listing a Delivery Statement, a Purchase Order and a Service Agreement." width="1440" height="900" loading="lazy" decoding="async" /></picture>
+            </a>
+            <figcaption><strong>Saved documents</strong>Status, totals and search in the local document archive — up to 500 records.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="why">
+      <div class="wrap">
+        <p class="section-label">Why $19</p>
+        <h2>Why $19 instead of a free template?</h2>
+        <p class="lead">A free Word, Excel or Google Docs template saves $19 once — and costs you every time you use it.</p>
+        <table class="vs">
+          <thead><tr><th scope="col">A free template</th><th scope="col">This kit</th></tr></thead>
+          <tbody>
+            <tr><td class="free" data-label="A free template">A blank page you retype or copy-paste for every client</td><td class="ours" data-label="This kit">Enter client, supplier, items and terms once; all three documents share the data</td></tr>
+            <tr><td class="free" data-label="A free template">You number and track documents by hand</td><td class="ours" data-label="This kit">Automatic document numbers, Draft → Sent → Confirmed → Done status, searchable archive of up to 500 documents</td></tr>
+            <tr><td class="free" data-label="A free template">You calculate tax and currency decimals yourself</td><td class="ours" data-label="This kit">10% VAT excluded / included / exempt, 12 currencies, JPY and KRW without decimals</td></tr>
+            <tr><td class="free" data-label="A free template">A folder of files that lives on one computer</td><td class="ours" data-label="This kit">Client and item catalogs (500 each), CSV export, one-file JSON backup</td></tr>
+            <tr><td class="free" data-label="A free template">Another app to open, sign in to or keep installed</td><td class="ours" data-label="This kit">Runs in the browser you already have — no install, no account, no server, no subscription</td></tr>
+          </tbody>
+        </table>
+        <p class="vs-close"><strong>$19 once. 14-day full refund. Yours to use for your own business.</strong></p>
+        <p class="vs-sample">Not sure yet? <a href="samples/a2-sample-purchase-order.pdf" target="_blank" rel="noopener">Open a real sample Purchase Order PDF</a> — this is the actual print output of the kit.</p>
+      </div>
+    </section>
+
     <section id="included" class="section-subtle">
       <div class="wrap">
         <p class="section-label">What's included</p>
@@ -491,29 +625,14 @@ td a:hover { text-decoration: underline; }
           <li class="feature"><h3>Offline by design</h3><p>No account, no sign-in, no telemetry, no CDN and zero external network requests. Works with the internet disconnected.</p></li>
           <li class="feature"><h3>Works in current browsers</h3><p>Chrome, Edge, Firefox or Safari. No installation or internet connection is required.</p></li>
         </ul>
-      </div>
-    </section>
-
-    <section id="scope">
-      <div class="wrap">
-        <p class="section-label">Honest scope</p>
-        <h2>What it does not do</h2>
-        <p class="lead">So you can judge the fit before you buy.</p>
-        <ul class="not-list">
-          <li>No cloud sync or device-to-device sync, no online payments or payment links, no e-signature, no client portal and no accounting software integration.</li>
-          <li>It is a document tool, not accounting software. It does not issue Korean electronic tax invoices (e-tax invoices) or send anything to a tax authority.</li>
-          <li>The documents are standard template drafts for reference only — not legal or tax advice.</li>
-          <li>The HTML file itself may not be resold, redistributed or shared.</li>
-        </ul>
-        <div class="note-box">
-          <p><strong>Standard template draft — not legal or tax advice.</strong> The Service Agreement, Purchase Order and Delivery Statement are general example templates. The validity and interpretation of an actual contract depend on the parties and their terms. Review by a qualified professional (for example an attorney) is recommended before signing.</p>
-          <p><strong>The 10% VAT calculation is an example.</strong> Check invoicing, reporting and deduction rules for your own jurisdiction with a tax professional. Article 8 (Dispute Resolution and Governing Law) defaults to the courts and laws of the jurisdiction in which the Supplier is located; change it in writing if the parties agree otherwise.</p>
-          <p><strong>Your data stays on this device.</strong> Documents, clients, items, logo and settings are stored only in the local storage of the browser you are using on this device. There is no account, cloud or sync. Clearing browser data or using a private or incognito window loses saved records — use JSON Backup.</p>
+        <div class="upsell">
+          <p><strong>Need the quote and invoice side too?</strong> Get this kit together with the Quote &amp; Invoice Pro Kit as the B2B Document Kit Bundle — <strong>$29 once, save $9</strong>.</p>
+          <a class="btn btn-outline btn-sm" href="bundle-b2b-document-kit.html">See the $29 bundle</a>
         </div>
       </div>
     </section>
 
-    <section id="delivery" class="section-subtle">
+    <section id="delivery">
       <div class="wrap">
         <p class="section-label">Delivery, license &amp; refund</p>
         <h2>What you get after checkout</h2>
@@ -536,9 +655,28 @@ td a:hover { text-decoration: underline; }
           </div>
           <div class="info-card">
             <h3>Refund</h3>
-            <p>If the kit is not right for you, reply to your purchase receipt within 14 days of delivery for a full refund.</p>
+            <p>If the kit is not right for you, reply to your purchase receipt (or email hello.jwoncompany@gmail.com) within 14 days of delivery for a full refund.</p>
             <p>Checkout, payment and receipts are handled by Payhip in USD; local taxes may be added at checkout.</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="scope" class="section-subtle">
+      <div class="wrap">
+        <p class="section-label">Honest scope</p>
+        <h2>What it does not do</h2>
+        <p class="lead">So you can judge the fit before you buy.</p>
+        <ul class="not-list">
+          <li>No cloud sync or device-to-device sync, no online payments or payment links, no e-signature, no client portal and no accounting software integration.</li>
+          <li>It is a document tool, not accounting software. It does not issue Korean electronic tax invoices (e-tax invoices) or send anything to a tax authority.</li>
+          <li>The documents are standard template drafts for reference only — not legal or tax advice.</li>
+          <li>The HTML file itself may not be resold, redistributed or shared.</li>
+        </ul>
+        <div class="note-box">
+          <p><strong>Standard template draft — not legal or tax advice.</strong> The Service Agreement, Purchase Order and Delivery Statement are general example templates. The validity and interpretation of an actual contract depend on the parties and their terms. Review by a qualified professional (for example an attorney) is recommended before signing.</p>
+          <p><strong>The 10% VAT calculation is an example.</strong> Check invoicing, reporting and deduction rules for your own jurisdiction with a tax professional. Article 8 (Dispute Resolution and Governing Law) defaults to the courts and laws of the jurisdiction in which the Supplier is located; change it in writing if the parties agree otherwise.</p>
+          <p><strong>Your data stays on this device.</strong> Documents, clients, items, logo and settings are stored only in the local storage of the browser you are using on this device. There is no account, cloud or sync. Clearing browser data or using a private or incognito window loses saved records — use JSON Backup.</p>
         </div>
       </div>
     </section>
@@ -552,6 +690,8 @@ td a:hover { text-decoration: underline; }
           <details><summary>Is the Service Agreement ready to sign as it is? Is this legal or tax advice?</summary><p>No. The Service Agreement, Purchase Order and Delivery Statement are standard template drafts for reference only — not legal or tax advice. The clauses are general example wording, and the validity and interpretation of an actual contract depend on the parties and their terms. Review by a qualified professional (for example an attorney) is recommended before signing. The 10% VAT calculation is an example; confirm your own jurisdiction&#x27;s rules with a tax professional.</p></details>
           <details><summary>Where are my documents stored? Can I use them on another computer?</summary><p>Documents, clients, items, logo and settings are stored only in the local storage of the browser you are using on this device. There is no account, cloud or sync. Clearing browser data or using a private or incognito window loses saved records. Use JSON Backup to save everything to one file and JSON Restore on the other computer or browser.</p></details>
           <details><summary>Are there any limits? How do currencies and paper sizes work?</summary><p>The document archive, client catalog and item catalog each hold up to 500 records. At the limit a warning badge and banner appear and saving or adding a new record is blocked; existing records are never deleted automatically, and you can still edit existing documents and update existing clients or items. There are 12 currencies (USD, EUR, GBP, CAD, AUD, SGD, HKD, CHF, JPY, KRW, CNY, THB; JPY and KRW without decimals) with no exchange-rate conversion. Print or save as PDF on A4 (default) or US Letter.</p></details>
+          <details><summary>Do I need to know HTML or coding?</summary><p>No. Unzip the file and double-click the HTML file to open it in Chrome, Edge, Firefox or Safari. You only type into a form — you never see or edit code.</p></details>
+          <details><summary>How is this different from a free Word or Excel template?</summary><p>A free template is a blank file you retype for every client. This kit keeps the client, supplier and item details you entered across all three documents, numbers documents automatically (PO-YYYYMMDD-001), calculates Tax/VAT in 12 currencies, and keeps up to 500 documents, clients and items in a local archive with CSV export and JSON backup. You can open the sample Purchase Order PDF before buying.</p></details>
         </div>
       </div>
     </section>
@@ -572,7 +712,7 @@ td a:hover { text-decoration: underline; }
             <picture><source srcset="assets/cover-bundle-a1-a2.webp" type="image/webp" /><img src="assets/cover-bundle-a1-a2.png" alt="Cover of the Offline B2B Document Kit Bundle showing Quote &amp; Invoice Pro Kit, Contract, PO &amp; Delivery Kit, and Local Archive &amp; JSON Backup." width="1280" height="720" decoding="async" loading="lazy" /></picture>
             <span class="related-body">
               <span class="related-title">Offline B2B Document Kit Bundle</span>
-              <span class="related-price">$29 USD · one-time</span>
+              <span class="related-price">$29 USD · one-time · save $9 vs $38</span>
             </span>
           </a>
           <a class="related" href="c2-freelancer-tax-ledger.html">
@@ -612,10 +752,11 @@ td a:hover { text-decoration: underline; }
         <a href="index.html">All kits</a>
         <a href="https://payhip.com/jwoncompany">Payhip store</a>
         <a href="mailto:hello.jwoncompany@gmail.com">hello.jwoncompany@gmail.com</a>
+        <a href="legal.html">Legal</a>
       </nav>
     </div>
     <div class="wrap">
-      <p class="footer-note">Checkout and receipts are handled by Payhip. Prices are in USD; local taxes may be added at checkout.</p>
+      <p class="footer-note">Checkout and receipts are handled by Payhip. Prices are in USD; local taxes may be added at checkout. <a href="legal.html">Terms, privacy and refunds</a>.</p>
     </div>
   </footer>
 </body>

@@ -371,6 +371,59 @@ td a:hover { text-decoration: underline; }
 .footer-links a:hover { color: var(--ink); text-decoration: underline; }
 .footer-note { margin: 16px 0 0; font-size: 12.5px; line-height: 1.6; max-width: 880px; }
 
+
+/* ---------- v2: hero bullets, gallery, comparison, legal ---------- */
+.hero-bullets { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 8px; max-width: 620px; }
+.hero-bullets li { position: relative; padding-left: 24px; font-size: 15px; line-height: 1.5; color: var(--ink); }
+.hero-bullets li::before { content: ""; position: absolute; left: 4px; top: 0.5em; width: 9px; height: 5px; border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(-45deg); }
+.cta-micro { margin: 10px 0 0; font-size: 13px; color: var(--ink-secondary); }
+.assurance { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 12px 0 0; padding: 0; list-style: none; font-size: 13px; font-weight: 600; color: var(--ink-secondary); }
+.assurance li { display: inline-flex; align-items: center; gap: 6px; }
+.assurance li + li::before { content: "\00b7"; color: #94a3b8; margin-right: 8px; font-weight: 400; }
+.shots-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.shots-grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.shot { margin: 0; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: #ffffff; display: flex; flex-direction: column; }
+.shot > a { display: block; background: var(--navy); }
+.shot img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+.shot figcaption { padding: 12px 16px 14px; font-size: 13.5px; line-height: 1.5; color: var(--ink-secondary); }
+.shot figcaption strong { display: block; font-size: 14px; color: var(--ink); margin-bottom: 2px; }
+.vs { width: 100%; border-collapse: collapse; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: #ffffff; }
+.vs th, .vs td { text-align: left; vertical-align: top; font-size: 14px; border-bottom: 1px solid var(--border); padding: 12px 16px; }
+.vs th { background: var(--bg-subtle); font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-muted); }
+.vs td.free { color: var(--ink-muted); width: 46%; }
+.vs td.ours { color: var(--ink); font-weight: 500; }
+.vs tbody tr:last-child td { border-bottom: 0; }
+.vs-close { margin: 18px 0 0; font-size: 15.5px; color: var(--ink); }
+.vs-sample { margin: 8px 0 0; font-size: 14px; color: var(--ink-secondary); }
+.upsell { margin: 24px 0 0; padding: 20px 24px; border: 1px solid var(--border-strong); border-radius: var(--radius); background: #ffffff; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; }
+.upsell p { margin: 0; font-size: 14.5px; color: var(--ink-secondary); max-width: 640px; }
+.upsell strong { color: var(--ink); }
+.table-scroll.compare { border: 0; overflow: visible; border-radius: 0; }
+@media (max-width: 900px) { .shots-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) {
+  .hero-bullets li { font-size: 14.5px; }
+  .shots-grid, .shots-grid.two { grid-template-columns: 1fr; }
+  .vs thead { display: none; }
+  .vs, .vs tbody, .vs tr, .vs td { display: block; width: 100%; }
+  .vs { border: 0; background: transparent; }
+  .vs tr { border: 1px solid var(--border); border-radius: 8px; margin-bottom: 10px; overflow: hidden; background: #ffffff; }
+  .vs td { border-bottom: 0; padding: 10px 14px; font-size: 13.5px; }
+  .vs td::before { content: attr(data-label); display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 2px; }
+  .vs td.free { width: 100%; background: var(--bg-subtle); color: var(--ink-secondary); }
+  .table-scroll.compare table { min-width: 0; border: 0; border-radius: 0; background: transparent; }
+  .compare thead { display: none; }
+  .compare table, .compare tbody, .compare tr, .compare td { display: block; width: 100%; }
+  .compare tbody tr { border: 1px solid var(--border); border-radius: var(--radius); background: #ffffff; margin-bottom: 12px; overflow: hidden; }
+  .compare td { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 9px 14px; font-size: 13.5px; border-bottom: 1px solid var(--border); text-align: right; }
+  .compare td::before { content: attr(data-label); flex: 0 0 auto; font-size: 11.5px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-muted); text-align: left; }
+  .compare td:first-child { display: block; text-align: left; background: var(--bg-subtle); }
+  .compare td:first-child::before { display: none; }
+  .compare td:last-child { border-bottom: 0; font-weight: 800; font-size: 15px; }
+}
+
+.shot figcaption a { color: var(--ink); text-decoration: none; }
+.shot figcaption a:hover { text-decoration: underline; }
+
 /* Responsive */
 @media (max-width: 900px) {
   .hero-grid { grid-template-columns: 1fr; gap: 32px; }
@@ -418,11 +471,16 @@ td a:hover { text-decoration: underline; }
         <div>
           <p class="eyebrow">JWON Company · Offline HTML Kits</p>
           <h1>Offline HTML kits that do one business job cleanly.</h1>
-          <p class="hero-lead">Five single-file HTML tools for quotes, invoices, contracts, sponsorship quotes and freelancer tax ledgers. Save the file, open it in your browser and work with no account, no server and no subscription.</p>
+          <p class="hero-lead">Five single-file HTML tools for quotes, invoices, contracts, sponsorship quotes and freelancer tax ledgers. Open the file in your browser — no coding, no account, no server and no subscription. Every kit shows what the output looks like and why it costs $19 once before you buy.</p>
           <div class="hero-actions">
             <a class="btn btn-primary btn-lg" href="#kits">Browse the kits</a>
             <a class="btn btn-outline btn-lg" href="https://payhip.com/jwoncompany">Visit the Payhip store</a>
           </div>
+          <ul class="assurance" aria-label="At a glance">
+            <li>No coding</li>
+            <li>No account</li>
+            <li>Works 100% offline</li>
+          </ul>
         </div>
         <figure class="hero-media">
           <div class="cover-frame">
@@ -544,25 +602,78 @@ td a:hover { text-decoration: underline; }
       </div>
     </section>
 
+    <section id="preview">
+      <div class="wrap">
+        <p class="section-label">What the kits look like</p>
+        <h2>Real screens from the kits</h2>
+        <p class="lead">Every image is a capture of the actual HTML file with sample data — not a mock-up. Open a kit page for more screens and a sample PDF.</p>
+        <div class="shots-grid two">
+          <figure class="shot">
+            <a href="a1-quote-invoice-kit.html" aria-label="View Offline B2B Quote &amp; Invoice Pro Kit">
+              <picture><source srcset="assets/shots/a1-quote.webp" type="image/webp" /><img src="assets/shots/a1-quote.png" alt="Screenshot of the Quote &amp; Invoice Pro Kit showing a quotation being edited beside its live preview." width="1440" height="900" loading="lazy" decoding="async" /></picture>
+            </a>
+            <figcaption><strong><a href="a1-quote-invoice-kit.html">Quote &amp; Invoice Pro Kit — $19</a></strong>Quote editor with live preview, your logo and three layouts. Quote becomes an invoice in one click.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="a2-contract-po-delivery-kit.html" aria-label="View Contract, PO &amp; Delivery Statement HTML Kit">
+              <picture><source srcset="assets/shots/a2-editor.webp" type="image/webp" /><img src="assets/shots/a2-editor.png" alt="Screenshot of the Contract, PO &amp; Delivery Statement Kit showing a Purchase Order form beside its live preview." width="1440" height="900" loading="lazy" decoding="async" /></picture>
+            </a>
+            <figcaption><strong><a href="a2-contract-po-delivery-kit.html">Contract, PO &amp; Delivery Statement Kit — $19</a></strong>Purchase Order, Delivery Statement and Service Agreement from one form, with Tax/VAT and 12 currencies.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="c1-creator-sponsorship-kit.html" aria-label="View Creator Sponsorship Rate &amp; Quote HTML Kit">
+              <picture><source srcset="assets/shots/c1-calculator.webp" type="image/webp" /><img src="assets/shots/c1-calculator.png" alt="Screenshot of the Creator Sponsorship Rate &amp; Quote Kit showing the rate calculator and a recommended quote." width="1440" height="900" loading="lazy" decoding="async" /></picture>
+            </a>
+            <figcaption><strong><a href="c1-creator-sponsorship-kit.html">Creator Sponsorship Rate &amp; Quote Kit — $19</a></strong>Rate calculator and a brand-ready quote — 6 channels, 5 option add-ons, 5 currencies.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="c2-freelancer-tax-ledger.html" aria-label="View Freelancer Tax Reserve &amp; Income Ledger HTML Kit">
+              <picture><source srcset="assets/shots/c2-calculator.webp" type="image/webp" /><img src="assets/shots/c2-calculator.png" alt="Screenshot of the Freelancer Tax Reserve &amp; Income Ledger Kit showing the tax reserve calculator result." width="1440" height="900" loading="lazy" decoding="async" /></picture>
+            </a>
+            <figcaption><strong><a href="c2-freelancer-tax-ledger.html">Freelancer Tax Reserve &amp; Income Ledger — $19</a></strong>Tax reserve calculator and income ledger with your own 0–60% rate, monthly and yearly totals.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <section id="compare">
       <div class="wrap">
         <p class="section-label">Compare</p>
         <h2>Which kit is which</h2>
-        <div class="table-scroll" tabindex="0" role="region" aria-label="Comparison of the five kits">
+        <div class="table-scroll compare" tabindex="0" role="region" aria-label="Comparison of the five kits">
           <table>
             <thead>
               <tr><th scope="col">Kit</th><th scope="col">Built for</th><th scope="col">Currencies</th><th scope="col">Saved records</th><th scope="col">Price (USD)</th></tr>
             </thead>
             <tbody>
-              <tr><td><a href="a1-quote-invoice-kit.html">Offline B2B Quote &amp; Invoice Pro Kit</a></td><td>Freelancers and small B2B teams</td><td>31</td><td>200 documents · 500 items · 500 clients</td><td>$19</td></tr>
-              <tr><td><a href="a2-contract-po-delivery-kit.html">Contract, PO &amp; Delivery Statement HTML Kit</a></td><td>Service agreements, purchase and delivery paperwork</td><td>12</td><td>500 documents · 500 clients · 500 items</td><td>$19</td></tr>
-              <tr><td><a href="bundle-b2b-document-kit.html">Offline B2B Document Kit Bundle</a></td><td>Both B2B kits in one purchase</td><td>31 + 12</td><td>Each kit keeps its own limits</td><td>$29</td></tr>
-              <tr><td><a href="c1-creator-sponsorship-kit.html">Creator Sponsorship Rate &amp; Quote HTML Kit</a></td><td>Creators and the people who manage brand deals</td><td>5</td><td>500 quotes</td><td>$19</td></tr>
-              <tr><td><a href="c2-freelancer-tax-ledger.html">Freelancer Tax Reserve &amp; Income Ledger HTML Kit</a></td><td>Freelancers and self-employed professionals</td><td>5</td><td>500 ledger entries</td><td>$19</td></tr>
+              <tr><td><a href="a1-quote-invoice-kit.html">Offline B2B Quote &amp; Invoice Pro Kit</a></td><td data-label="Built for">Freelancers and small B2B teams</td><td data-label="Currencies">31</td><td data-label="Saved records">200 documents · 500 items · 500 clients</td><td data-label="Price (USD)">$19</td></tr>
+              <tr><td><a href="a2-contract-po-delivery-kit.html">Contract, PO &amp; Delivery Statement HTML Kit</a></td><td data-label="Built for">Service agreements, purchase and delivery paperwork</td><td data-label="Currencies">12</td><td data-label="Saved records">500 documents · 500 clients · 500 items</td><td data-label="Price (USD)">$19</td></tr>
+              <tr><td><a href="bundle-b2b-document-kit.html">Offline B2B Document Kit Bundle</a></td><td data-label="Built for">Both B2B kits in one purchase</td><td data-label="Currencies">31 + 12</td><td data-label="Saved records">Each kit keeps its own limits</td><td data-label="Price (USD)">$29</td></tr>
+              <tr><td><a href="c1-creator-sponsorship-kit.html">Creator Sponsorship Rate &amp; Quote HTML Kit</a></td><td data-label="Built for">Creators and the people who manage brand deals</td><td data-label="Currencies">5</td><td data-label="Saved records">500 quotes</td><td data-label="Price (USD)">$19</td></tr>
+              <tr><td><a href="c2-freelancer-tax-ledger.html">Freelancer Tax Reserve &amp; Income Ledger HTML Kit</a></td><td data-label="Built for">Freelancers and self-employed professionals</td><td data-label="Currencies">5</td><td data-label="Saved records">500 ledger entries</td><td data-label="Price (USD)">$19</td></tr>
             </tbody>
           </table>
         </div>
         <p class="table-note">Prices are USD, one-time. Records are saved in your browser's local storage on your device; limits are shown on each kit page. The bundle price is $29 — $9 less than buying the two B2B kits separately at $19 each.</p>
+      </div>
+    </section>
+
+    <section id="why" class="section-subtle">
+      <div class="wrap">
+        <p class="section-label">Why $19</p>
+        <h2>Why $19 instead of a free template?</h2>
+        <p class="lead">A free Word, Excel or Google Docs template saves $19 once — and costs you every time you use it.</p>
+        <table class="vs">
+          <thead><tr><th scope="col">A free template</th><th scope="col">These kits</th></tr></thead>
+          <tbody>
+            <tr><td class="free" data-label="A free template">A blank page you retype or copy-paste for every client</td><td class="ours" data-label="These kits">Enter the client and items once; documents in a kit share the data</td></tr>
+            <tr><td class="free" data-label="A free template">You number, total and track documents by hand</td><td class="ours" data-label="These kits">Automatic document numbers, tax and currency totals, status and a searchable local archive</td></tr>
+            <tr><td class="free" data-label="A free template">You buy or subscribe to an app to edit it</td><td class="ours" data-label="These kits">Runs in the browser you already have — no install, no account, no server, no subscription, works offline</td></tr>
+            <tr><td class="free" data-label="A free template">You open it, edit it, and hope the layout survives</td><td class="ours" data-label="These kits">A fixed print layout on A4 or US Letter with your logo, and sample PDFs to check before you buy</td></tr>
+          </tbody>
+        </table>
+        <p class="vs-close"><strong>$19 once per kit ($29 for both B2B kits). 14-day full refund. Yours to use for your own business.</strong></p>
+        <p class="vs-sample">Not sure yet? Open a real sample: <a href="samples/a2-sample-purchase-order.pdf" target="_blank" rel="noopener">Purchase Order PDF</a> · <a href="samples/a1-sample-quote.pdf" target="_blank" rel="noopener">Quote PDF</a> · <a href="samples/c1-sample-sponsorship-quote.pdf" target="_blank" rel="noopener">Sponsorship Quote PDF</a> · <a href="samples/c2-sample-tax-ledger.pdf" target="_blank" rel="noopener">Tax Ledger PDF</a>.</p>
       </div>
     </section>
 
@@ -584,7 +695,7 @@ td a:hover { text-decoration: underline; }
           <div class="step">
             <span class="step-num" aria-hidden="true">3</span>
             <h3>One-time price, 14-day refund</h3>
-            <p>Pay once on Payhip. If a kit is not right for you, reply to your purchase receipt within 14 days of delivery for a full refund. No subscription.</p>
+            <p>Pay once on Payhip. If a kit is not right for you, reply to your purchase receipt (or email hello.jwoncompany@gmail.com) within 14 days of delivery for a full refund. No subscription.</p>
           </div>
         </div>
       </div>
@@ -610,7 +721,7 @@ td a:hover { text-decoration: underline; }
       <div class="wrap">
         <p class="section-label">About JWON Company</p>
         <h2>Small, focused tools from Seoul</h2>
-        <p class="lead">JWON Company builds lightweight software that solves one commercial workflow cleanly. These HTML kits are the offline, single-file cousins of that approach: no account, no server and no subscription.</p>
+        <p class="lead">JWON Company is a small software company in Seoul, Republic of Korea. It builds lightweight software that solves one commercial workflow cleanly. These HTML kits are the offline, single-file cousins of that approach: no account, no server and no subscription.</p>
         <div class="info-grid">
           <div class="info-card">
             <h3>Visit the store</h3>
@@ -642,10 +753,11 @@ td a:hover { text-decoration: underline; }
         <a href="index.html">All kits</a>
         <a href="https://payhip.com/jwoncompany">Payhip store</a>
         <a href="mailto:hello.jwoncompany@gmail.com">hello.jwoncompany@gmail.com</a>
+        <a href="legal.html">Legal</a>
       </nav>
     </div>
     <div class="wrap">
-      <p class="footer-note">Checkout and receipts are handled by Payhip. Prices are in USD; local taxes may be added at checkout.</p>
+      <p class="footer-note">Checkout and receipts are handled by Payhip. Prices are in USD; local taxes may be added at checkout. <a href="legal.html">Terms, privacy and refunds</a>.</p>
     </div>
   </footer>
 </body>
