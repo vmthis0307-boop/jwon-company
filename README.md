@@ -2,6 +2,9 @@
 
 Static site for **JWON Company**, publisher of AccountQuote for WooCommerce.
 
+**Free WooCommerce plugin — live on WordPress.org (0.1.1):**
+[Jwoncompany Account Pricing and Quote Requests for WooCommerce](https://wordpress.org/plugins/jwoncompany-account-pricing-quotes/) · [product page](https://vmthis0307-boop.github.io/jwon-company/accountquote.html) · [support forum](https://wordpress.org/support/plugin/jwoncompany-account-pricing-quotes/)
+
 - Live: https://vmthis0307-boop.github.io/jwon-company/
 - Pages: `index.html` (company home, 5-language switcher), `accountquote.html` (AccountQuote product page, same 5-language switcher), `guides.html` (English SEO/AEO hub: three guides, three comparisons, FAQ with `TechArticle` + `FAQPage` JSON-LD)
 - Languages: English, 한국어, 日本語, Español, Deutsch — detected from the browser, switchable with the header 🌐 selector, and remembered in `localStorage` (`jwon-lang`); `?lang=ko` (and so on) forces one for a link.
@@ -15,7 +18,7 @@ Edit `index.html`, `accountquote.html` or `guides.html` directly and push to `ma
 
 ## Status notes
 
-- Pricing, free-core download, and checkout buttons are intentionally non-linked pre-launch labels until the WordPress.org listing and the paid checkout are live.
+- The free core (0.1.1) is live on WordPress.org and linked from the product page. Pro checkout buttons are intentionally non-linked until the Freemius store is live.
 - Pro prices ($49/yr 1 site, $99/yr 5 sites, excl. VAT) are planned pre-launch pricing, not a live offer. They become final only once the Freemius store is set up and checkout is approved; sale starts from that point. Refund terms will be shown at Freemius checkout after the store opens. The renewal rate follows the Freemius checkout terms once the store is live — the planned price is not locked in for later renewals.
-- Support: Free Core — WordPress.org support forum once the plugin is approved there; Pro — email support. This repository's Issues are not a support channel.
+- Support: Free Core — WordPress.org support forum; Pro — email support. This repository's Issues are not a support channel.
 - The "Market Comparison" table reflects public 1-site annual list prices as of December 2026; re-check before updating.
