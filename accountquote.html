@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AccountQuote for WooCommerce — B2B Pricing, Quote-to-Order</title>
-  <meta name="description" content="WooCommerce quote requests and per-account B2B pricing. Free Core 0.1.2 — free download on WordPress.org; planned Pro adds quote-to-order, PDF quotes, CSV." />
+  <meta name="description" content="WooCommerce quote requests and per-account B2B pricing. Free Core 0.1.2 — free download on WordPress.org; Pro 1.0.2 on sale now: quote-to-order, PDF, CSV." />
   <link rel="icon" type="image/png" sizes="48x48" href="assets/jwon-logo-48.png" />
   <link rel="canonical" href="https://vmthis0307-boop.github.io/jwon-company/accountquote.html" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="JWON Company" />
   <meta property="og:title" content="AccountQuote for WooCommerce — B2B Pricing, Quote-to-Order" />
-  <meta property="og:description" content="WooCommerce quote requests and per-account B2B pricing. Free Core 0.1.2 — free download on WordPress.org; planned Pro adds quote-to-order, PDF quotes, CSV." />
+  <meta property="og:description" content="WooCommerce quote requests and per-account B2B pricing. Free Core 0.1.2 — free download on WordPress.org; Pro 1.0.2 on sale now: quote-to-order, PDF, CSV." />
   <meta property="og:url" content="https://vmthis0307-boop.github.io/jwon-company/accountquote.html" />
   <meta property="og:image" content="https://vmthis0307-boop.github.io/jwon-company/assets/og-banner-1200x630.png" />
   <meta property="og:image:width" content="1200" />
@@ -23,7 +23,7 @@
   <meta property="og:locale:alternate" content="de_DE" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="AccountQuote for WooCommerce — B2B Pricing, Quote-to-Order" />
-  <meta name="twitter:description" content="WooCommerce quote requests and per-account B2B pricing. Free Core 0.1.2 — free download on WordPress.org; planned Pro adds quote-to-order, PDF quotes, CSV." />
+  <meta name="twitter:description" content="WooCommerce quote requests and per-account B2B pricing. Free Core 0.1.2 — free download on WordPress.org; Pro 1.0.2 on sale now: quote-to-order, PDF, CSV." />
   <meta name="twitter:image" content="https://vmthis0307-boop.github.io/jwon-company/assets/og-banner-1200x630.png" />
   <script type="application/ld+json">
   {
@@ -34,7 +34,7 @@
     "sameAs": "https://wordpress.org/plugins/jwoncompany-account-pricing-quotes/",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "WordPress / WooCommerce",
-    "description": "WordPress and WooCommerce plugin for per-account B2B pricing and quote-to-order. Free Core (free download on WordPress.org) adds per-account discounts and a quote request form; the planned Pro add-on adds quote-to-order conversion of accepted, unexpired quotes, PDF quotes, per-account fixed pricing and CSV export.",
+    "description": "WordPress and WooCommerce plugin for per-account B2B pricing and quote-to-order. Free Core (free download on WordPress.org) adds per-account discounts and a quote request form; the Pro add-on adds quote-to-order conversion of accepted, unexpired quotes, PDF quotes, per-account fixed pricing and CSV export.",
     "url": "https://vmthis0307-boop.github.io/jwon-company/accountquote.html",
     "image": "https://vmthis0307-boop.github.io/jwon-company/assets/accountquote-icon.png",
     "inLanguage": "en",
@@ -61,7 +61,7 @@
         "name": "Pro · 1 Site",
         "price": "49",
         "priceCurrency": "USD",
-        "description": "Planned annual Pro license for 1 site, excl. VAT; the price is final only after the final Pro build and checkout are released. Payments, tax and invoices will be handled by Freemius (Merchant of Record) once checkout opens.",
+        "description": "Annual Pro license for 1 site — $49/yr, excl. VAT, on sale now. Payments, tax and invoices are handled by Freemius (Merchant of Record); 14-day refund policy.",
         "priceSpecification": {
           "@type": "UnitPriceSpecification",
           "price": "49",
@@ -69,14 +69,14 @@
           "valueAddedTaxIncluded": false,
           "billingDuration": "P1Y"
         },
-        "url": "https://vmthis0307-boop.github.io/jwon-company/accountquote.html#pricing"
+        "url": "https://checkout.freemius.com/plugin/49445/plan/87320/"
       },
       {
         "@type": "Offer",
         "name": "Pro · 5 Sites",
         "price": "99",
         "priceCurrency": "USD",
-        "description": "Planned annual Pro license for up to 5 sites, excl. VAT; the price is final only after the final Pro build and checkout are released. Payments, tax and invoices will be handled by Freemius (Merchant of Record) once checkout opens.",
+        "description": "Annual Pro license for up to 5 sites — $99/yr, excl. VAT, on sale now. Payments, tax and invoices are handled by Freemius (Merchant of Record); 14-day refund policy.",
         "priceSpecification": {
           "@type": "UnitPriceSpecification",
           "price": "99",
@@ -84,7 +84,7 @@
           "valueAddedTaxIncluded": false,
           "billingDuration": "P1Y"
         },
-        "url": "https://vmthis0307-boop.github.io/jwon-company/accountquote.html#pricing"
+        "url": "https://checkout.freemius.com/plugin/49445/plan/87333/"
       }
     ]
   }
@@ -422,18 +422,18 @@
     .price { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; margin: 10px 0 2px; }
     .price small { font-size: 13px; font-weight: 500; color: var(--ink-muted); }
     .vat { display: block; font-size: 11px; font-weight: 500; color: var(--ink-muted); margin-bottom: 12px; }
-    .planned-flag {
+    .live-flag {
       display: inline-block;
       align-self: flex-start;
       margin: -4px 0 12px;
       padding: 3px 8px;
-      border: 1px solid #fde68a;
+      border: 1px solid #bbf7d0;
       border-radius: 5px;
-      background: #fffbeb;
+      background: #f0fdf4;
       font-size: 11.5px;
       font-weight: 600;
       line-height: 1.4;
-      color: #92400e;
+      color: #166534;
     }
     .price-card ul {
       list-style: none;
@@ -448,6 +448,7 @@
     .price-card ul li::before { content: "—"; position: absolute; left: 0; color: var(--accent); font-weight: 600; }
     .price-card .btn-disabled { margin-top: auto; text-align: center; width: 100%; }
     .price-card a.btn-outline { margin-top: auto; text-align: center; width: 100%; }
+    .price-card a.btn-primary { margin-top: auto; text-align: center; width: 100%; }
     .pricing-notes { margin-top: 24px; display: grid; gap: 10px; }
     .pricing-notes p { margin: 0; font-size: 12.5px; line-height: 1.6; color: var(--ink-muted); }
     /* FAQ */
@@ -577,7 +578,7 @@
       <div class="status-strip">
         <span data-i18n="hero.s1"><strong>Free Core 0.1.2</strong> — live on WordPress.org</span>
         <span data-i18n="hero.s2"><strong>WordPress 6.5+ · PHP 7.4+ · WooCommerce</strong></span>
-        <span data-i18n="hero.s3"><strong>Pro 1.0.0</strong> — planned release, not on sale · final Pro build and checkout release pending</span>
+        <span data-i18n="hero.s3"><strong>Pro 1.0.2</strong> — on sale now · $49/yr (1 site) · $99/yr (5 sites)</span>
       </div>
     </div>
   </header>
@@ -625,8 +626,8 @@
               <li><span data-i18n="glance.k1">Product</span><strong data-i18n="glance.v1">AccountQuote for WooCommerce (WordPress.org: Jwoncompany Account Pricing and Quote Requests for WooCommerce)</strong></li>
               <li><span data-i18n="glance.k2">Format</span><strong data-i18n="glance.v2">WordPress &amp; WooCommerce plugin · Free Core + Pro Add-on</strong></li>
               <li><span data-i18n="glance.k3">Free Core</span><strong data-i18n="glance.v3">0.1.2 · live on WordPress.org</strong></li>
-              <li><span data-i18n="glance.k4">Pro Add-on</span><strong data-i18n="glance.v4">1.0.0</strong></li>
-              <li><span data-i18n="glance.k5">Pro price</span><strong data-i18n="glance.v5">$49 / yr (1 site) · $99 / yr (5 sites), excl. VAT — planned pricing, final only after the final Pro build and checkout are released (not on sale yet)</strong></li>
+              <li><span data-i18n="glance.k4">Pro Add-on</span><strong data-i18n="glance.v4">1.0.2</strong></li>
+              <li><span data-i18n="glance.k5">Pro price</span><strong data-i18n="glance.v5">$49 / yr (1 site) · $99 / yr (5 sites), excl. VAT — on sale now via Freemius checkout · 14-day refund policy</strong></li>
               <li><span data-i18n="glance.k6">Requirements</span><strong data-i18n="glance.v6">WooCommerce · Free Core 0.1.0+ for Pro</strong></li>
               <li><span data-i18n="glance.k7">Payments</span><strong data-i18n="glance.v7">Freemius (Merchant of Record)</strong></li>
               <li><span data-i18n="glance.k8">Support</span><strong data-i18n="glance.v8">Free Core — WordPress.org support forum · Pro — email</strong></li>
@@ -664,7 +665,7 @@
           <div class="card">
             <div class="card-head">
               <h3 data-i18n="pro.h">Pro Add-on</h3>
-              <span class="badge badge-accent" data-i18n="pro.badge">1.0.0 · planned release, not on sale</span>
+              <span class="badge badge-accent" data-i18n="pro.badge">1.0.2 · on sale now</span>
             </div>
             <p class="card-sub" data-i18n="pro.sub">Adds quote-to-order automation, exports and a license. Requires AccountQuote Free Core 0.1.0+ and WooCommerce.</p>
             <ul class="feature-list">
@@ -675,7 +676,7 @@
               <li><strong data-i18n="pro.f5t">Per-account fixed pricing</strong> <span data-i18n="pro.f5b">— Set a fixed price for an individual customer account, alongside the free core's percentage discounts.</span></li>
               <li><strong data-i18n="pro.f6t">CSV export</strong> <span data-i18n="pro.f6b">— Export your data as CSV.</span></li>
               <li><strong data-i18n="pro.f7t">1 year of updates &amp; email support</strong> <span data-i18n="pro.f7b">— When the license term ends, Pro stays in <code>allow</code> mode: installed Pro features and your data keep working; plugin updates and email support end; renewing restores them.</span></li>
-              <li><strong data-i18n="pro.f8t">Freemius checkout &amp; terms</strong> <span data-i18n="pro.f8b">— Payments, tax and invoices will be handled by Freemius (Merchant of Record) once the final Pro build and checkout are released. Refund terms will be shown at Freemius checkout after the store opens.</span></li>
+              <li><strong data-i18n="pro.f8t">Freemius checkout &amp; terms</strong> <span data-i18n="pro.f8b">— Payments, tax and invoices are handled by Freemius (Merchant of Record). A 14-day refund policy applies, under the terms shown at Freemius checkout and in your purchase receipt.</span></li>
             </ul>
           </div>
         </div>
@@ -778,7 +779,7 @@
       <div class="wrap">
         <div class="section-label" data-i18n="pr.label">Pricing</div>
         <h2 data-i18n="pr.h2">Simple, transparent pricing</h2>
-        <p class="lead" data-i18n="pr.lead">Start with the free core plugin (free on WordPress.org). The Pro prices below are planned pre-launch pricing, not a live offer: they become final only once the final Pro build and checkout are released, and sale starts from that point. Refund terms will be shown at Freemius checkout after the store opens.</p>
+        <p class="lead" data-i18n="pr.lead">Start with the free core plugin (free on WordPress.org). Pro 1.0.2 is on sale now through Freemius checkout: $49/yr for 1 site and $99/yr for 5 sites, excl. VAT. Payments, tax and invoices are handled by Freemius (Merchant of Record), and a 14-day refund policy applies under the terms shown at checkout.</p>
 
         <div class="grid-3">
           <div class="price-card">
@@ -801,8 +802,8 @@
             <h3 data-i18n="pr.c2.title">Pro · 1 Site</h3>
             <div class="price">$49 <small data-i18n="pr.c2.small">/ year</small></div>
             <span class="vat" data-i18n="pr.vat">excl. VAT</span>
-            <span class="planned-flag" data-i18n="pr.planned">Planned price · not on sale yet</span>
-            <p class="tier-desc" data-i18n="pr.c2.desc">Accepted/expired quote statuses &amp; expiry date workflow, quote-to-order conversion (accepted, unexpired quotes), PDF quotes, per-account fixed pricing, CSV export. Planned pricing — final once the final Pro build and checkout are released; refund terms will be shown at Freemius checkout after the store opens.</p>
+            <span class="live-flag" data-i18n="pr.live">On sale now · 14-day refund policy</span>
+            <p class="tier-desc" data-i18n="pr.c2.desc">Accepted/expired quote statuses &amp; expiry date workflow, quote-to-order conversion (accepted, unexpired quotes), PDF quotes, per-account fixed pricing, CSV export. 1 site · $49/yr, excl. VAT. 14-day refund policy; payments and invoices handled by Freemius.</p>
             <ul>
               <li data-i18n="pr.c2.l1">Everything in Free Core</li>
               <li data-i18n="pr.c2.l2">Accepted / Expired quote statuses &amp; expiry date workflow</li>
@@ -814,29 +815,29 @@
               <li data-i18n="pr.c2.l8">1 year of updates &amp; email support</li>
               <li data-i18n="pr.c2.l9">Pro stays in <code>allow</code> mode after the license term</li>
             </ul>
-            <span class="btn btn-disabled" aria-disabled="true" data-i18n="pr.c2.cta">Not on sale · final Pro build and checkout release pending</span>
+            <a class="btn btn-primary" href="https://checkout.freemius.com/plugin/49445/plan/87320/" target="_blank" rel="noopener noreferrer" data-i18n="pr.c2.cta">Buy Pro · 1 Site — $49/yr</a>
           </div>
 
           <div class="price-card">
             <h3 data-i18n="pr.c3.title">Pro · 5 Sites</h3>
             <div class="price">$99 <small data-i18n="pr.c2.small">/ year</small></div>
             <span class="vat" data-i18n="pr.vat">excl. VAT</span>
-            <span class="planned-flag" data-i18n="pr.planned">Planned price · not on sale yet</span>
-            <p class="tier-desc" data-i18n="pr.c3.desc">For agencies and multi-store operators. Planned pricing — final once the final Pro build and checkout are released; refund terms will be shown at Freemius checkout after the store opens.</p>
+            <span class="live-flag" data-i18n="pr.live">On sale now · 14-day refund policy</span>
+            <p class="tier-desc" data-i18n="pr.c3.desc">For agencies and multi-store operators. Up to 5 sites · $99/yr, excl. VAT. 1 year of updates and email support; 14-day refund policy.</p>
             <ul>
               <li data-i18n="pr.c3.l1">Everything in Pro · 1 Site</li>
               <li data-i18n="pr.c3.l2">Up to 5 WooCommerce sites</li>
               <li data-i18n="pr.c3.l3">1 year of updates &amp; email support</li>
               <li data-i18n="pr.c3.l4">Pro stays in <code>allow</code> mode after the license term</li>
             </ul>
-            <span class="btn btn-disabled" aria-disabled="true" data-i18n="pr.c3.cta">Not on sale · final Pro build and checkout release pending</span>
+            <a class="btn btn-outline" href="https://checkout.freemius.com/plugin/49445/plan/87333/" target="_blank" rel="noopener noreferrer" data-i18n="pr.c3.cta">Buy Pro · 5 Sites — $99/yr</a>
           </div>
         </div>
 
         <div class="pricing-notes">
-          <p data-i18n="pr.note1">Not on sale yet. Paid checkout opens only once the final Pro build and checkout are released; the free WordPress.org download is open now. Support: Free Core — WordPress.org support forum; Pro — email support.</p>
-          <p data-i18n="pr.note2">Payments, tax and invoices will be handled by Freemius, our Merchant of Record, once the final Pro build and checkout are released. Refund terms will be shown at Freemius checkout from that point. VAT is added at checkout.</p>
-          <p data-i18n="pr.note3">Each Pro plan includes 1 year of updates and email support. When the license term ends, Pro stays in <code>allow</code> mode — installed Pro features and your data keep working; plugin updates and email support end. Renewing restores them. The renewal rate follows the Freemius checkout terms once the store is live and is not fixed at the planned price. Staging is allowed: only domains matching Freemius-recognized staging patterns are excluded from the site count (planned — to be confirmed after Freemius SDK integration and store opening). WordPress Multisite network-wide activation (bulk activation across a network, or a single-site bypass of it) is not officially supported or verified in v1.0.0 — the plan's site limit applies to each activated store or site.</p>
+          <p data-i18n="pr.note1">Pro 1.0.2 is on sale now through Freemius checkout (Single $49/yr · 5 Sites $99/yr, excl. VAT). The free WordPress.org download is open as before. Support: Free Core — WordPress.org support forum; Pro — email support.</p>
+          <p data-i18n="pr.note2">Payments, tax and invoices are handled by Freemius, our Merchant of Record. A 14-day refund policy applies under the terms shown at Freemius checkout and in your purchase receipt. VAT is added at checkout.</p>
+          <p data-i18n="pr.note3">Each Pro plan includes 1 year of updates and email support. When the license term ends, Pro stays in <code>allow</code> mode — installed Pro features and your data keep working; plugin updates and email support end. Renewing restores them. The renewal rate follows the Freemius checkout terms. Staging is allowed: domains matching Freemius-recognized staging and development patterns are not counted toward your site limit; every other domain counts. WordPress Multisite network-wide activation (bulk activation across a network, or a single-site bypass of it) is not officially supported or verified in v1.0.2 — the plan's site limit applies to each activated store or site.</p>
         </div>
       </div>
     </section>
@@ -845,7 +846,7 @@
       <div class="wrap">
         <div class="section-label" data-i18n="cmp.label">Market comparison</div>
         <h2 data-i18n="cmp.h2">Honest pricing vs. WooCommerce B2B alternatives</h2>
-        <p class="lead" data-i18n="cmp.lead">Public 1-site annual prices in USD, excl. tax, as of December 2026. AccountQuote's $49 is planned pre-launch pricing, not a live offer.</p>
+        <p class="lead" data-i18n="cmp.lead">Public 1-site annual prices in USD, excl. tax, as of December 2026. AccountQuote Pro is $49/yr for 1 site, on sale now.</p>
         <div class="table-scroll">
           <table>
             <thead>
@@ -859,7 +860,7 @@
             <tbody>
               <tr class="ours">
                 <td>AccountQuote Pro</td>
-                <td data-i18n="cmp.p1">$49 <small>planned, excl. VAT</small></td>
+                <td data-i18n="cmp.p1">$49 <small>excl. VAT</small></td>
                 <td data-i18n="cmp.yes">Yes</td>
                 <td data-i18n="cmp.d1">Per-account discounts &amp; fixed pricing + quote-to-order conversion + PDF quotes + CSV export</td>
               </tr>
@@ -890,7 +891,7 @@
             </tbody>
           </table>
         </div>
-        <p class="compare-note" data-i18n="cmp.note">Sources: vendor pricing pages at webtoffee.com, getwholesalex.com, b2bkingplugin.com and wholesalesuiteplugin.com (checked December 2026). B2BKing and Wholesale Suite figures are first-year introductory prices; renewals are at the regular rate. AccountQuote Pro's renewal rate will follow the Freemius checkout terms once the store is live, not the planned price.</p>
+        <p class="compare-note" data-i18n="cmp.note">Sources: vendor pricing pages at webtoffee.com, getwholesalex.com, b2bkingplugin.com and wholesalesuiteplugin.com (checked December 2026). B2BKing and Wholesale Suite figures are first-year introductory prices; renewals are at the regular rate. AccountQuote Pro's renewal rate follows the Freemius checkout terms.</p>
       </div>
     </section>
 
@@ -923,23 +924,23 @@
           </details>
           <details class="faq-item">
             <summary data-i18n="faq.q6">What happens when the license term ends?</summary>
-            <p data-i18n="faq.a6">Pro is set to <code>allow</code>. The Pro features already installed on your site keep working and your quotes, pricing and other data stay in place. Plugin updates and email support end when the license term ends; renewing restores them. The renewal rate follows the Freemius checkout terms once the store is live; it is not fixed at the planned price.</p>
+            <p data-i18n="faq.a6">Pro is set to <code>allow</code>. The Pro features already installed on your site keep working and your quotes, pricing and other data stay in place. Plugin updates and email support end when the license term ends; renewing restores them. The renewal rate follows the Freemius checkout terms.</p>
           </details>
           <details class="faq-item">
             <summary data-i18n="faq.q7">What is the refund policy?</summary>
-            <p data-i18n="faq.a7">Refund terms will be shown at Freemius checkout once the final Pro build and checkout are released — Pro is not on sale yet. From that point, payments, tax, invoices and refund eligibility are handled by Freemius, our Merchant of Record, under the terms shown at checkout and in your purchase receipt.</p>
+            <p data-i18n="faq.a7">Pro comes with a 14-day refund policy. Payments, tax, invoices and refund eligibility are handled by Freemius, our Merchant of Record, under the terms shown at Freemius checkout and in your purchase receipt.</p>
           </details>
           <details class="faq-item">
             <summary data-i18n="faq.q8">How much does Pro cost?</summary>
-            <p data-i18n="faq.a8">$49 per year for a 1-site license and $99 per year for a 5-site license, in USD, excluding VAT — planned pre-launch pricing, not a live offer. The price becomes final and sale starts only once the final Pro build and checkout are released. VAT is added at checkout. The free WordPress.org download is open; paid checkout is not open yet.</p>
+            <p data-i18n="faq.a8">$49 per year for a 1-site license and $99 per year for a 5-site license, in USD, excluding VAT — on sale now. Pro 1.0.2 is available through the Freemius checkout links on this page. VAT is added at checkout. A 14-day refund policy applies. The free WordPress.org download is open as before.</p>
           </details>
           <details class="faq-item">
             <summary data-i18n="faq.q9">Does one license cover a WordPress Multisite network?</summary>
-            <p data-i18n="faq.a9">In v1.0.0, network-wide activation — bulk activation across a Multisite network, or a single-site bypass of it — is not officially supported or verified. The plan's site limit applies to each activated store or site.</p>
+            <p data-i18n="faq.a9">In v1.0.2, network-wide activation — bulk activation across a Multisite network, or a single-site bypass of it — is not officially supported or verified. The plan's site limit applies to each activated store or site.</p>
           </details>
           <details class="faq-item">
             <summary data-i18n="faq.q10">Do staging sites count toward the site limit?</summary>
-            <p data-i18n="faq.a10">Staging is allowed. Planned — to be confirmed after Freemius SDK integration and store opening. Sites on domains matching Freemius's recognized staging and development patterns are excluded from your site count: the TLDs <code>*.dev</code>, <code>*.dev.cc</code>, <code>*.test</code>, <code>*.local</code>, <code>*.staging</code>, <code>*.example</code>, <code>*.invalid</code>; the subdomains <code>local.*</code>, <code>dev.*</code>, <code>test.*</code>, <code>stage.*</code>, <code>staging.*</code>, <code>stagingN.*</code>; around 20 host-specific patterns such as <code>*.wpengine.com</code>, <code>staging-*.kinsta.com</code>, <code>*.myftpupload.com</code>, <code>*.cloudwaysapps.com</code>; and <code>localhost</code> on any port. Any other domain counts toward your plan's site limit.</p>
+            <p data-i18n="faq.a10">Staging is allowed. Domains matching Freemius's recognized staging and development patterns are excluded from your site count: the TLDs <code>*.dev</code>, <code>*.dev.cc</code>, <code>*.test</code>, <code>*.local</code>, <code>*.staging</code>, <code>*.example</code>, <code>*.invalid</code>; the subdomains <code>local.*</code>, <code>dev.*</code>, <code>test.*</code>, <code>stage.*</code>, <code>staging.*</code>, <code>stagingN.*</code>; around 20 host-specific patterns such as <code>*.wpengine.com</code>, <code>staging-*.kinsta.com</code>, <code>*.myftpupload.com</code>, <code>*.cloudwaysapps.com</code>; and <code>localhost</code> on any port. Any other domain counts toward your plan's site limit.</p>
           </details>
           <details class="faq-item">
             <summary data-i18n="faq.q11">Can an agency use the license on client sites?</summary>
@@ -959,7 +960,7 @@
           </details>
           <details class="faq-item">
             <summary data-i18n="faq.q15">Where is my data stored?</summary>
-            <p data-i18n="faq.a15">Quote and pricing data stays in your own WordPress database. Once the Freemius store is live, license activation, updates, and optional usage analytics will communicate with Freemius (freemius.com); you can skip or revoke analytics consent at any time.</p>
+            <p data-i18n="faq.a15">Quote and pricing data stays in your own WordPress database. License activation, updates and optional usage analytics communicate with Freemius (freemius.com); you can skip or revoke analytics consent at any time.</p>
           </details>
           <details class="faq-item">
             <summary data-i18n="faq.q16">What support is included?</summary>
@@ -1033,10 +1034,10 @@
 
             <div class="log-entry">
               <div class="log-version">
-                <h4>1.0.0</h4>
-                <span class="badge badge-accent" data-i18n="cl.v100.badge">Planned Pro 1.0.0 release · not on sale yet</span>
+                <h4>1.0.2</h4>
+                <span class="badge badge-accent" data-i18n="cl.v100.badge">Live · on sale now (Freemius)</span>
               </div>
-              <p class="log-date" data-i18n="cl.v100.date">Requires Free Core 0.1.0+ and WooCommerce</p>
+              <p class="log-date" data-i18n="cl.v100.date">Released December 27, 2026 · Freemius · requires Free Core 0.1.0+ and WooCommerce</p>
               <ul>
                 <li data-i18n="cl.v100.i1"><code>accepted</code> / <code>expired</code> quote statuses &amp; expiry date workflow.</li>
                 <li data-i18n="cl.v100.i2">Quote-to-order conversion for <code>accepted</code>, unexpired quotes, with duplicate-order protection.</li>
@@ -1044,8 +1045,8 @@
                 <li data-i18n="cl.v100.i4">PDF quote export.</li>
                 <li data-i18n="cl.v100.i5">Per-account fixed pricing.</li>
                 <li data-i18n="cl.v100.i6">CSV export.</li>
-                <li data-i18n="cl.v100.i7">Freemius licensing (planned): Pro · 1 Site ($49/yr) and Pro · 5 Sites ($99/yr), excl. VAT — planned pricing, final after the final Pro build and checkout are released; 1 year of updates and email support; <code>allow</code> mode after the license term ends.</li>
-                <li data-i18n="cl.v100.i8">WordPress Multisite network-wide activation (bulk activation across a network, or a single-site bypass of it) is not officially supported or verified in v1.0.0; the plan's site limit applies to each activated store or site.</li>
+                <li data-i18n="cl.v100.i7">Freemius licensing: Pro · 1 Site ($49/yr) and Pro · 5 Sites ($99/yr), excl. VAT — on sale now; 1 year of updates and email support; 14-day refund policy; <code>allow</code> mode after the license term ends.</li>
+                <li data-i18n="cl.v100.i8">WordPress Multisite network-wide activation (bulk activation across a network, or a single-site bypass of it) is not officially supported or verified in v1.0.2; the plan's site limit applies to each activated store or site.</li>
               </ul>
             </div>
           </div>
@@ -1064,12 +1065,12 @@
         </picture>
         <span data-i18n="ft.brand"><strong>JWON Company</strong> · Lean tools that do one B2B job cleanly.</span>
       </div>
-      <div data-i18n="ft.support">Support: Free Core — WordPress.org support forum · Pro — email · Refund terms will be shown at Freemius checkout after the store opens</div>
+      <div data-i18n="ft.support">Support: Free Core — WordPress.org support forum · Pro — email · 14-day refund policy (terms at Freemius checkout)</div>
     </div>
     <div class="wrap">
-      <p class="footer-note" data-i18n="ft.mor">Payments, tax and invoices will be handled by Freemius (Merchant of Record) once the store opens. VAT is added at checkout.</p>
+      <p class="footer-note" data-i18n="ft.mor">Payments, tax and invoices are handled by Freemius (Merchant of Record). VAT is added at checkout.</p>
       <p class="footer-note">
-        <span data-i18n="ft.meta">AccountQuote for WooCommerce · Product page last updated December 26, 2026 ·</span>
+        <span data-i18n="ft.meta">AccountQuote for WooCommerce · Product page last updated December 27, 2026 ·</span>
         <a href="index.html" data-i18n="ft.linkHome">JWON Company home</a> ·
         <a href="index.html#products" data-i18n="ft.linkProduct">Product overview</a> ·
         <a href="index.html#compare" data-i18n="ft.linkCompare">Market comparison</a> ·
@@ -1085,7 +1086,7 @@
     var I18N = {
   "en": {
     "meta.title": "AccountQuote for WooCommerce — B2B Pricing, Quote-to-Order",
-    "meta.desc": "WooCommerce quote requests and per-account B2B pricing. Free Core 0.1.2 — free download on WordPress.org; planned Pro adds quote-to-order, PDF quotes, CSV.",
+    "meta.desc": "WooCommerce quote requests and per-account B2B pricing. Free Core 0.1.2 — free download on WordPress.org; Pro 1.0.2 on sale now: quote-to-order, PDF, CSV.",
     "lang.label": "Language",
     "nav.home": "JWON Company home",
     "nav.product": "Product",
@@ -1103,7 +1104,7 @@
     "hero.cta2": "See pricing",
     "hero.s1": "<strong>Free Core 0.1.2</strong> — live on WordPress.org",
     "hero.s2": "<strong>WordPress 6.5+ · PHP 7.4+ · WooCommerce</strong>",
-    "hero.s3": "<strong>Pro 1.0.0</strong> — planned release, not on sale · final Pro build and checkout release pending",
+    "hero.s3": "<strong>Pro 1.0.2</strong> — on sale now · $49/yr (1 site) · $99/yr (5 sites)",
     "ov.label": "Product overview",
     "ov.h2": "AccountQuote for WooCommerce",
     "ov.lead": "Keep your retail checkout untouched while giving B2B buyers per-account discounts and a clean quote-to-order pipeline.",
@@ -1126,9 +1127,9 @@
     "glance.k3": "Free Core",
     "glance.v3": "0.1.2 · live on WordPress.org",
     "glance.k4": "Pro Add-on",
-    "glance.v4": "1.0.0",
+    "glance.v4": "1.0.2",
     "glance.k5": "Pro price",
-    "glance.v5": "$49 / yr (1 site) · $99 / yr (5 sites), excl. VAT — planned pricing, final only after the final Pro build and checkout are released (not on sale yet)",
+    "glance.v5": "$49 / yr (1 site) · $99 / yr (5 sites), excl. VAT — on sale now via Freemius checkout · 14-day refund policy",
     "glance.k6": "Requirements",
     "glance.v6": "WooCommerce · Free Core 0.1.0+ for Pro",
     "glance.k7": "Payments",
@@ -1157,7 +1158,7 @@
     "free.f7t": "Regular-price strikethrough (0.1.1)",
     "free.f7b": "— For simple and variable products without a sale price, the regular price is shown struck through next to the per-account discounted price. Included since 0.1.1.",
     "pro.h": "Pro Add-on",
-    "pro.badge": "1.0.0 · planned release, not on sale",
+    "pro.badge": "1.0.2 · on sale now",
     "pro.sub": "Adds quote-to-order automation, exports and a license. Requires AccountQuote Free Core 0.1.0+ and WooCommerce.",
     "pro.f1t": "<code>Accepted</code> / <code>Expired</code> quote statuses &amp; expiry date workflow",
     "pro.f1b": "— Pro adds the <code>accepted</code> and <code>expired</code> quote statuses and an expiry date (validity date) workflow for quotes, the states the conversion step relies on.",
@@ -1174,7 +1175,7 @@
     "pro.f7t": "1 year of updates &amp; email support",
     "pro.f7b": "— When the license term ends, Pro stays in <code>allow</code> mode: installed Pro features and your data keep working; plugin updates and email support end; renewing restores them.",
     "pro.f8t": "Freemius checkout &amp; terms",
-    "pro.f8b": "— Payments, tax and invoices will be handled by Freemius (Merchant of Record) once the final Pro build and checkout are released. Refund terms will be shown at Freemius checkout after the store opens.",
+    "pro.f8b": "— Payments, tax and invoices are handled by Freemius (Merchant of Record). A 14-day refund policy applies, under the terms shown at Freemius checkout and in your purchase receipt.",
     "fcmp.label": "Feature comparison",
     "fcmp.th1": "Feature",
     "fcmp.th2": "Free Core",
@@ -1198,8 +1199,8 @@
     "cell.oneyear": "1 year",
     "pr.label": "Pricing",
     "pr.h2": "Simple, transparent pricing",
-    "pr.lead": "Start with the free core plugin (free on WordPress.org). The Pro prices below are planned pre-launch pricing, not a live offer: they become final only once the final Pro build and checkout are released, and sale starts from that point. Refund terms will be shown at Freemius checkout after the store opens.",
-    "pr.planned": "Planned price · not on sale yet",
+    "pr.lead": "Start with the free core plugin (free on WordPress.org). Pro 1.0.2 is on sale now through Freemius checkout: $49/yr for 1 site and $99/yr for 5 sites, excl. VAT. Payments, tax and invoices are handled by Freemius (Merchant of Record), and a 14-day refund policy applies under the terms shown at checkout.",
+    "pr.live": "On sale now · 14-day refund policy",
     "pr.vat": "excl. VAT",
     "pr.c1.title": "Free Core",
     "pr.c1.small": "core plugin",
@@ -1214,7 +1215,7 @@
     "pr.c1.cta": "Download Free Core",
     "pr.c2.title": "Pro · 1 Site",
     "pr.c2.small": "/ year",
-    "pr.c2.desc": "Accepted/expired quote statuses &amp; expiry date workflow, quote-to-order conversion (accepted, unexpired quotes), PDF quotes, per-account fixed pricing, CSV export. Planned pricing — final once the final Pro build and checkout are released; refund terms will be shown at Freemius checkout after the store opens.",
+    "pr.c2.desc": "Accepted/expired quote statuses &amp; expiry date workflow, quote-to-order conversion (accepted, unexpired quotes), PDF quotes, per-account fixed pricing, CSV export. 1 site · $49/yr, excl. VAT. 14-day refund policy; payments and invoices handled by Freemius.",
     "pr.c2.l1": "Everything in Free Core",
     "pr.c2.l2": "Accepted / Expired quote statuses &amp; expiry date workflow",
     "pr.c2.l3": "Quote-to-order conversion (accepted, unexpired quotes)",
@@ -1224,25 +1225,25 @@
     "pr.c2.l7": "CSV export",
     "pr.c2.l8": "1 year of updates &amp; email support",
     "pr.c2.l9": "Pro stays in <code>allow</code> mode after the license term",
-    "pr.c2.cta": "Not on sale · final Pro build and checkout release pending",
+    "pr.c2.cta": "Buy Pro · 1 Site — $49/yr",
     "pr.c3.title": "Pro · 5 Sites",
-    "pr.c3.desc": "For agencies and multi-store operators. Planned pricing — final once the final Pro build and checkout are released; refund terms will be shown at Freemius checkout after the store opens.",
+    "pr.c3.desc": "For agencies and multi-store operators. Up to 5 sites · $99/yr, excl. VAT. 1 year of updates and email support; 14-day refund policy.",
     "pr.c3.l1": "Everything in Pro · 1 Site",
     "pr.c3.l2": "Up to 5 WooCommerce sites",
     "pr.c3.l3": "1 year of updates &amp; email support",
     "pr.c3.l4": "Pro stays in <code>allow</code> mode after the license term",
-    "pr.c3.cta": "Not on sale · final Pro build and checkout release pending",
-    "pr.note1": "Not on sale yet. Paid checkout opens only once the final Pro build and checkout are released; the free WordPress.org download is open now. Support: Free Core — WordPress.org support forum; Pro — email support.",
-    "pr.note2": "Payments, tax and invoices will be handled by Freemius, our Merchant of Record, once the final Pro build and checkout are released. Refund terms will be shown at Freemius checkout from that point. VAT is added at checkout.",
-    "pr.note3": "Each Pro plan includes 1 year of updates and email support. When the license term ends, Pro stays in <code>allow</code> mode — installed Pro features and your data keep working; plugin updates and email support end. Renewing restores them. The renewal rate follows the Freemius checkout terms once the store is live and is not fixed at the planned price. Staging is allowed: only domains matching Freemius-recognized staging patterns are excluded from the site count (planned — to be confirmed after Freemius SDK integration and store opening). WordPress Multisite network-wide activation (bulk activation across a network, or a single-site bypass of it) is not officially supported or verified in v1.0.0 — the plan's site limit applies to each activated store or site.",
+    "pr.c3.cta": "Buy Pro · 5 Sites — $99/yr",
+    "pr.note1": "Pro 1.0.2 is on sale now through Freemius checkout (Single $49/yr · 5 Sites $99/yr, excl. VAT). The free WordPress.org download is open as before. Support: Free Core — WordPress.org support forum; Pro — email support.",
+    "pr.note2": "Payments, tax and invoices are handled by Freemius, our Merchant of Record. A 14-day refund policy applies under the terms shown at Freemius checkout and in your purchase receipt. VAT is added at checkout.",
+    "pr.note3": "Each Pro plan includes 1 year of updates and email support. When the license term ends, Pro stays in <code>allow</code> mode — installed Pro features and your data keep working; plugin updates and email support end. Renewing restores them. The renewal rate follows the Freemius checkout terms. Staging is allowed: domains matching Freemius-recognized staging and development patterns are not counted toward your site limit; every other domain counts. WordPress Multisite network-wide activation (bulk activation across a network, or a single-site bypass of it) is not officially supported or verified in v1.0.2 — the plan's site limit applies to each activated store or site.",
     "cmp.label": "Market comparison",
     "cmp.h2": "Honest pricing vs. WooCommerce B2B alternatives",
-    "cmp.lead": "Public 1-site annual prices in USD, excl. tax, as of December 2026. AccountQuote's $49 is planned pre-launch pricing, not a live offer.",
+    "cmp.lead": "Public 1-site annual prices in USD, excl. tax, as of December 2026. AccountQuote Pro is $49/yr for 1 site, on sale now.",
     "cmp.th1": "Plugin",
     "cmp.th2": "1-Site / Year",
     "cmp.th3": "Free Core",
     "cmp.th4": "What You Get",
-    "cmp.p1": "$49 <small>planned, excl. VAT</small>",
+    "cmp.p1": "$49 <small>excl. VAT</small>",
     "cmp.p2": "$69",
     "cmp.p3": "$129",
     "cmp.p4": "$199 <small>1st-yr intro</small>",
@@ -1255,7 +1256,7 @@
     "cmp.d3": "All-in-one wholesale suite",
     "cmp.d4": "Full enterprise wholesale suite",
     "cmp.d5": "Multi-plugin wholesale bundle",
-    "cmp.note": "Sources: vendor pricing pages at webtoffee.com, getwholesalex.com, b2bkingplugin.com and wholesalesuiteplugin.com (checked December 2026). B2BKing and Wholesale Suite figures are first-year introductory prices; renewals are at the regular rate. AccountQuote Pro's renewal rate will follow the Freemius checkout terms once the store is live, not the planned price.",
+    "cmp.note": "Sources: vendor pricing pages at webtoffee.com, getwholesalex.com, b2bkingplugin.com and wholesalesuiteplugin.com (checked December 2026). B2BKing and Wholesale Suite figures are first-year introductory prices; renewals are at the regular rate. AccountQuote Pro's renewal rate follows the Freemius checkout terms.",
     "faq.label": "FAQ",
     "faq.h2": "Frequently asked questions",
     "faq.lead": "Straight answers about features, pricing, licenses and support.",
@@ -1270,15 +1271,15 @@
     "faq.q5": "Is shipping calculated or added automatically?",
     "faq.a5": "No. Shipping is not calculated or added automatically. When a quote includes products that need shipping, the order is created as <code>on-hold</code> with a shipping-review flag and an order note, and payment stays blocked until you enter the shipping cost and confirm it. If shipping is free, use the explicit FREE action. Quotes with shipping-required products need a saved customer address; virtual products can convert for guests. Once you confirm shipping, the order moves to <code>pending</code> and payment becomes available.",
     "faq.q6": "What happens when the license term ends?",
-    "faq.a6": "Pro is set to <code>allow</code>. The Pro features already installed on your site keep working and your quotes, pricing and other data stay in place. Plugin updates and email support end when the license term ends; renewing restores them. The renewal rate follows the Freemius checkout terms once the store is live; it is not fixed at the planned price.",
+    "faq.a6": "Pro is set to <code>allow</code>. The Pro features already installed on your site keep working and your quotes, pricing and other data stay in place. Plugin updates and email support end when the license term ends; renewing restores them. The renewal rate follows the Freemius checkout terms.",
     "faq.q7": "What is the refund policy?",
-    "faq.a7": "Refund terms will be shown at Freemius checkout once the final Pro build and checkout are released — Pro is not on sale yet. From that point, payments, tax, invoices and refund eligibility are handled by Freemius, our Merchant of Record, under the terms shown at checkout and in your purchase receipt.",
+    "faq.a7": "Pro comes with a 14-day refund policy. Payments, tax, invoices and refund eligibility are handled by Freemius, our Merchant of Record, under the terms shown at Freemius checkout and in your purchase receipt.",
     "faq.q8": "How much does Pro cost?",
-    "faq.a8": "$49 per year for a 1-site license and $99 per year for a 5-site license, in USD, excluding VAT — planned pre-launch pricing, not a live offer. The price becomes final and sale starts only once the final Pro build and checkout are released. VAT is added at checkout. The free WordPress.org download is open; paid checkout is not open yet.",
+    "faq.a8": "$49 per year for a 1-site license and $99 per year for a 5-site license, in USD, excluding VAT — on sale now. Pro 1.0.2 is available through the Freemius checkout links on this page. VAT is added at checkout. A 14-day refund policy applies. The free WordPress.org download is open as before.",
     "faq.q9": "Does one license cover a WordPress Multisite network?",
-    "faq.a9": "In v1.0.0, network-wide activation — bulk activation across a Multisite network, or a single-site bypass of it — is not officially supported or verified. The plan's site limit applies to each activated store or site.",
+    "faq.a9": "In v1.0.2, network-wide activation — bulk activation across a Multisite network, or a single-site bypass of it — is not officially supported or verified. The plan's site limit applies to each activated store or site.",
     "faq.q10": "Do staging sites count toward the site limit?",
-    "faq.a10": "Staging is allowed. Planned — to be confirmed after Freemius SDK integration and store opening. Sites on domains matching Freemius's recognized staging and development patterns are excluded from your site count: the TLDs <code>*.dev</code>, <code>*.dev.cc</code>, <code>*.test</code>, <code>*.local</code>, <code>*.staging</code>, <code>*.example</code>, <code>*.invalid</code>; the subdomains <code>local.*</code>, <code>dev.*</code>, <code>test.*</code>, <code>stage.*</code>, <code>staging.*</code>, <code>stagingN.*</code>; around 20 host-specific patterns such as <code>*.wpengine.com</code>, <code>staging-*.kinsta.com</code>, <code>*.myftpupload.com</code>, <code>*.cloudwaysapps.com</code>; and <code>localhost</code> on any port. Any other domain counts toward your plan's site limit.",
+    "faq.a10": "Staging is allowed. Domains matching Freemius's recognized staging and development patterns are excluded from your site count: the TLDs <code>*.dev</code>, <code>*.dev.cc</code>, <code>*.test</code>, <code>*.local</code>, <code>*.staging</code>, <code>*.example</code>, <code>*.invalid</code>; the subdomains <code>local.*</code>, <code>dev.*</code>, <code>test.*</code>, <code>stage.*</code>, <code>staging.*</code>, <code>stagingN.*</code>; around 20 host-specific patterns such as <code>*.wpengine.com</code>, <code>staging-*.kinsta.com</code>, <code>*.myftpupload.com</code>, <code>*.cloudwaysapps.com</code>; and <code>localhost</code> on any port. Any other domain counts toward your plan's site limit.",
     "faq.q11": "Can an agency use the license on client sites?",
     "faq.a11": "Yes — with each client's consent and within your site limit, for management activation. Sharing your license key with clients, resale, or transferring ownership is not included by default.",
     "faq.q12": "Will upgrading from Free to Pro lose my data?",
@@ -1288,7 +1289,7 @@
     "faq.q14": "Can I export or delete a customer's quote data for privacy requests?",
     "faq.a14": "Yes. The free core includes WordPress personal data export and erase support, so quote data tied to a customer can be handled through the standard WordPress privacy tools.",
     "faq.q15": "Where is my data stored?",
-    "faq.a15": "Quote and pricing data stays in your own WordPress database. Once the Freemius store is live, license activation, updates, and optional usage analytics will communicate with Freemius (freemius.com); you can skip or revoke analytics consent at any time.",
+    "faq.a15": "Quote and pricing data stays in your own WordPress database. License activation, updates and optional usage analytics communicate with Freemius (freemius.com); you can skip or revoke analytics consent at any time.",
     "faq.q16": "What support is included?",
     "faq.a16": "Free Core support is provided through the WordPress.org support forum. Paid Pro licenses include email support for 1 year, while the license is active. Have a compatibility issue? Email support is included with every active Pro license.",
     "cl.label": "Changelog",
@@ -1316,20 +1317,20 @@
     "cl.v010.i6": "Privacy tools: WordPress personal data export and erase support for quote data.",
     "cl.pro.h": "AccountQuote Pro · Add-on",
     "cl.pro.badge": "Freemius",
-    "cl.v100.badge": "Planned Pro 1.0.0 release · not on sale yet",
-    "cl.v100.date": "Requires Free Core 0.1.0+ and WooCommerce",
+    "cl.v100.badge": "Live · on sale now (Freemius)",
+    "cl.v100.date": "Released December 27, 2026 · Freemius · requires Free Core 0.1.0+ and WooCommerce",
     "cl.v100.i1": "<code>accepted</code> / <code>expired</code> quote statuses &amp; expiry date workflow.",
     "cl.v100.i2": "Quote-to-order conversion for <code>accepted</code>, unexpired quotes, with duplicate-order protection.",
     "cl.v100.i3": "Shipping confirmation guard: <code>on-hold</code> order with a shipping-review flag and order note; payment blocked until the shipping cost is confirmed; explicit FREE action for free shipping; saved address required for shipping-required products (virtual products may convert for guests).",
     "cl.v100.i4": "PDF quote export.",
     "cl.v100.i5": "Per-account fixed pricing.",
     "cl.v100.i6": "CSV export.",
-    "cl.v100.i7": "Freemius licensing (planned): Pro · 1 Site ($49/yr) and Pro · 5 Sites ($99/yr), excl. VAT — planned pricing, final after the final Pro build and checkout are released; 1 year of updates and email support; <code>allow</code> mode after the license term ends.",
-    "cl.v100.i8": "WordPress Multisite network-wide activation (bulk activation across a network, or a single-site bypass of it) is not officially supported or verified in v1.0.0; the plan's site limit applies to each activated store or site.",
+    "cl.v100.i7": "Freemius licensing: Pro · 1 Site ($49/yr) and Pro · 5 Sites ($99/yr), excl. VAT — on sale now; 1 year of updates and email support; 14-day refund policy; <code>allow</code> mode after the license term ends.",
+    "cl.v100.i8": "WordPress Multisite network-wide activation (bulk activation across a network, or a single-site bypass of it) is not officially supported or verified in v1.0.2; the plan's site limit applies to each activated store or site.",
     "ft.brand": "<strong>JWON Company</strong> · Lean tools that do one B2B job cleanly.",
-    "ft.support": "Support: Free Core — WordPress.org support forum · Pro — email · Refund terms will be shown at Freemius checkout after the store opens",
-    "ft.mor": "Payments, tax and invoices will be handled by Freemius (Merchant of Record) once the store opens. VAT is added at checkout.",
-    "ft.meta": "AccountQuote for WooCommerce · Product page last updated December 26, 2026 ·",
+    "ft.support": "Support: Free Core — WordPress.org support forum · Pro — email · 14-day refund policy (terms at Freemius checkout)",
+    "ft.mor": "Payments, tax and invoices are handled by Freemius (Merchant of Record). VAT is added at checkout.",
+    "ft.meta": "AccountQuote for WooCommerce · Product page last updated December 27, 2026 ·",
     "ft.linkHome": "JWON Company home",
     "ft.linkProduct": "Product overview",
     "ft.linkCompare": "Market comparison",
@@ -1337,7 +1338,7 @@
   },
   "ko": {
     "meta.title": "AccountQuote — 우커머스 계정별 B2B 가격·견적 요청 플러그인",
-    "meta.desc": "우커머스 AccountQuote: 무료 Core 0.1.2(WordPress.org 무료 배포)로 계정별 B2B 할인·견적 요청, 계획된 Pro는 견적–주문 전환·PDF 견적서·CSV 내보내기.",
+    "meta.desc": "우커머스 AccountQuote: 무료 Core 0.1.2(WordPress.org 무료 배포)로 계정별 B2B 할인·견적 요청, Pro 1.0.2 판매 중 — 견적–주문 전환·PDF·CSV.",
     "lang.label": "언어",
     "nav.home": "JWON Company 홈",
     "nav.product": "제품",
@@ -1355,7 +1356,7 @@
     "hero.cta2": "가격 보기",
     "hero.s1": "<strong>무료 Core 0.1.2</strong> — WordPress.org 공개 중",
     "hero.s2": "<strong>WordPress 6.5+ · PHP 7.4+ · WooCommerce</strong>",
-    "hero.s3": "<strong>Pro 1.0.0</strong> — 판매 전 계획 버전 · 최종 Pro 빌드·체크아웃 오픈 준비 중",
+    "hero.s3": "<strong>Pro 1.0.2</strong> — 판매 중 · 연 $49(1사이트) · 연 $99(5사이트)",
     "ov.label": "제품 개요",
     "ov.h2": "AccountQuote for WooCommerce",
     "ov.lead": "소매용 결제 흐름은 그대로 두고, B2B 구매자에게 계정별 할인과 정리된 견적–주문 파이프라인을 제공합니다.",
@@ -1378,9 +1379,9 @@
     "glance.k3": "무료 Core",
     "glance.v3": "0.1.2 · WordPress.org 공개 중",
     "glance.k4": "Pro 애드온",
-    "glance.v4": "1.0.0",
+    "glance.v4": "1.0.2",
     "glance.k5": "Pro 가격",
-    "glance.v5": "연 $49(1사이트) · 연 $99(5사이트), 부가세 별도 — 판매 전 계획 가격, 최종 Pro 빌드·체크아웃 오픈 후 최종 확정(아직 판매 전)",
+    "glance.v5": "연 $49(1사이트) · 연 $99(5사이트), 부가세 별도 — Freemius 결제 화면에서 판매 중 · 14일 환불 정책",
     "glance.k6": "요구 사항",
     "glance.v6": "WooCommerce · Pro는 무료 Core 0.1.0 이상",
     "glance.k7": "결제",
@@ -1409,7 +1410,7 @@
     "free.f7t": "정상가 취소선(0.1.1)",
     "free.f7b": "— 세일가가 없는 단일·가변 상품에서, 계정별 할인가 옆에 정상가를 취소선으로 함께 보여줍니다. 0.1.1부터 포함됩니다.",
     "pro.h": "Pro 애드온",
-    "pro.badge": "1.0.0 · 판매 전 계획 버전(미판매)",
+    "pro.badge": "1.0.2 · 판매 중",
     "pro.sub": "견적–주문 자동화, 내보내기, 라이선스를 더합니다. AccountQuote 무료 Core 0.1.0 이상과 WooCommerce가 필요합니다.",
     "pro.f1t": "<code>Accepted</code> / <code>Expired</code> 견적 상태 및 만료일 워크플로",
     "pro.f1b": "— Pro가 <code>accepted</code>·<code>expired</code> 견적 상태와 만료일(유효기간) 워크플로를 더합니다. 주문 전환 단계가 기대는 상태입니다.",
@@ -1426,7 +1427,7 @@
     "pro.f7t": "1년 업데이트 및 이메일 지원",
     "pro.f7b": "— 라이선스 기간이 끝나면 Pro는 <code>allow</code> 모드로 남습니다. 설치된 Pro 기능과 데이터는 계속 작동하고, 플러그인 업데이트와 이메일 지원은 종료되며, 갱신하면 다시 제공됩니다.",
     "pro.f8t": "Freemius 결제 및 약관",
-    "pro.f8b": "— 최종 Pro 빌드와 체크아웃이 오픈되면 결제·세금·인보이스는 Freemius(Merchant of Record)가 처리합니다. 환불 약관은 판매 개시 후 Freemius 결제 화면에 안내됩니다.",
+    "pro.f8b": "— 결제·세금·인보이스는 Freemius(Merchant of Record)가 처리합니다. 14일 환불 정책이 적용되며, 자세한 약관은 Freemius 결제 화면과 구매 영수증에 표시됩니다.",
     "fcmp.label": "기능 비교",
     "fcmp.th1": "기능",
     "fcmp.th2": "무료 Core",
@@ -1450,8 +1451,8 @@
     "cell.oneyear": "1년",
     "pr.label": "가격",
     "pr.h2": "단순하고 투명한 가격",
-    "pr.lead": "무료 Core 플러그인으로 시작하세요(WordPress.org 무료 배포 중). 아래 Pro 가격은 출시 전 계획 가격이며 현재 판매되는 가격이 아닙니다. 최종 Pro 빌드와 체크아웃이 오픈되면 최종 확정되며, 그때부터 판매가 시작됩니다. 환불 약관은 판매 개시 후 Freemius 결제 화면에 안내됩니다.",
-    "pr.planned": "판매 전 계획 가격 · 아직 판매하지 않음",
+    "pr.lead": "무료 Core 플러그인으로 시작하세요(WordPress.org 무료 배포 중). Pro 1.0.2는 지금 Freemius 결제 화면에서 판매 중입니다. 1사이트 연 $49, 5사이트 연 $99(부가세 별도). 결제·세금·인보이스는 Freemius(Merchant of Record)가 처리하며, 14일 환불 정책이 결제 화면에 표시된 약관에 따라 적용됩니다.",
+    "pr.live": "판매 중 · 14일 환불 정책",
     "pr.vat": "부가세 별도",
     "pr.c1.title": "무료 Core",
     "pr.c1.small": "Core 플러그인",
@@ -1466,7 +1467,7 @@
     "pr.c1.cta": "무료 Core 다운로드",
     "pr.c2.title": "Pro · 1사이트",
     "pr.c2.small": "/ 년",
-    "pr.c2.desc": "승인·만료 견적 상태와 만료일 워크플로, 견적–주문 전환(수락·유효 견적), PDF 견적서, 계정별 고정가, CSV 내보내기. 판매 전 계획 가격이며 최종 Pro 빌드·체크아웃 오픈 후 최종 확정됩니다. 환불 약관은 판매 개시 후 Freemius 결제 화면에 안내됩니다.",
+    "pr.c2.desc": "승인·만료 견적 상태와 만료일 워크플로, 견적–주문 전환(수락·유효 견적), PDF 견적서, 계정별 고정가, CSV 내보내기. 1사이트 · 연 $49, 부가세 별도. 14일 환불 정책, 결제·인보이스는 Freemius가 처리합니다.",
     "pr.c2.l1": "무료 Core의 모든 기능",
     "pr.c2.l2": "승인·만료 견적 상태 및 만료일 워크플로",
     "pr.c2.l3": "견적–주문 전환(수락·유효 견적)",
@@ -1476,25 +1477,25 @@
     "pr.c2.l7": "CSV 내보내기",
     "pr.c2.l8": "1년 업데이트 및 이메일 지원",
     "pr.c2.l9": "라이선스 기간 이후에도 Pro는 <code>allow</code> 모드 유지",
-    "pr.c2.cta": "판매 전 · 최종 Pro 빌드·체크아웃 오픈 준비 중",
+    "pr.c2.cta": "Pro · 1사이트 구매 — 연 $49",
     "pr.c3.title": "Pro · 5사이트",
-    "pr.c3.desc": "에이전시와 다중 스토어 운영자를 위한 플랜. 판매 전 계획 가격이며 최종 Pro 빌드·체크아웃 오픈 후 최종 확정됩니다. 환불 약관은 판매 개시 후 Freemius 결제 화면에 안내됩니다.",
+    "pr.c3.desc": "에이전시와 다중 스토어 운영자를 위한 플랜. 최대 5사이트 · 연 $99, 부가세 별도. 1년 업데이트와 이메일 지원, 14일 환불 정책.",
     "pr.c3.l1": "Pro · 1사이트의 모든 기능",
     "pr.c3.l2": "WooCommerce 사이트 최대 5개",
     "pr.c3.l3": "1년 업데이트 및 이메일 지원",
     "pr.c3.l4": "라이선스 기간 이후에도 Pro는 <code>allow</code> 모드 유지",
-    "pr.c3.cta": "판매 전 · 최종 Pro 빌드·체크아웃 오픈 준비 중",
-    "pr.note1": "아직 판매 전입니다. 유료 결제는 최종 Pro 빌드와 체크아웃이 오픈된 뒤에만 열리며, WordPress.org 무료 다운로드는 지금 열려 있습니다. 지원 채널: 무료 Core — WordPress.org 지원 포럼, Pro — 이메일 지원.",
-    "pr.note2": "최종 Pro 빌드와 체크아웃이 오픈되면 결제·세금·인보이스는 판매 대행사(Merchant of Record)인 Freemius가 처리하며, 그때부터 환불 약관이 Freemius 결제 화면에 안내됩니다. 부가세는 결제 시 추가됩니다.",
-    "pr.note3": "Pro 요금제에는 1년 업데이트와 이메일 지원이 포함됩니다. 라이선스 기간이 끝나면 Pro는 <code>allow</code> 모드로 남아 설치된 Pro 기능과 데이터는 계속 작동하고, 플러그인 업데이트와 이메일 지원은 종료되며 갱신하면 다시 제공됩니다. 갱신 요금은 스토어 개설 후 Freemius 결제 약관을 따르며, 계획 가격이 그대로 유지되지는 않습니다. 스테이징은 허용됩니다. Freemius가 인식하는 스테이징 패턴에 맞는 도메인만 사이트 수에서 제외되며, 그 밖의 도메인은 플랜의 사이트 한도에 포함됩니다(계획 사항 — Freemius SDK 통합·스토어 개설 후 확인 예정). WordPress 멀티사이트 네트워크 전체 활성화(네트워크 일괄 활성화 또는 이를 우회하는 단일 사이트 활성화)는 v1.0.0에서 공식 지원하거나 검증하지 않았습니다. 플랜의 사이트 한도는 활성화된 스토어 또는 사이트마다 적용됩니다.",
+    "pr.c3.cta": "Pro · 5사이트 구매 — 연 $99",
+    "pr.note1": "Pro 1.0.2는 지금 Freemius 결제 화면에서 판매 중입니다(Single 연 $49 · 5사이트 연 $99, 부가세 별도). WordPress.org 무료 다운로드는 전과 같이 열려 있습니다. 지원 채널: 무료 Core — WordPress.org 지원 포럼, Pro — 이메일 지원.",
+    "pr.note2": "결제·세금·인보이스는 판매 대행사(Merchant of Record)인 Freemius가 처리합니다. 14일 환불 정책이 Freemius 결제 화면과 구매 영수증에 안내된 약관에 따라 적용됩니다. 부가세는 결제 시 추가됩니다.",
+    "pr.note3": "Pro 요금제에는 1년 업데이트와 이메일 지원이 포함됩니다. 라이선스 기간이 끝나면 Pro는 <code>allow</code> 모드로 남아 설치된 Pro 기능과 데이터는 계속 작동하고, 플러그인 업데이트와 이메일 지원은 종료되며 갱신하면 다시 제공됩니다. 갱신 요금은 Freemius 결제 약관을 따릅니다. 스테이징은 허용됩니다. Freemius가 인식하는 스테이징·개발 패턴에 맞는 도메인은 사이트 한도에 포함되지 않으며, 그 밖의 도메인은 플랜의 사이트 한도에 포함됩니다. WordPress 멀티사이트 네트워크 전체 활성화(네트워크 일괄 활성화 또는 이를 우회하는 단일 사이트 활성화)는 v1.0.2에서 공식 지원하거나 검증하지 않았습니다. 플랜의 사이트 한도는 활성화된 스토어 또는 사이트마다 적용됩니다.",
     "cmp.label": "시장 비교",
     "cmp.h2": "솔직한 가격: WooCommerce B2B 대안과 비교",
-    "cmp.lead": "2026년 12월 기준, 공개된 1사이트 연간 가격(미국 달러, 부가세 별도). AccountQuote의 $49는 출시 전 계획 가격이며 현재 판매가가 아닙니다.",
+    "cmp.lead": "2026년 12월 기준, 공개된 1사이트 연간 가격(미국 달러, 부가세 별도). AccountQuote Pro는 1사이트 연 $49로 현재 판매 중입니다.",
     "cmp.th1": "플러그인",
     "cmp.th2": "1사이트 / 연",
     "cmp.th3": "무료 Core",
     "cmp.th4": "제공 기능",
-    "cmp.p1": "$49 <small>판매 전 계획 가격, 부가세 별도</small>",
+    "cmp.p1": "$49 <small>부가세 별도</small>",
     "cmp.p2": "$69",
     "cmp.p3": "$129",
     "cmp.p4": "$199 <small>1년차 도입가</small>",
@@ -1507,7 +1508,7 @@
     "cmp.d3": "올인원 도매 패키지",
     "cmp.d4": "엔터프라이즈급 도매 패키지 전체",
     "cmp.d5": "여러 플러그인으로 구성된 도매 번들",
-    "cmp.note": "출처: webtoffee.com, getwholesalex.com, b2bkingplugin.com, wholesalesuiteplugin.com의 공개 가격 페이지(2026년 12월 확인). B2BKing·Wholesale Suite 금액은 1년차 도입가이며 갱신 시 정가로 전환됩니다. AccountQuote Pro의 갱신 요금도 스토어 개설 후 Freemius 결제 약관을 따르며, 계획 가격이 그대로 적용되지는 않습니다.",
+    "cmp.note": "출처: webtoffee.com, getwholesalex.com, b2bkingplugin.com, wholesalesuiteplugin.com의 공개 가격 페이지(2026년 12월 확인). B2BKing·Wholesale Suite 금액은 1년차 도입가이며 갱신 시 정가로 전환됩니다. AccountQuote Pro의 갱신 요금은 Freemius 결제 약관을 따릅니다.",
     "faq.label": "자주 묻는 질문",
     "faq.h2": "자주 묻는 질문",
     "faq.lead": "기능, 가격, 라이선스, 지원에 대한 솔직한 답변.",
@@ -1522,15 +1523,15 @@
     "faq.q5": "배송비가 자동으로 계산되거나 합산되나요?",
     "faq.a5": "아니요. 배송비는 자동으로 계산되거나 합산되지 않습니다. 견적에 배송이 필요한 상품이 포함되면 배송 검토 플래그와 주문 메모가 붙은 <code>on-hold</code> 주문으로 만들어지고, 배송비를 입력해 확인하기 전까지 결제가 막힙니다. 무료 배송이면 FREE 액션을 명시적으로 사용합니다. 배송이 필요한 상품이 포함된 견적에는 저장된 고객 주소가 필요하며, 가상 상품은 비회원도 전환할 수 있습니다. 배송비를 확인하면 주문이 <code>pending</code>으로 넘어가고 결제가 가능해집니다.",
     "faq.q6": "라이선스 기간이 끝나면 어떻게 되나요?",
-    "faq.a6": "Pro는 <code>allow</code>로 설정됩니다. 사이트에 이미 설치된 Pro 기능은 계속 작동하고 견적·가격 등 데이터도 그대로 남습니다. 라이선스 기간이 끝나면 플러그인 업데이트와 이메일 지원이 종료되고, 갱신하면 다시 제공됩니다. 갱신 요금은 스토어 개설 후 Freemius 결제 약관을 따르며, 계획 가격으로 유지되지 않습니다.",
+    "faq.a6": "Pro는 <code>allow</code>로 설정됩니다. 사이트에 이미 설치된 Pro 기능은 계속 작동하고 견적·가격 등 데이터도 그대로 남습니다. 라이선스 기간이 끝나면 플러그인 업데이트와 이메일 지원이 종료되고, 갱신하면 다시 제공됩니다. 갱신 요금은 Freemius 결제 약관을 따릅니다.",
     "faq.q7": "환불 정책은 어떻게 되나요?",
-    "faq.a7": "환불 약관은 최종 Pro 빌드와 체크아웃이 오픈되어 판매가 시작된 뒤 Freemius 결제 화면에 안내됩니다. 현재는 Pro가 판매 전입니다. 판매 개시 이후의 결제·세금·인보이스·환불 가능 여부는 판매 대행사(Merchant of Record)인 Freemius가 결제 화면과 구매 영수증에 안내된 약관에 따라 처리합니다.",
+    "faq.a7": "Pro에는 14일 환불 정책이 적용됩니다. 결제·세금·인보이스·환불 가능 여부는 판매 대행사(Merchant of Record)인 Freemius가 결제 화면과 구매 영수증에 안내된 약관에 따라 처리합니다.",
     "faq.q8": "Pro 가격은 얼마인가요?",
-    "faq.a8": "1사이트 라이선스는 연 $49, 5사이트 라이선스는 연 $99이며 미국 달러 기준 부가세 별도입니다. 다만 이는 출시 전 계획 가격으로, 현재 판매되는 가격이 아닙니다. 최종 Pro 빌드와 체크아웃이 오픈되어야 최종 확정되고 판매가 시작됩니다. 부가세는 결제 시 추가됩니다. WordPress.org 무료 다운로드는 열렸고, 유료 결제는 아직 열리지 않았습니다.",
+    "faq.a8": "1사이트 라이선스는 연 $49, 5사이트 라이선스는 연 $99이며 미국 달러 기준 부가세 별도입니다. 지금 판매 중이며, 이 페이지의 Freemius 결제 화면 링크로 Pro 1.0.2를 구매할 수 있습니다. 부가세는 결제 시 추가되며 14일 환불 정책이 적용됩니다. WordPress.org 무료 다운로드는 전과 같이 열려 있습니다.",
     "faq.q9": "라이선스 하나로 WordPress 멀티사이트 네트워크 전체를 쓸 수 있나요?",
-    "faq.a9": "v1.0.0에서 네트워크 전체 활성화, 즉 멀티사이트 네트워크 일괄 활성화나 이를 우회하는 단일 사이트 활성화는 공식 지원하거나 검증하지 않았습니다. 플랜의 사이트 한도는 활성화된 스토어 또는 사이트마다 적용됩니다.",
+    "faq.a9": "v1.0.2에서 네트워크 전체 활성화, 즉 멀티사이트 네트워크 일괄 활성화나 이를 우회하는 단일 사이트 활성화는 공식 지원하거나 검증하지 않았습니다. 플랜의 사이트 한도는 활성화된 스토어 또는 사이트마다 적용됩니다.",
     "faq.q10": "스테이징 사이트도 사이트 한도에 포함되나요?",
-    "faq.a10": "스테이징은 허용됩니다. 계획 사항 — Freemius SDK 통합·스토어 개설 후 확인 예정입니다. Freemius가 인정하는 스테이징·개발 패턴에 맞는 도메인의 사이트는 사이트 수에서 제외됩니다. 해당 패턴은 TLD <code>*.dev</code>, <code>*.dev.cc</code>, <code>*.test</code>, <code>*.local</code>, <code>*.staging</code>, <code>*.example</code>, <code>*.invalid</code> 7종, 서브도메인 <code>local.*</code>, <code>dev.*</code>, <code>test.*</code>, <code>stage.*</code>, <code>staging.*</code>, <code>stagingN.*</code> 6종, <code>*.wpengine.com</code>, <code>staging-*.kinsta.com</code>, <code>*.myftpupload.com</code>, <code>*.cloudwaysapps.com</code> 등 호스팅 전용 패턴 20여 종, 그리고 포트와 무관한 <code>localhost</code>입니다. 그 밖의 도메인은 플랜의 사이트 한도에 포함됩니다.",
+    "faq.a10": "스테이징은 허용됩니다. Freemius가 인정하는 스테이징·개발 패턴에 맞는 도메인의 사이트는 사이트 수에서 제외됩니다. 해당 패턴은 TLD <code>*.dev</code>, <code>*.dev.cc</code>, <code>*.test</code>, <code>*.local</code>, <code>*.staging</code>, <code>*.example</code>, <code>*.invalid</code> 7종, 서브도메인 <code>local.*</code>, <code>dev.*</code>, <code>test.*</code>, <code>stage.*</code>, <code>staging.*</code>, <code>stagingN.*</code> 6종, <code>*.wpengine.com</code>, <code>staging-*.kinsta.com</code>, <code>*.myftpupload.com</code>, <code>*.cloudwaysapps.com</code> 등 호스팅 전용 패턴 20여 종, 그리고 포트와 무관한 <code>localhost</code>입니다. 그 밖의 도메인은 플랜의 사이트 한도에 포함됩니다.",
     "faq.q11": "에이전시가 고객 사이트에 라이선스를 쓸 수 있나요?",
     "faq.a11": "네. 고객 각각의 동의가 있고 사이트 한도 안에서라면 관리 목적으로 활성화할 수 있습니다. 라이선스 키를 고객과 공유하거나 재판매, 소유권 이전하는 것은 기본적으로 포함되지 않습니다.",
     "faq.q12": "무료에서 Pro로 업그레이드하면 데이터가 사라지나요?",
@@ -1540,7 +1541,7 @@
     "faq.q14": "개인정보 요청에 따라 고객의 견적 데이터를 내보내거나 삭제할 수 있나요?",
     "faq.a14": "네. 무료 Core에 WordPress 개인정보 내보내기·삭제 지원이 포함되어 있어, 고객과 연결된 견적 데이터를 WordPress 표준 개인정보 도구로 처리할 수 있습니다.",
     "faq.q15": "데이터는 어디에 저장되나요?",
-    "faq.a15": "견적과 가격 데이터는 고객님의 WordPress 데이터베이스에 남습니다. Freemius 스토어가 개설되면 라이선스 활성화, 업데이트, 선택적 사용 통계가 Freemius(freemius.com)와 통신할 예정이며, 통계 동의는 언제든 거부하거나 철회할 수 있습니다.",
+    "faq.a15": "견적과 가격 데이터는 고객님의 WordPress 데이터베이스에 남습니다. 라이선스 활성화, 업데이트, 선택적 사용 통계는 Freemius(freemius.com)와 통신하며, 통계 동의는 언제든 거부하거나 철회할 수 있습니다.",
     "faq.q16": "어떤 지원이 포함되나요?",
     "faq.a16": "무료 Core 지원은 WordPress.org 지원 포럼에서 제공됩니다. 유료 Pro 라이선스에는 라이선스가 활성 상태인 동안 1년 이메일 지원이 포함됩니다. 호환성 문제가 있으신가요? 활성 Pro 라이선스에는 이메일 지원이 포함됩니다.",
     "cl.label": "변경 이력",
@@ -1568,20 +1569,20 @@
     "cl.v010.i6": "개인정보 도구: 견적 데이터에 대한 WordPress 개인정보 내보내기·삭제 지원.",
     "cl.pro.h": "AccountQuote Pro · 애드온",
     "cl.pro.badge": "Freemius",
-    "cl.v100.badge": "출시 예정 Pro 1.0.0 · 아직 판매 전",
-    "cl.v100.date": "무료 Core 0.1.0 이상 및 WooCommerce 필요",
+    "cl.v100.badge": "출시 · 판매 중 (Freemius)",
+    "cl.v100.date": "2026년 12월 27일 출시 · Freemius · 무료 Core 0.1.0 이상 및 WooCommerce 필요",
     "cl.v100.i1": "<code>accepted</code> / <code>expired</code> 견적 상태 및 만료일 워크플로.",
     "cl.v100.i2": "<code>accepted</code>·미만료 견적의 견적–주문 전환: 중복 주문 차단.",
     "cl.v100.i3": "배송비 확인 절차: 배송 검토 플래그와 주문 메모가 붙은 <code>on-hold</code> 주문, 배송비 확인 전 결제 차단, 무료 배송 시 FREE 액션, 배송 필요 상품은 저장된 주소 필요(가상 상품은 비회원 전환 가능).",
     "cl.v100.i4": "PDF 견적서 내보내기.",
     "cl.v100.i5": "계정별 고정가.",
     "cl.v100.i6": "CSV 내보내기.",
-    "cl.v100.i7": "Freemius 라이선스(계획): Pro · 1사이트(연 $49), Pro · 5사이트(연 $99), 부가세 별도. 판매 전 계획 가격으로 최종 Pro 빌드·체크아웃 오픈 후 최종 확정됩니다. 1년 업데이트 및 이메일 지원, 라이선스 기간 종료 후 <code>allow</code> 모드.",
-    "cl.v100.i8": "WordPress 멀티사이트 네트워크 전체 활성화(네트워크 일괄 활성화 또는 이를 우회하는 단일 사이트 활성화)는 v1.0.0에서 공식 지원하거나 검증하지 않았습니다. 플랜의 사이트 한도는 활성화된 스토어 또는 사이트마다 적용됩니다.",
+    "cl.v100.i7": "Freemius 라이선스: Pro · 1사이트(연 $49), Pro · 5사이트(연 $99), 부가세 별도 — 현재 판매 중. 1년 업데이트 및 이메일 지원, 14일 환불 정책, 라이선스 기간 종료 후 <code>allow</code> 모드.",
+    "cl.v100.i8": "WordPress 멀티사이트 네트워크 전체 활성화(네트워크 일괄 활성화 또는 이를 우회하는 단일 사이트 활성화)는 v1.0.2에서 공식 지원하거나 검증하지 않았습니다. 플랜의 사이트 한도는 활성화된 스토어 또는 사이트마다 적용됩니다.",
     "ft.brand": "<strong>JWON Company</strong> · B2B 업무 하나를 제대로 해결하는 군더더기 없는 도구.",
-    "ft.support": "지원: 무료 Core — WordPress.org 지원 포럼 · Pro — 이메일 · 환불 약관은 판매 개시 후 Freemius 결제 화면에 안내",
-    "ft.mor": "결제·세금·인보이스는 Freemius 스토어가 개설되면 판매 대행사(Merchant of Record)인 Freemius가 처리하며, 부가세는 결제 시 추가됩니다.",
-    "ft.meta": "AccountQuote for WooCommerce · 제품 페이지 최종 업데이트 2026년 12월 26일 ·",
+    "ft.support": "지원: 무료 Core — WordPress.org 지원 포럼 · Pro — 이메일 · 14일 환불 정책(Freemius 결제 화면 약관)",
+    "ft.mor": "결제·세금·인보이스는 판매 대행사(Merchant of Record)인 Freemius가 처리하며, 부가세는 결제 시 추가됩니다.",
+    "ft.meta": "AccountQuote for WooCommerce · 제품 페이지 최종 업데이트 2026년 12월 27일 ·",
     "ft.linkHome": "JWON Company 홈",
     "ft.linkProduct": "제품 개요",
     "ft.linkCompare": "시장 비교",
@@ -1589,7 +1590,7 @@
   },
   "ja": {
     "meta.title": "AccountQuote — WooCommerce見積依頼・アカウント別B2B価格",
-    "meta.desc": "WooCommerce用AccountQuote。無料Core 0.1.2（WordPress.orgで無料公開中）でアカウント別B2B割引と見積依頼、計画中のProで見積〜受注変換・PDF見積書・CSVエクスポート。",
+    "meta.desc": "WooCommerce用AccountQuote。無料Core 0.1.2（WordPress.orgで無料公開中）でアカウント別B2B割引と見積依頼、Pro 1.0.2は販売中 — 見積〜受注変換・PDF・CSV。",
     "lang.label": "言語",
     "nav.home": "JWON Company ホーム",
     "nav.product": "製品",
@@ -1607,7 +1608,7 @@
     "hero.cta2": "価格を見る",
     "hero.s1": "<strong>無料Core 0.1.2</strong> — WordPress.orgで公開中",
     "hero.s2": "<strong>WordPress 6.5+ · PHP 7.4+ · WooCommerce が必要</strong>",
-    "hero.s3": "<strong>Pro 1.0.0</strong> — 販売前の計画版 · 最終Proビルド・チェックアウト準備中",
+    "hero.s3": "<strong>Pro 1.0.2</strong> — 販売中 · 年$49(1サイト) · 年$99(5サイト)",
     "ov.label": "製品概要",
     "ov.h2": "AccountQuote for WooCommerce",
     "ov.lead": "小売向けの決済フローはそのままに、B2Bバイヤーにはアカウント別割引と、すっきりとした見積〜受注のパイプラインを提供します。",
@@ -1630,9 +1631,9 @@
     "glance.k3": "無料Core",
     "glance.v3": "0.1.2 · WordPress.orgで公開中",
     "glance.k4": "Proアドオン",
-    "glance.v4": "1.0.0",
+    "glance.v4": "1.0.2",
     "glance.k5": "Pro価格",
-    "glance.v5": "年$49(1サイト) · 年$99(5サイト)、税別 — 販売前の計画価格。最終Proビルド・チェックアウト公開後に確定(現在は販売前)",
+    "glance.v5": "年$49(1サイト) · 年$99(5サイト)、税別 — Freemiusの購入手続き画面で販売中 · 14日間の返金ポリシー",
     "glance.k6": "要件",
     "glance.v6": "WooCommerce · Proは無料Core 0.1.0以上",
     "glance.k7": "決済",
@@ -1661,7 +1662,7 @@
     "free.f7t": "通常価格の取り消し線(0.1.1)",
     "free.f7b": "— セール価格のないシンプル商品・バリエーション商品で、アカウント別割引価格の隣に通常価格を取り消し線で表示します。0.1.1から含まれます。",
     "pro.h": "Proアドオン",
-    "pro.badge": "1.0.0 · 販売前の計画版(未販売)",
+    "pro.badge": "1.0.2 · 販売中",
     "pro.sub": "見積〜受注の自動化、エクスポート、ライセンスを追加します。AccountQuote無料Core 0.1.0以上とWooCommerceが必要です。",
     "pro.f1t": "<code>Accepted</code> / <code>Expired</code>の見積ステータスと有効期限ワークフロー",
     "pro.f1b": "— Proは<code>accepted</code>と<code>expired</code>の見積ステータス、および見積の有効期限(有効日)ワークフローを追加します。受注変換の前提となる状態です。",
@@ -1678,7 +1679,7 @@
     "pro.f7t": "1年間のアップデートとメールサポート",
     "pro.f7b": "— ライセンス期間が終了すると、Proは<code>allow</code>モードのままです。インストール済みのPro機能とデータは動作を続け、プラグインのアップデートとメールサポートは終了し、更新すると再開します。",
     "pro.f8t": "Freemiusの決済と規約",
-    "pro.f8b": "— 最終Proビルドとチェックアウトが公開されると、支払い・税金・請求書はFreemius(Merchant of Record)が処理します。返金規約は販売開始後、Freemiusの購入手続き画面に表示されます。",
+    "pro.f8b": "— 支払い・税金・請求書はFreemius(Merchant of Record)が処理します。14日間の返金ポリシーが適用され、条件はFreemiusの購入手続き画面と購入領収書に記載されます。",
     "fcmp.label": "機能比較",
     "fcmp.th1": "機能",
     "fcmp.th2": "無料Core",
@@ -1702,8 +1703,8 @@
     "cell.oneyear": "1年間",
     "pr.label": "価格",
     "pr.h2": "シンプルで透明な価格",
-    "pr.lead": "無料Coreプラグインから始められます(WordPress.orgで公開中)。以下のPro価格は販売前の計画価格であり、現在の販売価格ではありません。最終Proビルドとチェックアウトの公開が完了した時点で確定し、そこから販売を開始します。返金規約は販売開始後、Freemiusの購入手続き画面に表示されます。",
-    "pr.planned": "販売前の計画価格 · 現在は販売前",
+    "pr.lead": "無料Coreプラグインから始められます(WordPress.orgで公開中)。Pro 1.0.2は現在Freemiusの購入手続き画面で販売中です。1サイト年$49、5サイト年$99(税別)。支払い・税金・請求書はFreemius(Merchant of Record)が処理し、14日間の返金ポリシーが購入手続き画面に表示される条件で適用されます。",
+    "pr.live": "販売中 · 14日間の返金ポリシー",
     "pr.vat": "税別",
     "pr.c1.title": "無料Core",
     "pr.c1.small": "Coreプラグイン",
@@ -1718,7 +1719,7 @@
     "pr.c1.cta": "無料Coreをダウンロード",
     "pr.c2.title": "Pro · 1サイト",
     "pr.c2.small": "/ 年",
-    "pr.c2.desc": "承認・期限切れの見積ステータスと有効期限ワークフロー、見積〜受注変換、PDF見積書、アカウント別固定価格、CSVエクスポート。販売前の計画価格で、最終Proビルド・チェックアウト公開後に確定します。返金規約は販売開始後、Freemiusの購入手続き画面に表示されます。",
+    "pr.c2.desc": "承認・期限切れの見積ステータスと有効期限ワークフロー、見積〜受注変換、PDF見積書、アカウント別固定価格、CSVエクスポート。1サイト・年$49(税別)。14日間の返金ポリシー、支払い・請求書はFreemiusが処理します。",
     "pr.c2.l1": "無料Coreのすべての機能",
     "pr.c2.l2": "承認・期限切れの見積ステータスと有効期限ワークフロー",
     "pr.c2.l3": "見積〜受注変換(承認済み・有効期限内の見積)",
@@ -1728,25 +1729,25 @@
     "pr.c2.l7": "CSVエクスポート",
     "pr.c2.l8": "1年間のアップデートとメールサポート",
     "pr.c2.l9": "ライセンス期間後もProは<code>allow</code>モードを維持",
-    "pr.c2.cta": "販売前 · 最終Proビルド・チェックアウト準備中",
+    "pr.c2.cta": "Pro · 1サイトを購入 — 年$49",
     "pr.c3.title": "Pro · 5サイト",
-    "pr.c3.desc": "代理店・複数店舗の運営者向け。販売前の計画価格で、最終Proビルド・チェックアウト公開後に確定します。返金規約は販売開始後、Freemiusの購入手続き画面に表示されます。",
+    "pr.c3.desc": "代理店・複数店舗の運営者向け。最大5サイト・年$99(税別)。1年間のアップデートとメールサポート、14日間の返金ポリシー。",
     "pr.c3.l1": "Pro · 1サイトのすべての機能",
     "pr.c3.l2": "WooCommerceサイト最大5件",
     "pr.c3.l3": "1年間のアップデートとメールサポート",
     "pr.c3.l4": "ライセンス期間後もProは<code>allow</code>モードを維持",
-    "pr.c3.cta": "販売前 · 最終Proビルド・チェックアウト準備中",
-    "pr.note1": "現在は販売前です。有料決済は最終Proビルドとチェックアウトのリリース後にのみ開放され、WordPress.orgでの無料ダウンロードは公開済みです。サポート窓口: 無料Core — WordPress.org サポートフォーラム、Pro — メールサポート。",
-    "pr.note2": "最終Proビルドとチェックアウトが公開されると、支払い・税金・請求書はMerchant of RecordであるFreemiusが処理し、その時点から返金規約がFreemiusの購入手続き画面に表示されます。付加価値税は決済時に加算されます。",
-    "pr.note3": "Proプランには1年間のアップデートとメールサポートが含まれます。ライセンス期間が終了するとProは<code>allow</code>モードのままとなり、インストール済みのPro機能とデータは動作を続け、プラグインのアップデートとメールサポートは終了し、更新すると再開します。 更新料金はストア開設後のFreemiusの購入手続き規約に従い、計画価格のままとは限りません。ステージングは許可されます。Freemiusが認識するステージングのパターンに一致するドメインのみがサイト数から除外され、それ以外のドメインはプランのサイト上限に含まれます(計画中 — Freemius SDK統合およびストア開設後に確認予定)。WordPressマルチサイトのネットワーク全体での有効化(ネットワーク一括有効化、またはそれを回避する単一サイトの有効化)は、v1.0.0では公式にサポートも検証もされていません。プランのサイト上限は、有効化されたストアまたはサイトごとに適用されます。",
+    "pr.c3.cta": "Pro · 5サイトを購入 — 年$99",
+    "pr.note1": "Pro 1.0.2は現在Freemiusの購入手続き画面で販売中です(Single 年$49・5サイト年$99、税別)。WordPress.orgでの無料ダウンロードは従来どおり公開中です。サポート窓口: 無料Core — WordPress.org サポートフォーラム、Pro — メールサポート。",
+    "pr.note2": "支払い・税金・請求書はMerchant of RecordであるFreemiusが処理します。14日間の返金ポリシーがFreemiusの購入手続き画面と購入領収書に記載された条件で適用されます。付加価値税は決済時に加算されます。",
+    "pr.note3": "Proプランには1年間のアップデートとメールサポートが含まれます。ライセンス期間が終了するとProは<code>allow</code>モードのままとなり、インストール済みのPro機能とデータは動作を続け、プラグインのアップデートとメールサポートは終了し、更新すると再開します。更新料金はFreemiusの購入手続き規約に従います。ステージングは許可されます。Freemiusが認識するステージング・開発パターンに一致するドメインはサイト数に含まれず、それ以外のドメインはプランのサイト上限に含まれます。WordPressマルチサイトのネットワーク全体での有効化(ネットワーク一括有効化、またはそれを回避する単一サイトの有効化)は、v1.0.2では公式にサポートも検証もされていません。プランのサイト上限は、有効化されたストアまたはサイトごとに適用されます。",
     "cmp.label": "市場比較",
     "cmp.h2": "WooCommerceのB2B代替製品との、正直な価格比較",
-    "cmp.lead": "2026年12月時点で公開されている1サイトあたりの年間価格(米ドル・税別)。AccountQuoteの$49は販売前の計画価格であり、現在の販売価格ではありません。",
+    "cmp.lead": "2026年12月時点で公開されている1サイトあたりの年間価格(米ドル・税別)。AccountQuote Proは1サイト年$49で現在販売中です。",
     "cmp.th1": "プラグイン",
     "cmp.th2": "1サイト / 年",
     "cmp.th3": "無料Core",
     "cmp.th4": "含まれる機能",
-    "cmp.p1": "$49 <small>販売前の計画価格・税別</small>",
+    "cmp.p1": "$49 <small>税別</small>",
     "cmp.p2": "$69",
     "cmp.p3": "$129",
     "cmp.p4": "$199 <small>初年度導入価格</small>",
@@ -1759,7 +1760,7 @@
     "cmp.d3": "オールインワンの卸売スイート",
     "cmp.d4": "エンタープライズ向け卸売スイート一式",
     "cmp.d5": "複数プラグイン構成の卸売バンドル",
-    "cmp.note": "出典: webtoffee.com、getwholesalex.com、b2bkingplugin.com、wholesalesuiteplugin.com の各社公開価格ページ(2026年12月確認)。B2BKing と Wholesale Suite の金額は初年度の導入価格で、更新時は通常価格になります。 AccountQuote Proの更新料金も、ストア開設後のFreemiusの購入手続き規約に従い、計画価格がそのまま適用されるわけではありません。",
+    "cmp.note": "出典: webtoffee.com、getwholesalex.com、b2bkingplugin.com、wholesalesuiteplugin.com の各社公開価格ページ(2026年12月確認)。B2BKing と Wholesale Suite の金額は初年度の導入価格で、更新時は通常価格になります。AccountQuote Proの更新料金はFreemiusの購入手続き規約に従います。",
     "faq.label": "よくある質問",
     "faq.h2": "よくある質問",
     "faq.lead": "機能、価格、ライセンス、サポートについての率直な回答。",
@@ -1774,15 +1775,15 @@
     "faq.q5": "送料は自動で計算・加算されますか?",
     "faq.a5": "いいえ。送料は自動で計算・加算されません。送料が必要な商品を含む見積では、送料確認フラグと注文メモが付いた<code>on-hold</code>の受注が作成され、送料を入力して確認するまで支払いはブロックされます。送料無料の場合はFREEアクションを明示的に使います。送料が必要な商品を含む見積には保存済みの顧客住所が必要で、バーチャル商品はゲストでも変換できます。送料を確認すると受注は<code>pending</code>に移り、支払いが可能になります。",
     "faq.q6": "ライセンス期間が終了するとどうなりますか?",
-    "faq.a6": "Proは<code>allow</code>に設定されます。サイトにインストール済みのPro機能は動作を続け、見積や価格などのデータもそのまま残ります。ライセンス期間が終了するとプラグインのアップデートとメールサポートが終了し、更新すると再開します。 更新料金はストア開設後のFreemiusの購入手続き規約に従い、計画価格がそのまま適用されるわけではありません。",
+    "faq.a6": "Proは<code>allow</code>に設定されます。サイトにインストール済みのPro機能は動作を続け、見積や価格などのデータもそのまま残ります。ライセンス期間が終了するとプラグインのアップデートとメールサポートが終了し、更新すると再開します。更新料金はFreemiusの購入手続き規約に従います。",
     "faq.q7": "返金ポリシーはどうなっていますか?",
-    "faq.a7": "返金規約は、最終Proビルドとチェックアウトの公開・販売開始後にFreemiusの購入手続き画面に表示されます。現在Proはまだ販売前です。販売開始後の支払い・税金・請求書・返金の可否は、Merchant of RecordであるFreemiusが、購入手続き画面と購入領収書に示された規約に基づいて処理します。",
+    "faq.a7": "Proには14日間の返金ポリシーが適用されます。支払い・税金・請求書・返金の可否は、Merchant of RecordであるFreemiusが、購入手続き画面と購入領収書に示された規約に基づいて処理します。",
     "faq.q8": "Proの価格はいくらですか?",
-    "faq.a8": "1サイトライセンスは年$49、5サイトライセンスは年$99で、米ドル建て・税別です。ただしこれは販売前の計画価格であり、現在の販売価格ではありません。最終Proビルドとチェックアウトの公開が完了して初めて確定し、販売が開始されます。付加価値税は決済時に加算されます。WordPress.orgでの無料ダウンロードは公開済みで、有料決済はまだ公開していません。",
+    "faq.a8": "1サイトライセンスは年$49、5サイトライセンスは年$99で、米ドル建て・税別です。現在販売中で、このページのFreemius購入リンクからPro 1.0.2をご購入いただけます。付加価値税は決済時に加算され、14日間の返金ポリシーが適用されます。WordPress.orgでの無料ダウンロードは従来どおり公開中です。",
     "faq.q9": "1つのライセンスでWordPressマルチサイトのネットワーク全体をカバーできますか?",
-    "faq.a9": "v1.0.0では、ネットワーク全体での有効化、つまりマルチサイトネットワークの一括有効化やそれを回避する単一サイトの有効化は、公式にサポートも検証もされていません。プランのサイト上限は、有効化されたストアまたはサイトごとに適用されます。",
+    "faq.a9": "v1.0.2では、ネットワーク全体での有効化、つまりマルチサイトネットワークの一括有効化やそれを回避する単一サイトの有効化は、公式にサポートも検証もされていません。プランのサイト上限は、有効化されたストアまたはサイトごとに適用されます。",
     "faq.q10": "ステージングサイトもサイト数に含まれますか?",
-    "faq.a10": "ステージングは許可されます。計画中 — Freemius SDK統合およびストア開設後に確認予定です。Freemiusが認識するステージング・開発パターンに一致するドメインのサイトはサイト数から除外されます。対象はTLD <code>*.dev</code>, <code>*.dev.cc</code>, <code>*.test</code>, <code>*.local</code>, <code>*.staging</code>, <code>*.example</code>, <code>*.invalid</code>の7種、サブドメイン <code>local.*</code>, <code>dev.*</code>, <code>test.*</code>, <code>stage.*</code>, <code>staging.*</code>, <code>stagingN.*</code>の6種、<code>*.wpengine.com</code>, <code>staging-*.kinsta.com</code>, <code>*.myftpupload.com</code>, <code>*.cloudwaysapps.com</code>などホスティング専用パターン20種ほど、そしてポートを問わない<code>localhost</code>です。それ以外のドメインはプランのサイト上限に含まれます。",
+    "faq.a10": "ステージングは許可されます。Freemiusが認識するステージング・開発パターンに一致するドメインのサイトはサイト数から除外されます。対象はTLD <code>*.dev</code>, <code>*.dev.cc</code>, <code>*.test</code>, <code>*.local</code>, <code>*.staging</code>, <code>*.example</code>, <code>*.invalid</code>の7種、サブドメイン <code>local.*</code>, <code>dev.*</code>, <code>test.*</code>, <code>stage.*</code>, <code>staging.*</code>, <code>stagingN.*</code>の6種、<code>*.wpengine.com</code>, <code>staging-*.kinsta.com</code>, <code>*.myftpupload.com</code>, <code>*.cloudwaysapps.com</code>などホスティング専用パターン20種ほど、そしてポートを問わない<code>localhost</code>です。それ以外のドメインはプランのサイト上限に含まれます。",
     "faq.q11": "代理店がクライアントサイトでライセンスを使えますか?",
     "faq.a11": "はい。各クライアントの同意があり、サイト上限の範囲内であれば、管理目的で有効化できます。ライセンスキーのクライアントとの共有、再販売、所有権の移転は、標準では含まれません。",
     "faq.q12": "無料からProにアップグレードするとデータは失われますか?",
@@ -1792,7 +1793,7 @@
     "faq.q14": "プライバシー請求のために顧客の見積データをエクスポート・削除できますか?",
     "faq.a14": "はい。無料CoreにはWordPress個人データのエクスポートと削除の対応が含まれており、顧客に紐づく見積データをWordPress標準のプライバシーツールで処理できます。",
     "faq.q15": "データはどこに保存されますか?",
-    "faq.a15": "見積と価格のデータはお客様自身のWordPressデータベースに保存されます。Freemiusストアが開設されると、ライセンスの有効化、アップデート、任意の利用状況分析はFreemius(freemius.com)と通信する予定です。分析への同意はいつでも拒否・撤回できます。",
+    "faq.a15": "見積と価格のデータはお客様自身のWordPressデータベースに保存されます。ライセンスの有効化、アップデート、任意の利用状況分析はFreemius(freemius.com)と通信します。分析への同意はいつでも拒否・撤回できます。",
     "faq.q16": "どのようなサポートが含まれますか?",
     "faq.a16": "無料Coreのサポートは、WordPress.org サポートフォーラムで提供されます。有料Proライセンスには、ライセンスが有効な間、1年間のメールサポートが含まれます。互換性の問題がありますか?有効なProライセンスにはメールサポートが含まれます。",
     "cl.label": "変更履歴",
@@ -1820,20 +1821,20 @@
     "cl.v010.i6": "プライバシーツール: 見積データのWordPress個人データのエクスポートと削除への対応。",
     "cl.pro.h": "AccountQuote Pro · アドオン",
     "cl.pro.badge": "Freemius",
-    "cl.v100.badge": "計画中のPro 1.0.0リリース · 現在は販売前",
-    "cl.v100.date": "無料Core 0.1.0以上とWooCommerceが必要",
+    "cl.v100.badge": "リリース済み · 販売中 (Freemius)",
+    "cl.v100.date": "2026年12月27日リリース · Freemius · 無料Core 0.1.0以上とWooCommerceが必要",
     "cl.v100.i1": "<code>accepted</code> / <code>expired</code>の見積ステータスと有効期限ワークフロー。",
     "cl.v100.i2": "<code>accepted</code>で有効期限内の見積の見積〜受注変換: 重複受注の防止。",
     "cl.v100.i3": "送料確認のガード: 送料確認フラグと注文メモが付いた<code>on-hold</code>受注、送料確認までの支払いブロック、送料無料時のFREEアクション、送料が必要な商品には保存済み住所が必要(バーチャル商品はゲストでも変換可)。",
     "cl.v100.i4": "PDF見積書のエクスポート。",
     "cl.v100.i5": "アカウント別固定価格。",
     "cl.v100.i6": "CSVエクスポート。",
-    "cl.v100.i7": "Freemiusライセンス(計画): Pro · 1サイト(年$49)、Pro · 5サイト(年$99)、税別。販売前の計画価格で、最終Proビルド・チェックアウト公開後に確定します。1年間のアップデートとメールサポート、ライセンス期間終了後は<code>allow</code>モード。",
-    "cl.v100.i8": "WordPressマルチサイトのネットワーク全体での有効化(ネットワーク一括有効化、またはそれを回避する単一サイトの有効化)は、v1.0.0では公式にサポートも検証もされていません。プランのサイト上限は、有効化されたストアまたはサイトごとに適用されます。",
+    "cl.v100.i7": "Freemiusライセンス: Pro · 1サイト(年$49)、Pro · 5サイト(年$99)、税別 — 現在販売中。1年間のアップデートとメールサポート、14日間の返金ポリシー、ライセンス期間終了後は<code>allow</code>モード。",
+    "cl.v100.i8": "WordPressマルチサイトのネットワーク全体での有効化(ネットワーク一括有効化、またはそれを回避する単一サイトの有効化)は、v1.0.2では公式にサポートも検証もされていません。プランのサイト上限は、有効化されたストアまたはサイトごとに適用されます。",
     "ft.brand": "<strong>JWON Company</strong> · B2Bの一つの業務を、確実にこなす無駄のないツール。",
-    "ft.support": "サポート: 無料Core — WordPress.org サポートフォーラム · Pro — メール · 返金規約は販売開始後、Freemiusの購入手続き画面に表示",
-    "ft.mor": "支払い・税金・請求書はFreemiusストアの開設後にMerchant of Record(Freemius)が処理し、付加価値税は決済時に加算されます。",
-    "ft.meta": "AccountQuote for WooCommerce · 製品ページ最終更新 2026年12月26日 ·",
+    "ft.support": "サポート: 無料Core — WordPress.org サポートフォーラム · Pro — メール · 14日間の返金ポリシー(Freemiusの購入手続き画面の規約)",
+    "ft.mor": "支払い・税金・請求書はMerchant of Record(Freemius)が処理し、付加価値税は決済時に加算されます。",
+    "ft.meta": "AccountQuote for WooCommerce · 製品ページ最終更新 2026年12月27日 ·",
     "ft.linkHome": "JWON Company ホーム",
     "ft.linkProduct": "製品概要",
     "ft.linkCompare": "市場比較",
@@ -1841,7 +1842,7 @@
   },
   "es": {
     "meta.title": "AccountQuote — Precios B2B por cuenta y presupuesto a pedido",
-    "meta.desc": "Solicitudes de presupuesto y descuentos B2B por cuenta en WooCommerce. Core gratuito 0.1.2 ya en WordPress.org; Pro planificado: presupuesto a pedido.",
+    "meta.desc": "Solicitudes de presupuesto y descuentos B2B por cuenta en WooCommerce. Core 0.1.2 ya en WordPress.org; Pro 1.0.2 a la venta: presupuesto a pedido, PDF/CSV.",
     "lang.label": "Idioma",
     "nav.home": "Inicio de JWON Company",
     "nav.product": "Producto",
@@ -1859,7 +1860,7 @@
     "hero.cta2": "Ver precios",
     "hero.s1": "<strong>Core gratuito 0.1.2</strong> — publicado en WordPress.org",
     "hero.s2": "<strong>Requiere WordPress 6.5+ · PHP 7.4+ · WooCommerce</strong>",
-    "hero.s3": "<strong>Pro 1.0.0</strong> — versión planificada, no a la venta · build final de Pro y apertura del pago pendientes",
+    "hero.s3": "<strong>Pro 1.0.2</strong> — ya a la venta · 49 USD/año (1 sitio) · 99 USD/año (5 sitios)",
     "ov.label": "Descripción del producto",
     "ov.h2": "AccountQuote for WooCommerce",
     "ov.lead": "Mantenga intacto el proceso de compra minorista y ofrezca a sus clientes B2B descuentos por cuenta y un flujo ordenado de presupuesto a pedido.",
@@ -1882,9 +1883,9 @@
     "glance.k3": "Core gratuito",
     "glance.v3": "0.1.2 · publicado en WordPress.org",
     "glance.k4": "Complemento Pro",
-    "glance.v4": "1.0.0",
+    "glance.v4": "1.0.2",
     "glance.k5": "Precio Pro",
-    "glance.v5": "49 USD/año (1 sitio) · 99 USD/año (5 sitios), sin IVA — precio planificado, se confirma solo tras publicar el build final de Pro y abrir el pago (aún no a la venta)",
+    "glance.v5": "49 USD/año (1 sitio) · 99 USD/año (5 sitios), sin IVA — a la venta en el pago de Freemius · política de reembolso de 14 días",
     "glance.k6": "Requisitos",
     "glance.v6": "WooCommerce · Core gratuito 0.1.0 o superior para Pro",
     "glance.k7": "Pagos",
@@ -1913,7 +1914,7 @@
     "free.f7t": "Precio habitual tachado (0.1.1)",
     "free.f7b": "— En productos simples y variables sin precio de oferta, el precio habitual se muestra tachado junto al precio con descuento por cuenta. Incluido desde la versión 0.1.1.",
     "pro.h": "Complemento Pro",
-    "pro.badge": "1.0.0 · versión planificada, no a la venta",
+    "pro.badge": "1.0.2 · a la venta",
     "pro.sub": "Añade automatización de presupuesto a pedido, exportaciones y licencia. Requiere AccountQuote Core gratuito 0.1.0 o superior y WooCommerce.",
     "pro.f1t": "Estados de presupuesto <code>Accepted</code> / <code>Expired</code> y flujo de fecha de caducidad",
     "pro.f1b": "— Pro añade los estados de presupuesto <code>accepted</code> y <code>expired</code> y un flujo de fecha de caducidad (fecha de validez), los estados en los que se apoya la conversión.",
@@ -1930,7 +1931,7 @@
     "pro.f7t": "1 año de actualizaciones y soporte por correo",
     "pro.f7b": "— Al terminar el periodo de licencia, Pro permanece en modo <code>allow</code>: las funciones Pro instaladas y sus datos siguen funcionando; las actualizaciones del plugin y el soporte por correo finalizan; al renovar se restablecen.",
     "pro.f8t": "Pago y condiciones de Freemius",
-    "pro.f8b": "— Una vez publicado el build final de Pro y abierto el pago, los pagos, impuestos y facturas los gestionará Freemius (Merchant of Record). Las condiciones de reembolso se mostrarán al pagar en Freemius cuando la tienda abra.",
+    "pro.f8b": "— Los pagos, impuestos y facturas los gestiona Freemius (Merchant of Record). Se aplica una política de reembolso de 14 días según las condiciones mostradas al pagar en Freemius y en su recibo de compra.",
     "fcmp.label": "Comparativa de funciones",
     "fcmp.th1": "Función",
     "fcmp.th2": "Core gratuito",
@@ -1954,8 +1955,8 @@
     "cell.oneyear": "1 año",
     "pr.label": "Precios",
     "pr.h2": "Precios simples y transparentes",
-    "pr.lead": "Empiece con el plugin Core gratuito (disponible gratis en WordPress.org). Los precios Pro de abajo son precios planificados de preventa, no una oferta activa: se confirman solo cuando se publique el build final de Pro y se abra el pago, y la venta empieza entonces. Las condiciones de reembolso se mostrarán al pagar en Freemius cuando la tienda abra.",
-    "pr.planned": "Precio planificado · aún no a la venta",
+    "pr.lead": "Empiece con el plugin Core gratuito (disponible gratis en WordPress.org). Pro 1.0.2 ya está a la venta a través del pago de Freemius: 49 USD/año para 1 sitio y 99 USD/año para 5 sitios, sin IVA. Los pagos, impuestos y facturas los gestiona Freemius (Merchant of Record), y se aplica una política de reembolso de 14 días según las condiciones mostradas al pagar.",
+    "pr.live": "A la venta · política de reembolso de 14 días",
     "pr.vat": "sin IVA",
     "pr.c1.title": "Core gratuito",
     "pr.c1.small": "plugin Core",
@@ -1970,7 +1971,7 @@
     "pr.c1.cta": "Descargar el Core gratuito",
     "pr.c2.title": "Pro · 1 sitio",
     "pr.c2.small": "/ año",
-    "pr.c2.desc": "Estados de presupuesto aceptado/caducado y flujo de fecha de caducidad, conversión de presupuesto a pedido (aceptados y vigentes), presupuestos en PDF, precios fijos por cuenta, exportación de CSV. Precio planificado: se confirma tras publicar el build final de Pro y abrir el pago; las condiciones de reembolso se mostrarán al pagar en Freemius cuando la tienda abra.",
+    "pr.c2.desc": "Estados de presupuesto aceptado/caducado y flujo de fecha de caducidad, conversión de presupuesto a pedido (aceptados y vigentes), presupuestos en PDF, precios fijos por cuenta, exportación de CSV. 1 sitio · 49 USD/año, sin IVA. Política de reembolso de 14 días; pagos y facturas a cargo de Freemius.",
     "pr.c2.l1": "Todo lo del Core gratuito",
     "pr.c2.l2": "Estados de presupuesto aceptado/caducado y flujo de fecha de caducidad",
     "pr.c2.l3": "Conversión de presupuesto a pedido (aceptados y vigentes)",
@@ -1980,25 +1981,25 @@
     "pr.c2.l7": "Exportación de CSV",
     "pr.c2.l8": "1 año de actualizaciones y soporte por correo",
     "pr.c2.l9": "Pro permanece en modo <code>allow</code> tras el periodo de licencia",
-    "pr.c2.cta": "No a la venta · build final de Pro y apertura del pago pendientes",
+    "pr.c2.cta": "Comprar Pro · 1 sitio — 49 USD/año",
     "pr.c3.title": "Pro · 5 sitios",
-    "pr.c3.desc": "Para agencias y operadores con varias tiendas. Precio planificado: se confirma tras publicar el build final de Pro y abrir el pago; las condiciones de reembolso se mostrarán al pagar en Freemius cuando la tienda abra.",
+    "pr.c3.desc": "Para agencias y operadores con varias tiendas. Hasta 5 sitios · 99 USD/año, sin IVA. 1 año de actualizaciones y soporte por correo; política de reembolso de 14 días.",
     "pr.c3.l1": "Todo lo del Pro · 1 sitio",
     "pr.c3.l2": "Hasta 5 sitios de WooCommerce",
     "pr.c3.l3": "1 año de actualizaciones y soporte por correo",
     "pr.c3.l4": "Pro permanece en modo <code>allow</code> tras el periodo de licencia",
-    "pr.c3.cta": "No a la venta · build final de Pro y apertura del pago pendientes",
-    "pr.note1": "Aún no está a la venta. El pago de los planes solo se abre después de publicar el build final de Pro y abrir el pago; la descarga gratuita de WordPress.org ya está disponible. Canales de soporte: Core gratuito — foro de soporte de WordPress.org; Pro — soporte por correo electrónico.",
-    "pr.note2": "Una vez publicado el build final de Pro y abierto el pago, los pagos, impuestos y facturas los gestionará Freemius (Merchant of Record) y desde entonces las condiciones de reembolso se mostrarán al pagar en Freemius. El IVA se añade en el momento de la compra.",
-    "pr.note3": "Cada plan Pro incluye 1 año de actualizaciones y soporte por correo. Al terminar el periodo de licencia, Pro permanece en modo <code>allow</code>: las funciones Pro instaladas y sus datos siguen funcionando, mientras que las actualizaciones del plugin y el soporte por correo finalizan; al renovar se restablecen. La tarifa de renovación seguirá las condiciones de pago de Freemius cuando la tienda esté abierta y no se mantiene en el precio planificado. Se permite el uso en entornos de pruebas: solo quedan excluidos del recuento de sitios los dominios que coinciden con los patrones de entorno de pruebas reconocidos por Freemius (planificado — se confirmará tras la integración del SDK de Freemius y la apertura de la tienda). La activación en toda la red de WordPress Multisite (activación masiva en una red, o la activación de un solo sitio que la elude) no está oficialmente admitida ni verificada en v1.0.0; el límite de sitios del plan se aplica a cada tienda o sitio activado.",
+    "pr.c3.cta": "Comprar Pro · 5 sitios — 99 USD/año",
+    "pr.note1": "Pro 1.0.2 ya está a la venta a través del pago de Freemius (Single 49 USD/año · 5 sitios 99 USD/año, sin IVA). La descarga gratuita de WordPress.org sigue disponible. Canales de soporte: Core gratuito — foro de soporte de WordPress.org; Pro — soporte por correo electrónico.",
+    "pr.note2": "Los pagos, impuestos y facturas los gestiona Freemius (Merchant of Record). Se aplica una política de reembolso de 14 días según las condiciones mostradas al pagar en Freemius y en su recibo de compra. El IVA se añade en el momento de la compra.",
+    "pr.note3": "Cada plan Pro incluye 1 año de actualizaciones y soporte por correo. Al terminar el periodo de licencia, Pro permanece en modo <code>allow</code>: las funciones Pro instaladas y sus datos siguen funcionando, mientras que las actualizaciones del plugin y el soporte por correo finalizan; al renovar se restablecen. La tarifa de renovación sigue las condiciones de pago de Freemius. Se permite el uso en entornos de pruebas: los dominios que coinciden con los patrones de entorno de pruebas y desarrollo reconocidos por Freemius no cuentan para el límite de sitios; el resto de dominios sí. La activación en toda la red de WordPress Multisite (activación masiva en una red, o la activación de un solo sitio que la elude) no está oficialmente admitida ni verificada en v1.0.2; el límite de sitios del plan se aplica a cada tienda o sitio activado.",
     "cmp.label": "Comparativa de mercado",
     "cmp.h2": "Precios transparentes frente a las alternativas B2B de WooCommerce",
-    "cmp.lead": "Precios anuales públicos por sitio en USD, sin impuestos, a diciembre de 2026. Los 49 USD de AccountQuote son un precio planificado de preventa, no una oferta activa.",
+    "cmp.lead": "Precios anuales públicos por sitio en USD, sin impuestos, a diciembre de 2026. AccountQuote Pro cuesta 49 USD/año para 1 sitio y ya está a la venta.",
     "cmp.th1": "Plugin",
     "cmp.th2": "1 sitio / año",
     "cmp.th3": "Core gratuito",
     "cmp.th4": "Qué incluye",
-    "cmp.p1": "49 USD <small>planificado, sin IVA</small>",
+    "cmp.p1": "49 USD <small>sin IVA</small>",
     "cmp.p2": "69 USD",
     "cmp.p3": "129 USD",
     "cmp.p4": "199 USD <small>1.er año (intro)</small>",
@@ -2011,7 +2012,7 @@
     "cmp.d3": "Suite mayorista todo en uno",
     "cmp.d4": "Suite mayorista empresarial completa",
     "cmp.d5": "Paquete mayorista de varios plugins",
-    "cmp.note": "Fuentes: páginas de precios oficiales de webtoffee.com, getwholesalex.com, b2bkingplugin.com y wholesalesuiteplugin.com (consulta: diciembre de 2026). Las cifras de B2BKing y Wholesale Suite son precios introductorios del primer año; la renovación se cobra a precio normal. La tarifa de renovación de AccountQuote Pro también seguirá las condiciones de pago de Freemius cuando la tienda esté abierta, no el precio planificado.",
+    "cmp.note": "Fuentes: páginas de precios oficiales de webtoffee.com, getwholesalex.com, b2bkingplugin.com y wholesalesuiteplugin.com (consulta: diciembre de 2026). Las cifras de B2BKing y Wholesale Suite son precios introductorios del primer año; la renovación se cobra a precio normal. La tarifa de renovación de AccountQuote Pro sigue las condiciones de pago de Freemius.",
     "faq.label": "Preguntas frecuentes",
     "faq.h2": "Preguntas frecuentes",
     "faq.lead": "Respuestas directas sobre funciones, precios, licencias y soporte.",
@@ -2026,15 +2027,15 @@
     "faq.q5": "¿El envío se calcula o se suma automáticamente?",
     "faq.a5": "No. El envío no se calcula ni se suma automáticamente. Cuando un presupuesto incluye productos que requieren envío, el pedido se crea como <code>on-hold</code> con una marca de revisión de envío y una nota de pedido, y el pago queda bloqueado hasta que introduzca el coste de envío y lo confirme. Si el envío es gratuito, use la acción FREE explícita. Los presupuestos con productos que requieren envío necesitan una dirección de cliente guardada; los productos virtuales pueden convertirse para invitados. Al confirmar el envío, el pedido pasa a <code>pending</code> y el pago queda disponible.",
     "faq.q6": "¿Qué ocurre cuando termina el periodo de licencia?",
-    "faq.a6": "Pro se configura en <code>allow</code>. Las funciones Pro ya instaladas en su sitio siguen funcionando y sus presupuestos, precios y demás datos permanecen. Las actualizaciones del plugin y el soporte por correo finalizan al terminar el periodo de licencia; al renovar se restablecen. La tarifa de renovación seguirá las condiciones de pago de Freemius cuando la tienda esté abierta; no se mantiene en el precio planificado.",
+    "faq.a6": "Pro se configura en <code>allow</code>. Las funciones Pro ya instaladas en su sitio siguen funcionando y sus presupuestos, precios y demás datos permanecen. Las actualizaciones del plugin y el soporte por correo finalizan al terminar el periodo de licencia; al renovar se restablecen. La tarifa de renovación sigue las condiciones de pago de Freemius.",
     "faq.q7": "¿Cuál es la política de reembolso?",
-    "faq.a7": "Las condiciones de reembolso se mostrarán al pagar en Freemius una vez publicado el build final de Pro y abierto el pago; Pro aún no está a la venta. A partir de ese momento, los pagos, impuestos, facturas y la elegibilidad de reembolso los gestiona Freemius, nuestro Merchant of Record, según las condiciones mostradas en el pago y en su recibo de compra.",
+    "faq.a7": "Pro incluye una política de reembolso de 14 días. Los pagos, impuestos, facturas y la elegibilidad de reembolso los gestiona Freemius, nuestro Merchant of Record, según las condiciones mostradas al pagar en Freemius y en su recibo de compra.",
     "faq.q8": "¿Cuánto cuesta Pro?",
-    "faq.a8": "49 USD al año para una licencia de 1 sitio y 99 USD al año para una de 5 sitios, en USD y sin IVA: precio planificado de preventa, no una oferta activa. Se confirma y la venta comienza solo cuando se publiquen el build final de Pro y se abra el pago. El IVA se añade en el pago. La descarga gratuita de WordPress.org ya está disponible; el pago de los planes aún no.",
+    "faq.a8": "49 USD al año para una licencia de 1 sitio y 99 USD al año para una de 5 sitios, en USD y sin IVA: ya a la venta. Pro 1.0.2 se compra a través de los enlaces de pago de Freemius de esta página. El IVA se añade en el pago y se aplica una política de reembolso de 14 días. La descarga gratuita de WordPress.org sigue disponible.",
     "faq.q9": "¿Una licencia cubre toda una red de WordPress Multisite?",
-    "faq.a9": "En v1.0.0, la activación en toda la red —la activación masiva en una red Multisite o la activación de un solo sitio que la elude— no está oficialmente admitida ni verificada. El límite de sitios del plan se aplica a cada tienda o sitio activado.",
+    "faq.a9": "En v1.0.2, la activación en toda la red —la activación masiva en una red Multisite o la activación de un solo sitio que la elude— no está oficialmente admitida ni verificada. El límite de sitios del plan se aplica a cada tienda o sitio activado.",
     "faq.q10": "¿Los entornos de pruebas cuentan para el límite de sitios?",
-    "faq.a10": "Se permite el uso en entornos de pruebas. Planificado — se confirmará tras la integración del SDK de Freemius y la apertura de la tienda. Los sitios en dominios que coinciden con los patrones de entorno de pruebas y desarrollo reconocidos por Freemius quedan excluidos del recuento de sitios: los TLD <code>*.dev</code>, <code>*.dev.cc</code>, <code>*.test</code>, <code>*.local</code>, <code>*.staging</code>, <code>*.example</code>, <code>*.invalid</code>; los subdominios <code>local.*</code>, <code>dev.*</code>, <code>test.*</code>, <code>stage.*</code>, <code>staging.*</code>, <code>stagingN.*</code>; una veintena de patrones propios de proveedores de alojamiento como <code>*.wpengine.com</code>, <code>staging-*.kinsta.com</code>, <code>*.myftpupload.com</code>, <code>*.cloudwaysapps.com</code>; y <code>localhost</code> en cualquier puerto. El resto de dominios cuentan para el límite de sitios del plan.",
+    "faq.a10": "Se permite el uso en entornos de pruebas. Los sitios en dominios que coinciden con los patrones de entorno de pruebas y desarrollo reconocidos por Freemius quedan excluidos del recuento de sitios: los TLD <code>*.dev</code>, <code>*.dev.cc</code>, <code>*.test</code>, <code>*.local</code>, <code>*.staging</code>, <code>*.example</code>, <code>*.invalid</code>; los subdominios <code>local.*</code>, <code>dev.*</code>, <code>test.*</code>, <code>stage.*</code>, <code>staging.*</code>, <code>stagingN.*</code>; una veintena de patrones propios de proveedores de alojamiento como <code>*.wpengine.com</code>, <code>staging-*.kinsta.com</code>, <code>*.myftpupload.com</code>, <code>*.cloudwaysapps.com</code>; y <code>localhost</code> en cualquier puerto. El resto de dominios cuentan para el límite de sitios del plan.",
     "faq.q11": "¿Puede una agencia usar la licencia en sitios de clientes?",
     "faq.a11": "Sí, con el consentimiento de cada cliente y dentro de su límite de sitios, para la activación de gestión. Compartir la clave de licencia con clientes, revenderla o transferir la titularidad no está incluido de forma predeterminada.",
     "faq.q12": "¿Se pierden datos al pasar del plan gratuito al Pro?",
@@ -2044,7 +2045,7 @@
     "faq.q14": "¿Puedo exportar o borrar los datos de presupuesto de un cliente por solicitudes de privacidad?",
     "faq.a14": "Sí. El Core gratuito incluye compatibilidad con la exportación y el borrado de datos personales de WordPress, de modo que los datos de presupuesto vinculados a un cliente pueden gestionarse con las herramientas de privacidad estándar de WordPress.",
     "faq.q15": "¿Dónde se guardan mis datos?",
-    "faq.a15": "Los datos de presupuestos y precios permanecen en su propia base de datos de WordPress. Cuando la tienda de Freemius esté abierta, la activación de la licencia, las actualizaciones y las estadísticas de uso opcionales se comunicarán con Freemius (freemius.com); puede rechazar o retirar el consentimiento de estadísticas en cualquier momento.",
+    "faq.a15": "Los datos de presupuestos y precios permanecen en su propia base de datos de WordPress. La activación de la licencia, las actualizaciones y las estadísticas de uso opcionales se comunican con Freemius (freemius.com); puede rechazar o retirar el consentimiento de estadísticas en cualquier momento.",
     "faq.q16": "¿Qué soporte se incluye?",
     "faq.a16": "El soporte del Core gratuito se ofrece en el foro de soporte de WordPress.org. Las licencias Pro de pago incluyen soporte por correo durante 1 año, mientras la licencia está activa. ¿Tiene un problema de compatibilidad? Todas las licencias Pro activas incluyen soporte por correo electrónico.",
     "cl.label": "Cambios",
@@ -2072,20 +2073,20 @@
     "cl.v010.i6": "Herramientas de privacidad: exportación y borrado de datos personales de WordPress para los datos de presupuesto.",
     "cl.pro.h": "AccountQuote Pro · Complemento",
     "cl.pro.badge": "Freemius",
-    "cl.v100.badge": "Lanzamiento Pro 1.0.0 planificado · aún no a la venta",
-    "cl.v100.date": "Requiere Core gratuito 0.1.0 o superior y WooCommerce",
+    "cl.v100.badge": "Publicado · a la venta (Freemius)",
+    "cl.v100.date": "Publicado el 27 de diciembre de 2026 · Freemius · requiere Core gratuito 0.1.0 o superior y WooCommerce",
     "cl.v100.i1": "Estados de presupuesto <code>accepted</code> / <code>expired</code> y flujo de fecha de caducidad.",
     "cl.v100.i2": "Conversión de presupuesto a pedido para presupuestos <code>accepted</code> y vigentes, con protección frente a pedidos duplicados.",
     "cl.v100.i3": "Confirmación de envío: pedido <code>on-hold</code> con marca de revisión de envío y nota de pedido; pago bloqueado hasta confirmar el coste de envío; acción FREE explícita para envío gratuito; dirección guardada obligatoria en productos que requieren envío (los productos virtuales pueden convertirse para invitados).",
     "cl.v100.i4": "Exportación de presupuestos en PDF.",
     "cl.v100.i5": "Precios fijos por cuenta.",
     "cl.v100.i6": "Exportación de CSV.",
-    "cl.v100.i7": "Licencia de Freemius (planificada): Pro · 1 sitio (49 USD/año) y Pro · 5 sitios (99 USD/año), sin IVA; precio planificado que se confirma tras publicar el build final de Pro y abrir el pago; 1 año de actualizaciones y soporte por correo; modo <code>allow</code> al terminar el periodo de licencia.",
-    "cl.v100.i8": "La activación en toda la red de WordPress Multisite (activación masiva en una red o la activación de un solo sitio que la elude) no está oficialmente admitida ni verificada en v1.0.0; el límite de sitios del plan se aplica a cada tienda o sitio activado.",
+    "cl.v100.i7": "Licencia de Freemius: Pro · 1 sitio (49 USD/año) y Pro · 5 sitios (99 USD/año), sin IVA — ya a la venta; 1 año de actualizaciones y soporte por correo; política de reembolso de 14 días; modo <code>allow</code> al terminar el periodo de licencia.",
+    "cl.v100.i8": "La activación en toda la red de WordPress Multisite (activación masiva en una red o la activación de un solo sitio que la elude) no está oficialmente admitida ni verificada en v1.0.2; el límite de sitios del plan se aplica a cada tienda o sitio activado.",
     "ft.brand": "<strong>JWON Company</strong> · Herramientas ágiles que resuelven una tarea B2B con precisión.",
-    "ft.support": "Soporte: Core gratuito — foro de soporte de WordPress.org · Pro — correo electrónico · Condiciones de reembolso se mostrarán al pagar en Freemius cuando la tienda abra",
-    "ft.mor": "Los pagos, impuestos y facturas se gestionarán a través de Freemius (Merchant of Record) al abrirse la tienda; el IVA se añade en el momento de la compra.",
-    "ft.meta": "AccountQuote for WooCommerce · Página del producto actualizada el 26 de diciembre de 2026 ·",
+    "ft.support": "Soporte: Core gratuito — foro de soporte de WordPress.org · Pro — correo electrónico · Política de reembolso de 14 días (condiciones al pagar en Freemius)",
+    "ft.mor": "Los pagos, impuestos y facturas se gestionan a través de Freemius (Merchant of Record); el IVA se añade en el momento de la compra.",
+    "ft.meta": "AccountQuote for WooCommerce · Página del producto actualizada el 27 de diciembre de 2026 ·",
     "ft.linkHome": "Inicio de JWON Company",
     "ft.linkProduct": "Descripción del producto",
     "ft.linkCompare": "Comparativa de mercado",
@@ -2093,7 +2094,7 @@
   },
   "de": {
     "meta.title": "AccountQuote — B2B-Preise pro Konto und Angebot zu Auftrag",
-    "meta.desc": "B2B-Rabatte pro Konto und Angebotsanfragen im kostenlosen WooCommerce-Core (0.1.2, kostenlos bei WordPress.org); geplantes Pro: Angebot→Auftrag, PDF/CSV.",
+    "meta.desc": "B2B-Rabatte pro Konto und Angebotsanfragen im WooCommerce-Core (0.1.2, kostenlos bei WordPress.org); Pro 1.0.2 jetzt im Verkauf: Angebot→Auftrag, PDF/CSV.",
     "lang.label": "Sprache",
     "nav.home": "JWON Company Startseite",
     "nav.product": "Produkt",
@@ -2111,7 +2112,7 @@
     "hero.cta2": "Preise ansehen",
     "hero.s1": "<strong>Kostenloser Core 0.1.2</strong> — bei WordPress.org veröffentlicht",
     "hero.s2": "<strong>Erfordert WordPress 6.5+ · PHP 7.4+ · WooCommerce</strong>",
-    "hero.s3": "<strong>Pro 1.0.0</strong> — geplante Version, nicht im Verkauf · finaler Pro-Build und Checkout-Freigabe ausstehend",
+    "hero.s3": "<strong>Pro 1.0.2</strong> — jetzt im Verkauf · 49 USD/Jahr (1 Website) · 99 USD/Jahr (5 Websites)",
     "ov.label": "Produktübersicht",
     "ov.h2": "AccountQuote for WooCommerce",
     "ov.lead": "Der reguläre Checkout bleibt unberührt, B2B-Kunden erhalten kontoindividuelle Rabatte und einen sauberen Ablauf vom Angebot zum Auftrag.",
@@ -2134,9 +2135,9 @@
     "glance.k3": "Kostenloser Core",
     "glance.v3": "0.1.2 · bei WordPress.org veröffentlicht",
     "glance.k4": "Pro-Add-on",
-    "glance.v4": "1.0.0",
+    "glance.v4": "1.0.2",
     "glance.k5": "Pro-Preis",
-    "glance.v5": "49 USD / Jahr (1 Website) · 99 USD / Jahr (5 Websites), zzgl. MwSt. — geplanter Preis, endgültig erst nach Veröffentlichung des finalen Pro-Builds und des Checkouts (noch nicht im Verkauf)",
+    "glance.v5": "49 USD / Jahr (1 Website) · 99 USD / Jahr (5 Websites), zzgl. MwSt. — jetzt im Verkauf über den Freemius-Checkout · 14-tägige Rückerstattungsrichtlinie",
     "glance.k6": "Voraussetzungen",
     "glance.v6": "WooCommerce · Kostenloser Core 0.1.0+ für Pro",
     "glance.k7": "Zahlung",
@@ -2165,7 +2166,7 @@
     "free.f7t": "Regulärer Preis durchgestrichen (0.1.1)",
     "free.f7b": "— Bei einfachen und variablen Produkten ohne Angebotspreis wird der reguläre Preis neben dem kontoindividuellen Rabattpreis durchgestrichen angezeigt. Enthalten seit 0.1.1.",
     "pro.h": "Pro-Add-on",
-    "pro.badge": "1.0.0 · geplante Version, nicht im Verkauf",
+    "pro.badge": "1.0.2 · jetzt im Verkauf",
     "pro.sub": "Ergänzt Automatisierung von Angebot zu Auftrag, Exporte und eine Lizenz. Erfordert AccountQuote Kostenloser Core 0.1.0+ und WooCommerce.",
     "pro.f1t": "Angebotsstatus <code>Accepted</code> / <code>Expired</code> und Workflow für das Ablaufdatum",
     "pro.f1b": "— Pro ergänzt die Angebotsstatus <code>accepted</code> und <code>expired</code> sowie einen Workflow für das Ablaufdatum (Gültigkeitsdatum) von Angeboten – die Zustände, auf denen die Umwandlung aufbaut.",
@@ -2182,7 +2183,7 @@
     "pro.f7t": "1 Jahr Updates und E-Mail-Support",
     "pro.f7b": "— Nach Ende der Lizenzlaufzeit bleibt Pro im Modus <code>allow</code>: installierte Pro-Funktionen und Ihre Daten funktionieren weiter; Plugin-Updates und E-Mail-Support enden; eine Verlängerung stellt sie wieder her.",
     "pro.f8t": "Freemius-Checkout und Bedingungen",
-    "pro.f8b": "— Sobald der finale Pro-Build freigegeben und der Checkout geöffnet ist, werden Zahlung, Steuern und Rechnungen über Freemius (Merchant of Record) abgewickelt. Erstattungsbedingungen werden nach Eröffnung des Stores beim Freemius-Checkout angezeigt.",
+    "pro.f8b": "— Zahlung, Steuern und Rechnungen werden von Freemius (Merchant of Record) abgewickelt. Es gilt eine 14-tägige Rückerstattungsrichtlinie gemäß den Bedingungen im Freemius-Checkout und im Kaufbeleg.",
     "fcmp.label": "Funktionsvergleich",
     "fcmp.th1": "Funktion",
     "fcmp.th2": "Kostenloser Core",
@@ -2206,8 +2207,8 @@
     "cell.oneyear": "1 Jahr",
     "pr.label": "Preise",
     "pr.h2": "Einfache, transparente Preise",
-    "pr.lead": "Starten Sie mit dem kostenlosen Core-Plugin (kostenlos bei WordPress.org). Die unten genannten Pro-Preise sind geplante Preise vor dem Verkaufsstart und kein aktives Angebot: Sie werden erst final, wenn der finale Pro-Build freigegeben und der Checkout geöffnet ist; der Verkauf beginnt dann. Erstattungsbedingungen werden nach Eröffnung des Stores beim Freemius-Checkout angezeigt.",
-    "pr.planned": "Geplanter Preis · noch nicht im Verkauf",
+    "pr.lead": "Starten Sie mit dem kostenlosen Core-Plugin (kostenlos bei WordPress.org). Pro 1.0.2 ist jetzt im Freemius-Checkout erhältlich: 49 USD/Jahr für 1 Website und 99 USD/Jahr für 5 Websites, zzgl. MwSt. Zahlung, Steuern und Rechnungen werden von Freemius (Merchant of Record) abgewickelt; es gilt eine 14-tägige Rückerstattungsrichtlinie gemäß den Bedingungen im Checkout.",
+    "pr.live": "Jetzt im Verkauf · 14-tägige Rückerstattungsrichtlinie",
     "pr.vat": "zzgl. MwSt.",
     "pr.c1.title": "Kostenloser Core",
     "pr.c1.small": "Core-Plugin",
@@ -2222,7 +2223,7 @@
     "pr.c1.cta": "Kostenlosen Core herunterladen",
     "pr.c2.title": "Pro · 1 Website",
     "pr.c2.small": "/ Jahr",
-    "pr.c2.desc": "Status „akzeptiert“/„abgelaufen“ und Workflow für das Ablaufdatum, Umwandlung akzeptierter, noch gültiger Angebote in Aufträge, PDF-Angebote, kontoindividuelle Festpreise, CSV-Export. Geplanter Preis — endgültig nach Veröffentlichung des finalen Pro-Builds und des Checkouts; Erstattungsbedingungen werden nach Eröffnung des Stores beim Freemius-Checkout angezeigt.",
+    "pr.c2.desc": "Status „akzeptiert“/„abgelaufen“ und Workflow für das Ablaufdatum, Umwandlung akzeptierter, noch gültiger Angebote in Aufträge, PDF-Angebote, kontoindividuelle Festpreise, CSV-Export. 1 Website · 49 USD/Jahr, zzgl. MwSt. 14-tägige Rückerstattungsrichtlinie; Zahlung und Rechnungen über Freemius.",
     "pr.c2.l1": "Alles aus dem kostenlosen Core",
     "pr.c2.l2": "Status „akzeptiert“/„abgelaufen“ und Workflow für das Ablaufdatum",
     "pr.c2.l3": "Umwandlung von Angeboten in Aufträge (akzeptierte, noch gültige)",
@@ -2232,25 +2233,25 @@
     "pr.c2.l7": "CSV-Export",
     "pr.c2.l8": "1 Jahr Updates und E-Mail-Support",
     "pr.c2.l9": "Pro bleibt nach der Lizenzlaufzeit im Modus <code>allow</code>",
-    "pr.c2.cta": "Nicht im Verkauf · finaler Pro-Build und Checkout-Freigabe ausstehend",
+    "pr.c2.cta": "Pro · 1 Website kaufen — 49 USD/Jahr",
     "pr.c3.title": "Pro · 5 Websites",
-    "pr.c3.desc": "Für Agenturen und Betreiber mehrerer Shops. Geplanter Preis — endgültig nach Veröffentlichung des finalen Pro-Builds und des Checkouts; Erstattungsbedingungen werden nach Eröffnung des Stores beim Freemius-Checkout angezeigt.",
+    "pr.c3.desc": "Für Agenturen und Betreiber mehrerer Shops. Bis zu 5 Websites · 99 USD/Jahr, zzgl. MwSt. 1 Jahr Updates und E-Mail-Support; 14-tägige Rückerstattungsrichtlinie.",
     "pr.c3.l1": "Alles aus Pro · 1 Website",
     "pr.c3.l2": "Bis zu 5 WooCommerce-Websites",
     "pr.c3.l3": "1 Jahr Updates und E-Mail-Support",
     "pr.c3.l4": "Pro bleibt nach der Lizenzlaufzeit im Modus <code>allow</code>",
-    "pr.c3.cta": "Nicht im Verkauf · finaler Pro-Build und Checkout-Freigabe ausstehend",
-    "pr.note1": "Noch nicht im Verkauf. Der kostenpflichtige Checkout öffnet erst nach Veröffentlichung des finalen Pro-Builds und des Checkouts; der kostenlose Download bei WordPress.org ist jetzt verfügbar. Support: Kostenloser Core — Support-Forum von WordPress.org; Pro — Support per E-Mail.",
-    "pr.note2": "Sobald der finale Pro-Build freigegeben und der Checkout geöffnet ist, werden Zahlung, Steuern und Rechnungen über Freemius (Merchant of Record) abgewickelt; ab dann werden Erstattungsbedingungen beim Freemius-Checkout angezeigt. Die Umsatzsteuer wird beim Checkout hinzugefügt.",
-    "pr.note3": "Jeder Pro-Plan enthält 1 Jahr Updates und E-Mail-Support. Nach Ende der Lizenzlaufzeit bleibt Pro im Modus <code>allow</code>: installierte Pro-Funktionen und Ihre Daten funktionieren weiter, Plugin-Updates und E-Mail-Support enden; eine Verlängerung stellt sie wieder her. Der Verlängerungspreis richtet sich nach den Freemius-Checkout-Bedingungen, sobald der Store live ist, und nicht nach dem geplanten Preis. Staging ist erlaubt: Nur Domains, die den von Freemius erkannten Staging-Mustern entsprechen, werden aus der Website-Zahl ausgenommen (geplant — wird nach der Freemius-SDK-Integration und Store-Eröffnung bestätigt). Die netzwerkweite Aktivierung in WordPress Multisite (Massenaktivierung über ein Netzwerk oder die Umgehung davon für eine einzelne Website) wird in v1.0.0 nicht offiziell unterstützt oder geprüft; das Website-Limit des Plans gilt für jeden aktivierten Shop bzw. jede aktivierte Website.",
+    "pr.c3.cta": "Pro · 5 Websites kaufen — 99 USD/Jahr",
+    "pr.note1": "Pro 1.0.2 ist jetzt im Freemius-Checkout erhältlich (Single 49 USD/Jahr · 5 Websites 99 USD/Jahr, zzgl. MwSt.). Der kostenlose Download bei WordPress.org bleibt verfügbar. Support: Kostenloser Core — Support-Forum von WordPress.org; Pro — Support per E-Mail.",
+    "pr.note2": "Zahlung, Steuern und Rechnungen werden über Freemius (Merchant of Record) abgewickelt. Es gilt eine 14-tägige Rückerstattungsrichtlinie gemäß den Bedingungen im Freemius-Checkout und im Kaufbeleg. Die Umsatzsteuer wird beim Checkout hinzugefügt.",
+    "pr.note3": "Jeder Pro-Plan enthält 1 Jahr Updates und E-Mail-Support. Nach Ende der Lizenzlaufzeit bleibt Pro im Modus <code>allow</code>: installierte Pro-Funktionen und Ihre Daten funktionieren weiter, Plugin-Updates und E-Mail-Support enden; eine Verlängerung stellt sie wieder her. Der Verlängerungspreis richtet sich nach den Freemius-Checkout-Bedingungen. Staging ist erlaubt: Domains, die den von Freemius erkannten Staging- und Entwicklungsmustern entsprechen, zählen nicht zum Website-Limit; alle anderen Domains zählen mit. Die netzwerkweite Aktivierung in WordPress Multisite (Massenaktivierung über ein Netzwerk oder die Umgehung davon für eine einzelne Website) wird in v1.0.2 nicht offiziell unterstützt oder geprüft; das Website-Limit des Plans gilt für jeden aktivierten Shop bzw. jede aktivierte Website.",
     "cmp.label": "Marktvergleich",
     "cmp.h2": "Transparente Preise im Vergleich zu WooCommerce-B2B-Alternativen",
-    "cmp.lead": "Öffentliche Jahrespreise pro Website in USD, zzgl. Steuern, Stand Dezember 2026. Die 49 USD von AccountQuote sind ein geplanter Preis vor dem Verkaufsstart, kein aktives Angebot.",
+    "cmp.lead": "Öffentliche Jahrespreise pro Website in USD, zzgl. Steuern, Stand Dezember 2026. AccountQuote Pro kostet 49 USD/Jahr für 1 Website und ist jetzt im Verkauf.",
     "cmp.th1": "Plugin",
     "cmp.th2": "1 Website / Jahr",
     "cmp.th3": "Kostenloser Core",
     "cmp.th4": "Leistungsumfang",
-    "cmp.p1": "49 USD <small>geplant, zzgl. MwSt.</small>",
+    "cmp.p1": "49 USD <small>zzgl. MwSt.</small>",
     "cmp.p2": "69 USD",
     "cmp.p3": "129 USD",
     "cmp.p4": "199 USD <small>1. Jahr (Einstieg)</small>",
@@ -2263,7 +2264,7 @@
     "cmp.d3": "All-in-One-Großhandels-Suite",
     "cmp.d4": "Vollständige Enterprise-Großhandels-Suite",
     "cmp.d5": "Großhandels-Bundle aus mehreren Plugins",
-    "cmp.note": "Quellen: öffentliche Preisseiten von webtoffee.com, getwholesalex.com, b2bkingplugin.com und wholesalesuiteplugin.com (geprüft im Dezember 2026). Die Beträge für B2BKing und Wholesale Suite sind Einführungspreise für das erste Jahr; bei Verlängerung gilt der reguläre Preis. Auch für AccountQuote Pro richtet sich der Verlängerungspreis nach den Freemius-Checkout-Bedingungen, sobald der Store live ist, nicht nach dem geplanten Preis.",
+    "cmp.note": "Quellen: öffentliche Preisseiten von webtoffee.com, getwholesalex.com, b2bkingplugin.com und wholesalesuiteplugin.com (geprüft im Dezember 2026). Die Beträge für B2BKing und Wholesale Suite sind Einführungspreise für das erste Jahr; bei Verlängerung gilt der reguläre Preis. Auch für AccountQuote Pro richtet sich der Verlängerungspreis nach den Freemius-Checkout-Bedingungen.",
     "faq.label": "Häufige Fragen",
     "faq.h2": "Häufig gestellte Fragen",
     "faq.lead": "Klare Antworten zu Funktionen, Preisen, Lizenzen und Support.",
@@ -2278,15 +2279,15 @@
     "faq.q5": "Werden Versandkosten automatisch berechnet oder addiert?",
     "faq.a5": "Nein. Versandkosten werden nicht automatisch berechnet oder addiert. Enthält ein Angebot versandpflichtige Produkte, wird der Auftrag als <code>on-hold</code> mit Versandprüfungs-Flag und Auftragsnotiz angelegt; die Zahlung bleibt gesperrt, bis Sie die Versandkosten eingeben und bestätigen. Bei kostenlosem Versand nutzen Sie die ausdrückliche FREE-Aktion. Angebote mit versandpflichtigen Produkten benötigen eine gespeicherte Kundenadresse; virtuelle Produkte lassen sich auch für Gäste umwandeln. Nach der Bestätigung wechselt der Auftrag auf <code>pending</code> und die Zahlung wird möglich.",
     "faq.q6": "Was passiert nach Ende der Lizenzlaufzeit?",
-    "faq.a6": "Pro wird auf <code>allow</code> gesetzt. Die bereits installierten Pro-Funktionen funktionieren weiter, und Ihre Angebote, Preise und übrigen Daten bleiben bestehen. Plugin-Updates und E-Mail-Support enden mit der Lizenzlaufzeit; eine Verlängerung stellt sie wieder her. Der Verlängerungspreis richtet sich nach den Freemius-Checkout-Bedingungen, sobald der Store live ist; der geplante Preis gilt nicht automatisch weiter.",
+    "faq.a6": "Pro wird auf <code>allow</code> gesetzt. Die bereits installierten Pro-Funktionen funktionieren weiter, und Ihre Angebote, Preise und übrigen Daten bleiben bestehen. Plugin-Updates und E-Mail-Support enden mit der Lizenzlaufzeit; eine Verlängerung stellt sie wieder her. Der Verlängerungspreis richtet sich nach den Freemius-Checkout-Bedingungen.",
     "faq.q7": "Wie ist die Erstattungsregelung?",
-    "faq.a7": "Erstattungsbedingungen werden beim Freemius-Checkout angezeigt, sobald der finale Pro-Build freigegeben und der Checkout geöffnet ist — Pro ist noch nicht im Verkauf. Ab diesem Zeitpunkt werden Zahlung, Steuern, Rechnungen und die Erstattungsfähigkeit von Freemius, unserem Merchant of Record, nach den im Checkout und im Kaufbeleg angezeigten Bedingungen abgewickelt.",
+    "faq.a7": "Für Pro gilt eine 14-tägige Rückerstattungsrichtlinie. Zahlung, Steuern, Rechnungen und die Erstattungsfähigkeit werden von Freemius, unserem Merchant of Record, nach den im Freemius-Checkout und im Kaufbeleg angezeigten Bedingungen abgewickelt.",
     "faq.q8": "Was kostet Pro?",
-    "faq.a8": "49 USD pro Jahr für eine Lizenz für 1 Website und 99 USD pro Jahr für eine Lizenz für 5 Websites, in USD, zzgl. MwSt. — geplanter Preis vor dem Verkaufsstart, kein aktives Angebot. Er wird erst final und der Verkauf beginnt erst, wenn der finale Pro-Build freigegeben und der Checkout geöffnet ist. Die Umsatzsteuer wird beim Checkout hinzugefügt. Der kostenlose Download bei WordPress.org ist verfügbar; der kostenpflichtige Checkout noch nicht.",
+    "faq.a8": "49 USD pro Jahr für eine Lizenz für 1 Website und 99 USD pro Jahr für eine Lizenz für 5 Websites, in USD, zzgl. MwSt. — jetzt im Verkauf. Pro 1.0.2 erhalten Sie über die Freemius-Checkout-Links auf dieser Seite. Die Umsatzsteuer wird beim Checkout hinzugefügt; es gilt eine 14-tägige Rückerstattungsrichtlinie. Der kostenlose Download bei WordPress.org bleibt verfügbar.",
     "faq.q9": "Deckt eine Lizenz ein ganzes WordPress-Multisite-Netzwerk ab?",
-    "faq.a9": "In v1.0.0 wird die netzwerkweite Aktivierung – die Massenaktivierung über ein Multisite-Netzwerk oder die Umgehung davon für eine einzelne Website – nicht offiziell unterstützt oder geprüft. Das Website-Limit des Plans gilt für jeden aktivierten Shop bzw. jede aktivierte Website.",
+    "faq.a9": "In v1.0.2 wird die netzwerkweite Aktivierung – die Massenaktivierung über ein Multisite-Netzwerk oder die Umgehung davon für eine einzelne Website – nicht offiziell unterstützt oder geprüft. Das Website-Limit des Plans gilt für jeden aktivierten Shop bzw. jede aktivierte Website.",
     "faq.q10": "Zählen Staging-Websites zum Website-Limit?",
-    "faq.a10": "Staging ist erlaubt. Geplant — wird nach der Freemius-SDK-Integration und Store-Eröffnung bestätigt. Websites auf Domains, die den von Freemius erkannten Staging- und Entwicklungsmustern entsprechen, zählen nicht zum Website-Limit: die TLDs <code>*.dev</code>, <code>*.dev.cc</code>, <code>*.test</code>, <code>*.local</code>, <code>*.staging</code>, <code>*.example</code>, <code>*.invalid</code>, die Subdomains <code>local.*</code>, <code>dev.*</code>, <code>test.*</code>, <code>stage.*</code>, <code>staging.*</code>, <code>stagingN.*</code>, rund 20 hosting-spezifische Muster wie <code>*.wpengine.com</code>, <code>staging-*.kinsta.com</code>, <code>*.myftpupload.com</code>, <code>*.cloudwaysapps.com</code>, sowie <code>localhost</code> auf jedem Port. Alle anderen Domains zählen zum Website-Limit Ihres Plans.",
+    "faq.a10": "Staging ist erlaubt. Websites auf Domains, die den von Freemius erkannten Staging- und Entwicklungsmustern entsprechen, zählen nicht zum Website-Limit: die TLDs <code>*.dev</code>, <code>*.dev.cc</code>, <code>*.test</code>, <code>*.local</code>, <code>*.staging</code>, <code>*.example</code>, <code>*.invalid</code>, die Subdomains <code>local.*</code>, <code>dev.*</code>, <code>test.*</code>, <code>stage.*</code>, <code>staging.*</code>, <code>stagingN.*</code>, rund 20 hosting-spezifische Muster wie <code>*.wpengine.com</code>, <code>staging-*.kinsta.com</code>, <code>*.myftpupload.com</code>, <code>*.cloudwaysapps.com</code>, sowie <code>localhost</code> auf jedem Port. Alle anderen Domains zählen zum Website-Limit Ihres Plans.",
     "faq.q11": "Kann eine Agentur die Lizenz auf Kundenseiten nutzen?",
     "faq.a11": "Ja – mit Zustimmung des jeweiligen Kunden und innerhalb Ihres Website-Limits, zur Verwaltungsaktivierung. Die Weitergabe des Lizenzschlüssels an Kunden, Weiterverkauf oder Eigentumsübertragung ist standardmäßig nicht enthalten.",
     "faq.q12": "Gehen beim Upgrade vom kostenlosen Core auf Pro Daten verloren?",
@@ -2296,7 +2297,7 @@
     "faq.q14": "Kann ich Angebotsdaten eines Kunden für Datenschutzanfragen exportieren oder löschen?",
     "faq.a14": "Ja. Der kostenlose Core unterstützt den Export und die Löschung personenbezogener Daten von WordPress, sodass Angebotsdaten eines Kunden über die Standard-Datenschutzwerkzeuge von WordPress bearbeitet werden können.",
     "faq.q15": "Wo werden meine Daten gespeichert?",
-    "faq.a15": "Angebots- und Preisdaten bleiben in Ihrer eigenen WordPress-Datenbank. Sobald der Freemius-Store live ist, werden Lizenzaktivierung, Updates und optionale Nutzungsstatistiken mit Freemius (freemius.com) kommunizieren; die Zustimmung zu Statistiken können Sie jederzeit ablehnen oder widerrufen.",
+    "faq.a15": "Angebots- und Preisdaten bleiben in Ihrer eigenen WordPress-Datenbank. Lizenzaktivierung, Updates und optionale Nutzungsstatistiken kommunizieren mit Freemius (freemius.com); die Zustimmung zu Statistiken können Sie jederzeit ablehnen oder widerrufen.",
     "faq.q16": "Welcher Support ist enthalten?",
     "faq.a16": "Der Support für den kostenlosen Core erfolgt über das Support-Forum von WordPress.org. Kostenpflichtige Pro-Lizenzen enthalten 1 Jahr E-Mail-Support, solange die Lizenz aktiv ist. Ein Kompatibilitätsproblem? Jede aktive Pro-Lizenz enthält Support per E-Mail.",
     "cl.label": "Änderungen",
@@ -2324,20 +2325,20 @@
     "cl.v010.i6": "Datenschutzwerkzeuge: Export und Löschung personenbezogener Daten von WordPress für Angebotsdaten.",
     "cl.pro.h": "AccountQuote Pro · Add-on",
     "cl.pro.badge": "Freemius",
-    "cl.v100.badge": "Geplantes Pro-1.0.0-Release · noch nicht im Verkauf",
-    "cl.v100.date": "Erfordert Kostenlosen Core 0.1.0+ und WooCommerce",
+    "cl.v100.badge": "Veröffentlicht · jetzt im Verkauf (Freemius)",
+    "cl.v100.date": "Veröffentlicht am 27. Dezember 2026 · Freemius · erfordert Kostenlosen Core 0.1.0+ und WooCommerce",
     "cl.v100.i1": "Angebotsstatus <code>accepted</code> / <code>expired</code> und Workflow für das Ablaufdatum.",
     "cl.v100.i2": "Umwandlung von <code>accepted</code>-Angeboten innerhalb der Gültigkeit in Aufträge, mit Schutz vor Doppelaufträgen.",
     "cl.v100.i3": "Versandbestätigung: <code>on-hold</code>-Auftrag mit Versandprüfungs-Flag und Auftragsnotiz; Zahlung gesperrt bis zur Bestätigung der Versandkosten; ausdrückliche FREE-Aktion bei kostenlosem Versand; gespeicherte Adresse für versandpflichtige Produkte erforderlich (virtuelle Produkte auch für Gäste umwandelbar).",
     "cl.v100.i4": "Export von PDF-Angeboten.",
     "cl.v100.i5": "Kontoindividuelle Festpreise.",
     "cl.v100.i6": "CSV-Export.",
-    "cl.v100.i7": "Freemius-Lizenzierung (geplant): Pro · 1 Website (49 USD/Jahr) und Pro · 5 Websites (99 USD/Jahr), zzgl. MwSt.; geplanter Preis, endgültig nach Veröffentlichung des finalen Pro-Builds und des Checkouts; 1 Jahr Updates und E-Mail-Support; Modus <code>allow</code> nach Ende der Lizenzlaufzeit.",
-    "cl.v100.i8": "Die netzwerkweite Aktivierung in WordPress Multisite (Massenaktivierung über ein Netzwerk oder die Umgehung davon für eine einzelne Website) wird in v1.0.0 nicht offiziell unterstützt oder geprüft; das Website-Limit des Plans gilt für jeden aktivierten Shop bzw. jede aktivierte Website.",
+    "cl.v100.i7": "Freemius-Lizenzierung: Pro · 1 Website (49 USD/Jahr) und Pro · 5 Websites (99 USD/Jahr), zzgl. MwSt. — jetzt im Verkauf; 1 Jahr Updates und E-Mail-Support; 14-tägige Rückerstattungsrichtlinie; Modus <code>allow</code> nach Ende der Lizenzlaufzeit.",
+    "cl.v100.i8": "Die netzwerkweite Aktivierung in WordPress Multisite (Massenaktivierung über ein Netzwerk oder die Umgehung davon für eine einzelne Website) wird in v1.0.2 nicht offiziell unterstützt oder geprüft; das Website-Limit des Plans gilt für jeden aktivierten Shop bzw. jede aktivierte Website.",
     "ft.brand": "<strong>JWON Company</strong> · Schlanke Werkzeuge, die eine B2B-Aufgabe sauber erledigen.",
-    "ft.support": "Support: Kostenloser Core — Support-Forum von WordPress.org · Pro — E-Mail · Erstattungsbedingungen werden nach Store-Eröffnung beim Freemius-Checkout angezeigt",
-    "ft.mor": "Zahlung, Steuern und Rechnungen werden nach Eröffnung des Stores über Freemius (Merchant of Record) abgewickelt; die Umsatzsteuer wird beim Checkout hinzugefügt.",
-    "ft.meta": "AccountQuote for WooCommerce · Produktseite zuletzt aktualisiert am 26. Dezember 2026 ·",
+    "ft.support": "Support: Kostenloser Core — Support-Forum von WordPress.org · Pro — E-Mail · 14-tägige Rückerstattungsrichtlinie (Bedingungen im Freemius-Checkout)",
+    "ft.mor": "Zahlung, Steuern und Rechnungen werden über Freemius (Merchant of Record) abgewickelt; die Umsatzsteuer wird beim Checkout hinzugefügt.",
+    "ft.meta": "AccountQuote for WooCommerce · Produktseite zuletzt aktualisiert am 27. Dezember 2026 ·",
     "ft.linkHome": "JWON Company Startseite",
     "ft.linkProduct": "Produktübersicht",
     "ft.linkCompare": "Marktvergleich",
