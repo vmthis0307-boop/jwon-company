@@ -473,6 +473,15 @@
       font-size: 14.5px;
       color: var(--ink-secondary);
     }
+    details.faq-item ol.faq-steps {
+      margin: 0;
+      padding: 0 0 14px 22px;
+      display: grid;
+      gap: 8px;
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+    }
+    details.faq-item ol.faq-steps li { padding-left: 2px; }
     code {
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       font-size: 0.92em;
@@ -628,7 +637,7 @@
               <li><span data-i18n="glance.k3">Free Core</span><strong data-i18n="glance.v3">0.1.2 · live on WordPress.org</strong></li>
               <li><span data-i18n="glance.k4">Pro Add-on</span><strong data-i18n="glance.v4">1.0.2</strong></li>
               <li><span data-i18n="glance.k5">Pro price</span><strong data-i18n="glance.v5">$49 / yr (1 site) · $99 / yr (5 sites), excl. VAT — on sale now via Freemius checkout · 14-day refund policy</strong></li>
-              <li><span data-i18n="glance.k6">Requirements</span><strong data-i18n="glance.v6">WooCommerce · Free Core 0.1.0+ for Pro</strong></li>
+              <li><span data-i18n="glance.k6">Requirements</span><strong data-i18n="glance.v6">WooCommerce · Free Core 0.1.1+ recommended for Pro</strong></li>
               <li><span data-i18n="glance.k7">Payments</span><strong data-i18n="glance.v7">Freemius (Merchant of Record)</strong></li>
               <li><span data-i18n="glance.k8">Support</span><strong data-i18n="glance.v8">Free Core — WordPress.org support forum · Pro — email</strong></li>
             </ul>
@@ -667,7 +676,7 @@
               <h3 data-i18n="pro.h">Pro Add-on</h3>
               <span class="badge badge-accent" data-i18n="pro.badge">1.0.2 · on sale now</span>
             </div>
-            <p class="card-sub" data-i18n="pro.sub">Adds quote-to-order automation, exports and a license. Requires AccountQuote Free Core 0.1.0+ and WooCommerce.</p>
+            <p class="card-sub" data-i18n="pro.sub">Adds quote-to-order automation, exports and a license. Requires WooCommerce and AccountQuote Free Core (0.1.1+ recommended).</p>
             <ul class="feature-list">
               <li><strong data-i18n="pro.f1t"><code>Accepted</code> / <code>Expired</code> quote statuses &amp; expiry date workflow</strong> <span data-i18n="pro.f1b">— Pro adds the <code>accepted</code> and <code>expired</code> quote statuses and an expiry date (validity date) workflow for quotes, the states the conversion step relies on.</span></li>
               <li><strong data-i18n="pro.f2t">Quote-to-Order Conversion</strong> <span data-i18n="pro.f2b">— Convert accepted quotes that are still valid (validity date has not passed) into WooCommerce orders from the admin quote list. Repeated or concurrent attempts create no second order. <code>new</code>, <code>replied</code>, <code>expired</code> and <code>closed</code> quotes are refused, and an accepted quote past its expiry is refused too. If you agree terms offline, mark the quote <code>accepted</code> first.</span></li>
@@ -912,7 +921,17 @@
           </details>
           <details class="faq-item">
             <summary data-i18n="faq.q3">What does the Pro add-on include?</summary>
-            <p data-i18n="faq.a3">The <code>accepted</code> and <code>expired</code> quote statuses and expiry date workflow; quote-to-order conversion for accepted quotes that are still valid, with duplicate-order protection; the <code>on-hold</code> shipping confirmation guard; PDF quote export; per-account fixed pricing; CSV export; and Freemius licensing with 1 year of updates and email support. Pro requires AccountQuote Free Core 0.1.0+ and WooCommerce.</p>
+            <p data-i18n="faq.a3">The <code>accepted</code> and <code>expired</code> quote statuses and expiry date workflow; quote-to-order conversion for accepted quotes that are still valid, with duplicate-order protection; the <code>on-hold</code> shipping confirmation guard; PDF quote export; per-account fixed pricing; CSV export; and Freemius licensing with 1 year of updates and email support. Pro requires AccountQuote Free Core (0.1.1+ recommended) and WooCommerce.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q17">How do I install Pro after purchase?</summary>
+            <ol class="faq-steps">
+              <li data-i18n="faq.a17s1">Install and activate WooCommerce and the free AccountQuote core from WordPress.org (0.1.1 or later recommended).</li>
+              <li data-i18n="faq.a17s2">In wp-admin, go to Plugins &gt; Add New &gt; Upload Plugin, upload the Pro ZIP from your Freemius purchase confirmation, and activate it. Keep the free core active — Pro is an add-on, not a replacement.</li>
+              <li data-i18n="faq.a17s3">Activate your license when prompted, or later under Account Pricing &amp; Quotes &gt; Pro account, using the license key from your purchase confirmation (administrator account required).</li>
+              <li data-i18n="faq.a17s4">Use Account Pricing &amp; Quotes &gt; Convert to order (Pro) for quote status, expiry, CSV export, quote PDFs and conversion, and &gt; Fixed prices (Pro) for per-account fixed prices.</li>
+            </ol>
+            <p data-i18n="faq.a17p">Your existing quotes, discounts and settings carry over — nothing is moved or deleted when you add Pro.</p>
           </details>
           <details class="faq-item">
             <summary data-i18n="faq.q4">Which quotes can be converted to an order?</summary>
@@ -1037,7 +1056,7 @@
                 <h4>1.0.2</h4>
                 <span class="badge badge-accent" data-i18n="cl.v100.badge">Live · on sale now (Freemius)</span>
               </div>
-              <p class="log-date" data-i18n="cl.v100.date">Released December 27, 2026 · Freemius · requires Free Core 0.1.0+ and WooCommerce</p>
+              <p class="log-date" data-i18n="cl.v100.date">Released December 27, 2026 · Freemius · requires Free Core 0.1.1+ (recommended) and WooCommerce</p>
               <ul>
                 <li data-i18n="cl.v100.i1"><code>accepted</code> / <code>expired</code> quote statuses &amp; expiry date workflow.</li>
                 <li data-i18n="cl.v100.i2">Quote-to-order conversion for <code>accepted</code>, unexpired quotes, with duplicate-order protection.</li>
@@ -1131,7 +1150,7 @@
     "glance.k5": "Pro price",
     "glance.v5": "$49 / yr (1 site) · $99 / yr (5 sites), excl. VAT — on sale now via Freemius checkout · 14-day refund policy",
     "glance.k6": "Requirements",
-    "glance.v6": "WooCommerce · Free Core 0.1.0+ for Pro",
+    "glance.v6": "WooCommerce · Free Core 0.1.1+ recommended for Pro",
     "glance.k7": "Payments",
     "glance.v7": "Freemius (Merchant of Record)",
     "glance.k8": "Support",
@@ -1159,7 +1178,7 @@
     "free.f7b": "— For simple and variable products without a sale price, the regular price is shown struck through next to the per-account discounted price. Included since 0.1.1.",
     "pro.h": "Pro Add-on",
     "pro.badge": "1.0.2 · on sale now",
-    "pro.sub": "Adds quote-to-order automation, exports and a license. Requires AccountQuote Free Core 0.1.0+ and WooCommerce.",
+    "pro.sub": "Adds quote-to-order automation, exports and a license. Requires WooCommerce and AccountQuote Free Core (0.1.1+ recommended).",
     "pro.f1t": "<code>Accepted</code> / <code>Expired</code> quote statuses &amp; expiry date workflow",
     "pro.f1b": "— Pro adds the <code>accepted</code> and <code>expired</code> quote statuses and an expiry date (validity date) workflow for quotes, the states the conversion step relies on.",
     "pro.f2t": "Quote-to-Order Conversion",
@@ -1265,7 +1284,7 @@
     "faq.q2": "What is included in the free core?",
     "faq.a2": "Per-account discounts (0–90%), the quote request form and shortcode (<code>[jwonaq_quote_form]</code>, or <code>[jwonaq_quote_form product_id=&quot;123&quot;]</code> for a specific product), quote-only mode, the admin quote list with statuses (<code>new</code>, <code>replied</code>, <code>closed</code>), email notifications, and WordPress privacy tools support (personal data export and erase for quote data). Free Core 0.1.2 — the build available on WordPress.org today — includes the regular-price strikethrough display for simple and variable products without a sale price; 0.1.0 was the first submission. Pro adds the <code>accepted</code> and <code>expired</code> statuses and an expiry date workflow.",
     "faq.q3": "What does the Pro add-on include?",
-    "faq.a3": "The <code>accepted</code> and <code>expired</code> quote statuses and expiry date workflow; quote-to-order conversion for accepted quotes that are still valid, with duplicate-order protection; the <code>on-hold</code> shipping confirmation guard; PDF quote export; per-account fixed pricing; CSV export; and Freemius licensing with 1 year of updates and email support. Pro requires AccountQuote Free Core 0.1.0+ and WooCommerce.",
+    "faq.a3": "The <code>accepted</code> and <code>expired</code> quote statuses and expiry date workflow; quote-to-order conversion for accepted quotes that are still valid, with duplicate-order protection; the <code>on-hold</code> shipping confirmation guard; PDF quote export; per-account fixed pricing; CSV export; and Freemius licensing with 1 year of updates and email support. Pro requires AccountQuote Free Core (0.1.1+ recommended) and WooCommerce.",
     "faq.q4": "Which quotes can be converted to an order?",
     "faq.a4": "With the Pro add-on, only quotes with status <code>accepted</code> whose validity date has not passed. Quotes in <code>new</code>, <code>replied</code>, <code>expired</code> or <code>closed</code> status are refused, and an accepted quote whose expiry date has passed is refused as well. If you agree terms offline, mark the quote <code>accepted</code> first — that marking is the audit point. Each quote produces one order; a repeated or concurrent attempt is rejected and the existing order is kept.",
     "faq.q5": "Is shipping calculated or added automatically?",
@@ -1292,6 +1311,12 @@
     "faq.a15": "Quote and pricing data stays in your own WordPress database. License activation, updates and optional usage analytics communicate with Freemius (freemius.com); you can skip or revoke analytics consent at any time.",
     "faq.q16": "What support is included?",
     "faq.a16": "Free Core support is provided through the WordPress.org support forum. Paid Pro licenses include email support for 1 year, while the license is active. Have a compatibility issue? Email support is included with every active Pro license.",
+    "faq.q17": "How do I install Pro after purchase?",
+    "faq.a17s1": "Install and activate WooCommerce and the free AccountQuote core from WordPress.org (0.1.1 or later recommended).",
+    "faq.a17s2": "In wp-admin, go to Plugins &gt; Add New &gt; Upload Plugin, upload the Pro ZIP from your Freemius purchase confirmation, and activate it. Keep the free core active — Pro is an add-on, not a replacement.",
+    "faq.a17s3": "Activate your license when prompted, or later under Account Pricing &amp; Quotes &gt; Pro account, using the license key from your purchase confirmation (administrator account required).",
+    "faq.a17s4": "Use Account Pricing &amp; Quotes &gt; Convert to order (Pro) for quote status, expiry, CSV export, quote PDFs and conversion, and &gt; Fixed prices (Pro) for per-account fixed prices.",
+    "faq.a17p": "Your existing quotes, discounts and settings carry over — nothing is moved or deleted when you add Pro.",
     "cl.label": "Changelog",
     "cl.h2": "Release notes",
     "cl.lead": "Versions and release scope for AccountQuote for WooCommerce (Free Core) and the Pro add-on.",
@@ -1318,7 +1343,7 @@
     "cl.pro.h": "AccountQuote Pro · Add-on",
     "cl.pro.badge": "Freemius",
     "cl.v100.badge": "Live · on sale now (Freemius)",
-    "cl.v100.date": "Released December 27, 2026 · Freemius · requires Free Core 0.1.0+ and WooCommerce",
+    "cl.v100.date": "Released December 27, 2026 · Freemius · requires Free Core 0.1.1+ (recommended) and WooCommerce",
     "cl.v100.i1": "<code>accepted</code> / <code>expired</code> quote statuses &amp; expiry date workflow.",
     "cl.v100.i2": "Quote-to-order conversion for <code>accepted</code>, unexpired quotes, with duplicate-order protection.",
     "cl.v100.i3": "Shipping confirmation guard: <code>on-hold</code> order with a shipping-review flag and order note; payment blocked until the shipping cost is confirmed; explicit FREE action for free shipping; saved address required for shipping-required products (virtual products may convert for guests).",
@@ -1383,7 +1408,7 @@
     "glance.k5": "Pro 가격",
     "glance.v5": "연 $49(1사이트) · 연 $99(5사이트), 부가세 별도 — Freemius 결제 화면에서 판매 중 · 14일 환불 정책",
     "glance.k6": "요구 사항",
-    "glance.v6": "WooCommerce · Pro는 무료 Core 0.1.0 이상",
+    "glance.v6": "WooCommerce · Pro는 무료 Core 0.1.1 이상 권장",
     "glance.k7": "결제",
     "glance.v7": "Freemius (Merchant of Record)",
     "glance.k8": "지원",
@@ -1411,7 +1436,7 @@
     "free.f7b": "— 세일가가 없는 단일·가변 상품에서, 계정별 할인가 옆에 정상가를 취소선으로 함께 보여줍니다. 0.1.1부터 포함됩니다.",
     "pro.h": "Pro 애드온",
     "pro.badge": "1.0.2 · 판매 중",
-    "pro.sub": "견적–주문 자동화, 내보내기, 라이선스를 더합니다. AccountQuote 무료 Core 0.1.0 이상과 WooCommerce가 필요합니다.",
+    "pro.sub": "견적–주문 자동화, 내보내기, 라이선스를 더합니다. WooCommerce와 AccountQuote 무료 Core(0.1.1 이상 권장)가 필요합니다.",
     "pro.f1t": "<code>Accepted</code> / <code>Expired</code> 견적 상태 및 만료일 워크플로",
     "pro.f1b": "— Pro가 <code>accepted</code>·<code>expired</code> 견적 상태와 만료일(유효기간) 워크플로를 더합니다. 주문 전환 단계가 기대는 상태입니다.",
     "pro.f2t": "견적–주문 전환(수락·유효 견적)",
@@ -1517,7 +1542,7 @@
     "faq.q2": "무료 Core에는 무엇이 포함되나요?",
     "faq.a2": "계정별 할인(0~90%), 견적 요청 양식과 숏코드(<code>[jwonaq_quote_form]</code>, 특정 상품은 <code>[jwonaq_quote_form product_id=&quot;123&quot;]</code>), 견적 전용 모드, 상태가 있는 관리자 견적 목록(<code>new</code>, <code>replied</code>, <code>closed</code>), 이메일 알림, WordPress 개인정보 도구 지원(견적 데이터 개인정보 내보내기·삭제)이 포함됩니다. 무료 Core 0.1.2가 현재 WordPress.org에 공개된 빌드이며, 세일가 없는 단일·가변 상품의 정상가 취소선 표시를 포함합니다. 0.1.0이 첫 제출 빌드였습니다. Pro가 <code>accepted</code>·<code>expired</code> 상태와 만료일 워크플로를 추가합니다.",
     "faq.q3": "Pro 애드온에는 무엇이 포함되나요?",
-    "faq.a3": "<code>accepted</code>·<code>expired</code> 견적 상태와 만료일 워크플로, 유효한 승인 견적의 견적–주문 전환(중복 주문 차단), <code>on-hold</code> 배송비 확인 절차, PDF 견적서 내보내기, 계정별 고정가, CSV 내보내기, 그리고 1년 업데이트와 이메일 지원이 포함된 Freemius 라이선스가 제공됩니다. Pro는 AccountQuote 무료 Core 0.1.0 이상과 WooCommerce가 필요합니다.",
+    "faq.a3": "<code>accepted</code>·<code>expired</code> 견적 상태와 만료일 워크플로, 유효한 승인 견적의 견적–주문 전환(중복 주문 차단), <code>on-hold</code> 배송비 확인 절차, PDF 견적서 내보내기, 계정별 고정가, CSV 내보내기, 그리고 1년 업데이트와 이메일 지원이 포함된 Freemius 라이선스가 제공됩니다. Pro는 AccountQuote 무료 Core(0.1.1 이상 권장)와 WooCommerce가 필요합니다.",
     "faq.q4": "어떤 견적을 주문으로 전환할 수 있나요?",
     "faq.a4": "Pro 애드온에서는 상태가 <code>accepted</code>이고 유효기간이 지나지 않은 견적만 가능합니다. <code>new</code>, <code>replied</code>, <code>expired</code>, <code>closed</code> 상태의 견적은 거부되고, 만료일이 지난 승인 견적도 거부됩니다. 오프라인에서 조건에 합의했다면 먼저 견적을 <code>accepted</code>로 표시하세요. 그 표시가 감사 기준점입니다. 견적 하나는 주문 하나를 만들며, 반복되거나 동시에 들어온 시도는 거부되고 기존 주문은 유지됩니다.",
     "faq.q5": "배송비가 자동으로 계산되거나 합산되나요?",
@@ -1544,6 +1569,12 @@
     "faq.a15": "견적과 가격 데이터는 고객님의 WordPress 데이터베이스에 남습니다. 라이선스 활성화, 업데이트, 선택적 사용 통계는 Freemius(freemius.com)와 통신하며, 통계 동의는 언제든 거부하거나 철회할 수 있습니다.",
     "faq.q16": "어떤 지원이 포함되나요?",
     "faq.a16": "무료 Core 지원은 WordPress.org 지원 포럼에서 제공됩니다. 유료 Pro 라이선스에는 라이선스가 활성 상태인 동안 1년 이메일 지원이 포함됩니다. 호환성 문제가 있으신가요? 활성 Pro 라이선스에는 이메일 지원이 포함됩니다.",
+    "faq.q17": "Pro를 구매한 뒤 어떻게 설치하나요?",
+    "faq.a17s1": "WordPress.org에서 WooCommerce와 무료 AccountQuote Core를 설치하고 활성화합니다(0.1.1 이상 권장).",
+    "faq.a17s2": "wp-admin에서 플러그인 &gt; 새로 추가 &gt; 플러그인 업로드로 이동해 Freemius 구매 확인 메일에 있는 Pro ZIP 파일을 업로드하고 활성화합니다. 무료 Core는 활성 상태로 유지하세요 — Pro는 대체품이 아니라 애드온입니다.",
+    "faq.a17s3": "안내가 나오면 라이선스를 활성화하거나, 나중에 Account Pricing &amp; Quotes &gt; Pro account에서 구매 확인 메일의 라이선스 키로 활성화합니다(관리자 계정 필요).",
+    "faq.a17s4": "Account Pricing &amp; Quotes &gt; Convert to order (Pro)에서 견적 상태, 만료일, CSV 내보내기, 견적 PDF, 견적–주문 전환을 사용하고, &gt; Fixed prices (Pro)에서 계정별 고정가를 설정합니다.",
+    "faq.a17p": "기존 견적, 할인, 설정은 그대로 이어집니다 — Pro를 추가해도 옮기거나 삭제되는 것은 없습니다.",
     "cl.label": "변경 이력",
     "cl.h2": "릴리스 노트",
     "cl.lead": "AccountQuote for WooCommerce(무료 Core)와 Pro 애드온의 버전 및 릴리스 범위.",
@@ -1570,7 +1601,7 @@
     "cl.pro.h": "AccountQuote Pro · 애드온",
     "cl.pro.badge": "Freemius",
     "cl.v100.badge": "출시 · 판매 중 (Freemius)",
-    "cl.v100.date": "2026년 12월 27일 출시 · Freemius · 무료 Core 0.1.0 이상 및 WooCommerce 필요",
+    "cl.v100.date": "2026년 12월 27일 출시 · Freemius · 무료 Core 0.1.1 이상(권장) 및 WooCommerce 필요",
     "cl.v100.i1": "<code>accepted</code> / <code>expired</code> 견적 상태 및 만료일 워크플로.",
     "cl.v100.i2": "<code>accepted</code>·미만료 견적의 견적–주문 전환: 중복 주문 차단.",
     "cl.v100.i3": "배송비 확인 절차: 배송 검토 플래그와 주문 메모가 붙은 <code>on-hold</code> 주문, 배송비 확인 전 결제 차단, 무료 배송 시 FREE 액션, 배송 필요 상품은 저장된 주소 필요(가상 상품은 비회원 전환 가능).",
@@ -1635,7 +1666,7 @@
     "glance.k5": "Pro価格",
     "glance.v5": "年$49(1サイト) · 年$99(5サイト)、税別 — Freemiusの購入手続き画面で販売中 · 14日間の返金ポリシー",
     "glance.k6": "要件",
-    "glance.v6": "WooCommerce · Proは無料Core 0.1.0以上",
+    "glance.v6": "WooCommerce · Proは無料Core 0.1.1以上推奨",
     "glance.k7": "決済",
     "glance.v7": "Freemius (Merchant of Record)",
     "glance.k8": "サポート",
@@ -1663,7 +1694,7 @@
     "free.f7b": "— セール価格のないシンプル商品・バリエーション商品で、アカウント別割引価格の隣に通常価格を取り消し線で表示します。0.1.1から含まれます。",
     "pro.h": "Proアドオン",
     "pro.badge": "1.0.2 · 販売中",
-    "pro.sub": "見積〜受注の自動化、エクスポート、ライセンスを追加します。AccountQuote無料Core 0.1.0以上とWooCommerceが必要です。",
+    "pro.sub": "見積〜受注の自動化、エクスポート、ライセンスを追加します。WooCommerceとAccountQuote無料Core(0.1.1以上推奨)が必要です。",
     "pro.f1t": "<code>Accepted</code> / <code>Expired</code>の見積ステータスと有効期限ワークフロー",
     "pro.f1b": "— Proは<code>accepted</code>と<code>expired</code>の見積ステータス、および見積の有効期限(有効日)ワークフローを追加します。受注変換の前提となる状態です。",
     "pro.f2t": "見積〜受注変換",
@@ -1769,7 +1800,7 @@
     "faq.q2": "無料Coreには何が含まれますか?",
     "faq.a2": "アカウント別割引(0〜90%)、見積依頼フォームとショートコード(<code>[jwonaq_quote_form]</code>、特定商品は<code>[jwonaq_quote_form product_id=&quot;123&quot;]</code>)、見積専用モード、ステータス付きの管理画面の見積一覧(<code>new</code>、<code>replied</code>、<code>closed</code>)、メール通知、WordPressプライバシーツールの対応(見積データの個人データのエクスポートと削除)が含まれます。無料Core 0.1.2が現在WordPress.orgで公開されているビルドで、セール価格のないシンプル商品・バリエーション商品の通常価格の取り消し線表示を含みます。0.1.0が最初の提出ビルドでした。Proが<code>accepted</code>と<code>expired</code>のステータスおよび有効期限ワークフローを追加します。",
     "faq.q3": "Proアドオンには何が含まれますか?",
-    "faq.a3": "<code>accepted</code>と<code>expired</code>の見積ステータスと有効期限ワークフロー、有効期限内の承認済み見積の見積〜受注変換(重複受注の防止)、<code>on-hold</code>の送料確認のガード、PDF見積書のエクスポート、アカウント別固定価格、CSVエクスポート、そして1年間のアップデートとメールサポートを含むFreemiusライセンスが含まれます。ProはAccountQuote無料Core 0.1.0以上とWooCommerceが必要です。",
+    "faq.a3": "<code>accepted</code>と<code>expired</code>の見積ステータスと有効期限ワークフロー、有効期限内の承認済み見積の見積〜受注変換(重複受注の防止)、<code>on-hold</code>の送料確認のガード、PDF見積書のエクスポート、アカウント別固定価格、CSVエクスポート、そして1年間のアップデートとメールサポートを含むFreemiusライセンスが含まれます。ProはAccountQuote無料Core(0.1.1以上推奨)とWooCommerceが必要です。",
     "faq.q4": "どの見積を受注に変換できますか?",
     "faq.a4": "Proアドオンでは、ステータスが<code>accepted</code>で有効期限が過ぎていない見積のみです。<code>new</code>、<code>replied</code>、<code>expired</code>、<code>closed</code>の見積は拒否され、有効期限を過ぎた承認済み見積も拒否されます。オフラインで条件に合意した場合は、先に見積を<code>accepted</code>にしてください。この操作が監査の基準点になります。1つの見積から作成される受注は1件で、繰り返しや同時の試行は拒否され、既存の受注は保持されます。",
     "faq.q5": "送料は自動で計算・加算されますか?",
@@ -1796,6 +1827,12 @@
     "faq.a15": "見積と価格のデータはお客様自身のWordPressデータベースに保存されます。ライセンスの有効化、アップデート、任意の利用状況分析はFreemius(freemius.com)と通信します。分析への同意はいつでも拒否・撤回できます。",
     "faq.q16": "どのようなサポートが含まれますか?",
     "faq.a16": "無料Coreのサポートは、WordPress.org サポートフォーラムで提供されます。有料Proライセンスには、ライセンスが有効な間、1年間のメールサポートが含まれます。互換性の問題がありますか?有効なProライセンスにはメールサポートが含まれます。",
+    "faq.q17": "購入後にProをインストールするには?",
+    "faq.a17s1": "WordPress.orgからWooCommerceと無料のAccountQuote Coreをインストールして有効化します(0.1.1以上を推奨)。",
+    "faq.a17s2": "wp-adminでプラグイン &gt; 新規追加 &gt; プラグインのアップロードに進み、Freemiusの購入確認メールにあるProのZIPをアップロードして有効化します。無料Coreは有効のままにしてください — Proは代替品ではなくアドオンです。",
+    "faq.a17s3": "プロンプトが表示されたらライセンスを有効化するか、後でAccount Pricing &amp; Quotes &gt; Pro accountから購入確認メールのライセンスキーで有効化します(管理者アカウントが必要です)。",
+    "faq.a17s4": "Account Pricing &amp; Quotes &gt; Convert to order (Pro)で見積ステータス、有効期限、CSVエクスポート、見積PDF、見積〜受注変換を、&gt; Fixed prices (Pro)でアカウント別固定価格を使用します。",
+    "faq.a17p": "既存の見積、割引、設定はそのまま引き継がれます — Proを追加しても移動・削除されるものはありません。",
     "cl.label": "変更履歴",
     "cl.h2": "リリースノート",
     "cl.lead": "AccountQuote for WooCommerce(無料Core)とProアドオンのバージョンとリリース範囲。",
@@ -1822,7 +1859,7 @@
     "cl.pro.h": "AccountQuote Pro · アドオン",
     "cl.pro.badge": "Freemius",
     "cl.v100.badge": "リリース済み · 販売中 (Freemius)",
-    "cl.v100.date": "2026年12月27日リリース · Freemius · 無料Core 0.1.0以上とWooCommerceが必要",
+    "cl.v100.date": "2026年12月27日リリース · Freemius · 無料Core 0.1.1以上(推奨)とWooCommerceが必要",
     "cl.v100.i1": "<code>accepted</code> / <code>expired</code>の見積ステータスと有効期限ワークフロー。",
     "cl.v100.i2": "<code>accepted</code>で有効期限内の見積の見積〜受注変換: 重複受注の防止。",
     "cl.v100.i3": "送料確認のガード: 送料確認フラグと注文メモが付いた<code>on-hold</code>受注、送料確認までの支払いブロック、送料無料時のFREEアクション、送料が必要な商品には保存済み住所が必要(バーチャル商品はゲストでも変換可)。",
@@ -1887,7 +1924,7 @@
     "glance.k5": "Precio Pro",
     "glance.v5": "49 USD/año (1 sitio) · 99 USD/año (5 sitios), sin IVA — a la venta en el pago de Freemius · política de reembolso de 14 días",
     "glance.k6": "Requisitos",
-    "glance.v6": "WooCommerce · Core gratuito 0.1.0 o superior para Pro",
+    "glance.v6": "WooCommerce · Core gratuito 0.1.1 o superior recomendado para Pro",
     "glance.k7": "Pagos",
     "glance.v7": "Freemius (Merchant of Record)",
     "glance.k8": "Soporte",
@@ -1915,7 +1952,7 @@
     "free.f7b": "— En productos simples y variables sin precio de oferta, el precio habitual se muestra tachado junto al precio con descuento por cuenta. Incluido desde la versión 0.1.1.",
     "pro.h": "Complemento Pro",
     "pro.badge": "1.0.2 · a la venta",
-    "pro.sub": "Añade automatización de presupuesto a pedido, exportaciones y licencia. Requiere AccountQuote Core gratuito 0.1.0 o superior y WooCommerce.",
+    "pro.sub": "Añade automatización de presupuesto a pedido, exportaciones y licencia. Requiere WooCommerce y AccountQuote Core gratuito (0.1.1 o superior recomendado).",
     "pro.f1t": "Estados de presupuesto <code>Accepted</code> / <code>Expired</code> y flujo de fecha de caducidad",
     "pro.f1b": "— Pro añade los estados de presupuesto <code>accepted</code> y <code>expired</code> y un flujo de fecha de caducidad (fecha de validez), los estados en los que se apoya la conversión.",
     "pro.f2t": "Conversión de presupuesto a pedido",
@@ -2021,7 +2058,7 @@
     "faq.q2": "¿Qué incluye el Core gratuito?",
     "faq.a2": "Descuentos por cuenta (0–90 %), el formulario de solicitud de presupuesto y su shortcode (<code>[jwonaq_quote_form]</code>, o <code>[jwonaq_quote_form product_id=&quot;123&quot;]</code> para un producto concreto), el modo solo presupuesto, la lista de presupuestos del panel con estados (<code>new</code>, <code>replied</code>, <code>closed</code>), notificaciones por correo y compatibilidad con las herramientas de privacidad de WordPress (exportación y borrado de datos personales de los presupuestos). El Core gratuito 0.1.2 es la versión disponible hoy en WordPress.org e incluye el precio habitual tachado en productos simples y variables sin precio de oferta; la 0.1.0 fue el primer envío. Pro añade los estados <code>accepted</code> y <code>expired</code> y el flujo de fecha de caducidad.",
     "faq.q3": "¿Qué incluye el complemento Pro?",
-    "faq.a3": "Los estados de presupuesto <code>accepted</code> y <code>expired</code> y el flujo de fecha de caducidad; conversión de presupuesto a pedido para presupuestos aceptados aún vigentes, con protección frente a pedidos duplicados; la confirmación de envío con pedido <code>on-hold</code>; exportación de presupuestos en PDF; precios fijos por cuenta; exportación de CSV; y licencia de Freemius con 1 año de actualizaciones y soporte por correo. Pro requiere AccountQuote Core gratuito 0.1.0 o superior y WooCommerce.",
+    "faq.a3": "Los estados de presupuesto <code>accepted</code> y <code>expired</code> y el flujo de fecha de caducidad; conversión de presupuesto a pedido para presupuestos aceptados aún vigentes, con protección frente a pedidos duplicados; la confirmación de envío con pedido <code>on-hold</code>; exportación de presupuestos en PDF; precios fijos por cuenta; exportación de CSV; y licencia de Freemius con 1 año de actualizaciones y soporte por correo. Pro requiere AccountQuote Core gratuito (0.1.1 o superior recomendado) y WooCommerce.",
     "faq.q4": "¿Qué presupuestos se pueden convertir en pedido?",
     "faq.a4": "Con el complemento Pro, solo los presupuestos con estado <code>accepted</code> cuya fecha de validez no haya pasado. Se rechazan los presupuestos en estado <code>new</code>, <code>replied</code>, <code>expired</code> o <code>closed</code>, y también un presupuesto aceptado cuya fecha de caducidad ya pasó. Si acuerda las condiciones fuera del sistema, marque antes el presupuesto como <code>accepted</code>: esa marca es el punto de auditoría. Cada presupuesto genera un pedido; un intento repetido o simultáneo se rechaza y se conserva el pedido existente.",
     "faq.q5": "¿El envío se calcula o se suma automáticamente?",
@@ -2048,6 +2085,12 @@
     "faq.a15": "Los datos de presupuestos y precios permanecen en su propia base de datos de WordPress. La activación de la licencia, las actualizaciones y las estadísticas de uso opcionales se comunican con Freemius (freemius.com); puede rechazar o retirar el consentimiento de estadísticas en cualquier momento.",
     "faq.q16": "¿Qué soporte se incluye?",
     "faq.a16": "El soporte del Core gratuito se ofrece en el foro de soporte de WordPress.org. Las licencias Pro de pago incluyen soporte por correo durante 1 año, mientras la licencia está activa. ¿Tiene un problema de compatibilidad? Todas las licencias Pro activas incluyen soporte por correo electrónico.",
+    "faq.q17": "¿Cómo instalo Pro después de la compra?",
+    "faq.a17s1": "Instale y active WooCommerce y el Core gratuito de AccountQuote desde WordPress.org (se recomienda la 0.1.1 o posterior).",
+    "faq.a17s2": "En wp-admin, vaya a Plugins &gt; Añadir nuevo &gt; Subir plugin, suba el ZIP de Pro de su confirmación de compra de Freemius y actívelo. Mantenga activo el Core gratuito: Pro es un complemento, no un reemplazo.",
+    "faq.a17s3": "Active su licencia cuando se le solicite, o más tarde en Account Pricing &amp; Quotes &gt; Pro account, con la clave de licencia de su confirmación de compra (se requiere una cuenta de administrador).",
+    "faq.a17s4": "Use Account Pricing &amp; Quotes &gt; Convert to order (Pro) para el estado del presupuesto, la caducidad, la exportación de CSV, los presupuestos en PDF y la conversión, y &gt; Fixed prices (Pro) para los precios fijos por cuenta.",
+    "faq.a17p": "Sus presupuestos, descuentos y ajustes existentes se conservan: no se mueve ni se elimina nada al añadir Pro.",
     "cl.label": "Cambios",
     "cl.h2": "Notas de la versión",
     "cl.lead": "Versiones y alcance de cada versión de AccountQuote for WooCommerce (Core gratuito) y del complemento Pro.",
@@ -2074,7 +2117,7 @@
     "cl.pro.h": "AccountQuote Pro · Complemento",
     "cl.pro.badge": "Freemius",
     "cl.v100.badge": "Publicado · a la venta (Freemius)",
-    "cl.v100.date": "Publicado el 27 de diciembre de 2026 · Freemius · requiere Core gratuito 0.1.0 o superior y WooCommerce",
+    "cl.v100.date": "Publicado el 27 de diciembre de 2026 · Freemius · requiere Core gratuito 0.1.1 o superior (recomendado) y WooCommerce",
     "cl.v100.i1": "Estados de presupuesto <code>accepted</code> / <code>expired</code> y flujo de fecha de caducidad.",
     "cl.v100.i2": "Conversión de presupuesto a pedido para presupuestos <code>accepted</code> y vigentes, con protección frente a pedidos duplicados.",
     "cl.v100.i3": "Confirmación de envío: pedido <code>on-hold</code> con marca de revisión de envío y nota de pedido; pago bloqueado hasta confirmar el coste de envío; acción FREE explícita para envío gratuito; dirección guardada obligatoria en productos que requieren envío (los productos virtuales pueden convertirse para invitados).",
@@ -2139,7 +2182,7 @@
     "glance.k5": "Pro-Preis",
     "glance.v5": "49 USD / Jahr (1 Website) · 99 USD / Jahr (5 Websites), zzgl. MwSt. — jetzt im Verkauf über den Freemius-Checkout · 14-tägige Rückerstattungsrichtlinie",
     "glance.k6": "Voraussetzungen",
-    "glance.v6": "WooCommerce · Kostenloser Core 0.1.0+ für Pro",
+    "glance.v6": "WooCommerce · Kostenloser Core 0.1.1+ empfohlen für Pro",
     "glance.k7": "Zahlung",
     "glance.v7": "Freemius (Merchant of Record)",
     "glance.k8": "Support",
@@ -2167,7 +2210,7 @@
     "free.f7b": "— Bei einfachen und variablen Produkten ohne Angebotspreis wird der reguläre Preis neben dem kontoindividuellen Rabattpreis durchgestrichen angezeigt. Enthalten seit 0.1.1.",
     "pro.h": "Pro-Add-on",
     "pro.badge": "1.0.2 · jetzt im Verkauf",
-    "pro.sub": "Ergänzt Automatisierung von Angebot zu Auftrag, Exporte und eine Lizenz. Erfordert AccountQuote Kostenloser Core 0.1.0+ und WooCommerce.",
+    "pro.sub": "Ergänzt Automatisierung von Angebot zu Auftrag, Exporte und eine Lizenz. Erfordert WooCommerce und AccountQuote Kostenloser Core (0.1.1+ empfohlen).",
     "pro.f1t": "Angebotsstatus <code>Accepted</code> / <code>Expired</code> und Workflow für das Ablaufdatum",
     "pro.f1b": "— Pro ergänzt die Angebotsstatus <code>accepted</code> und <code>expired</code> sowie einen Workflow für das Ablaufdatum (Gültigkeitsdatum) von Angeboten – die Zustände, auf denen die Umwandlung aufbaut.",
     "pro.f2t": "Umwandlung von Angeboten in Aufträge",
@@ -2273,7 +2316,7 @@
     "faq.q2": "Was ist im kostenlosen Core enthalten?",
     "faq.a2": "Kontoindividuelle Rabatte (0–90 %), das Angebotsformular und der Shortcode (<code>[jwonaq_quote_form]</code> bzw. <code>[jwonaq_quote_form product_id=&quot;123&quot;]</code> für ein bestimmtes Produkt), der reine Angebotsmodus, die Angebotsliste im Admin mit Status (<code>new</code>, <code>replied</code>, <code>closed</code>), E-Mail-Benachrichtigungen und Unterstützung der WordPress-Datenschutzwerkzeuge (Export und Löschung personenbezogener Daten für Angebotsdaten). Kostenloser Core 0.1.2 ist der heute bei WordPress.org verfügbare Build und enthält den durchgestrichenen regulären Preis für einfache und variable Produkte ohne Angebotspreis; 0.1.0 war die erste Einreichung. Pro ergänzt die Status <code>accepted</code> und <code>expired</code> sowie einen Workflow für das Ablaufdatum.",
     "faq.q3": "Was enthält das Pro-Add-on?",
-    "faq.a3": "Die Angebotsstatus <code>accepted</code> und <code>expired</code> sowie den Workflow für das Ablaufdatum; die Umwandlung akzeptierter, noch gültiger Angebote in Aufträge mit Schutz vor Doppelaufträgen; die Versandbestätigung mit <code>on-hold</code>-Auftrag; den Export von PDF-Angeboten; kontoindividuelle Festpreise; CSV-Export; und Freemius-Lizenzierung mit 1 Jahr Updates und E-Mail-Support. Pro erfordert AccountQuote Kostenloser Core 0.1.0+ und WooCommerce.",
+    "faq.a3": "Die Angebotsstatus <code>accepted</code> und <code>expired</code> sowie den Workflow für das Ablaufdatum; die Umwandlung akzeptierter, noch gültiger Angebote in Aufträge mit Schutz vor Doppelaufträgen; die Versandbestätigung mit <code>on-hold</code>-Auftrag; den Export von PDF-Angeboten; kontoindividuelle Festpreise; CSV-Export; und Freemius-Lizenzierung mit 1 Jahr Updates und E-Mail-Support. Pro erfordert AccountQuote Kostenloser Core (0.1.1+ empfohlen) und WooCommerce.",
     "faq.q4": "Welche Angebote lassen sich in einen Auftrag umwandeln?",
     "faq.a4": "Mit dem Pro-Add-on nur Angebote mit Status <code>accepted</code>, deren Gültigkeitsdatum nicht überschritten ist. Angebote mit Status <code>new</code>, <code>replied</code>, <code>expired</code> oder <code>closed</code> werden abgelehnt, ebenso ein akzeptiertes Angebot nach Ablauf. Wenn Sie Konditionen außerhalb des Systems vereinbaren, markieren Sie das Angebot zuerst als <code>accepted</code> – diese Markierung ist der Prüfpunkt. Aus jedem Angebot entsteht ein Auftrag; ein wiederholter oder gleichzeitiger Versuch wird abgelehnt und der bestehende Auftrag bleibt erhalten.",
     "faq.q5": "Werden Versandkosten automatisch berechnet oder addiert?",
@@ -2300,6 +2343,12 @@
     "faq.a15": "Angebots- und Preisdaten bleiben in Ihrer eigenen WordPress-Datenbank. Lizenzaktivierung, Updates und optionale Nutzungsstatistiken kommunizieren mit Freemius (freemius.com); die Zustimmung zu Statistiken können Sie jederzeit ablehnen oder widerrufen.",
     "faq.q16": "Welcher Support ist enthalten?",
     "faq.a16": "Der Support für den kostenlosen Core erfolgt über das Support-Forum von WordPress.org. Kostenpflichtige Pro-Lizenzen enthalten 1 Jahr E-Mail-Support, solange die Lizenz aktiv ist. Ein Kompatibilitätsproblem? Jede aktive Pro-Lizenz enthält Support per E-Mail.",
+    "faq.q17": "Wie installiere ich Pro nach dem Kauf?",
+    "faq.a17s1": "Installieren und aktivieren Sie WooCommerce und den kostenlosen AccountQuote-Core von WordPress.org (0.1.1 oder neuer empfohlen).",
+    "faq.a17s2": "Gehen Sie in wp-admin zu Plugins &gt; Installieren &gt; Plugin hochladen, laden Sie das Pro-ZIP aus Ihrer Freemius-Kaufbestätigung hoch und aktivieren Sie es. Lassen Sie den kostenlosen Core aktiv — Pro ist ein Add-on, kein Ersatz.",
+    "faq.a17s3": "Aktivieren Sie Ihre Lizenz bei Aufforderung oder später unter Account Pricing &amp; Quotes &gt; Pro account mit dem Lizenzschlüssel aus Ihrer Kaufbestätigung (Administratorkonto erforderlich).",
+    "faq.a17s4": "Unter Account Pricing &amp; Quotes &gt; Convert to order (Pro) finden Sie Angebotsstatus, Ablaufdatum, CSV-Export, PDF-Angebote und die Umwandlung, und unter &gt; Fixed prices (Pro) die kontoindividuellen Festpreise.",
+    "faq.a17p": "Ihre bestehenden Angebote, Rabatte und Einstellungen bleiben erhalten — beim Hinzufügen von Pro wird nichts verschoben oder gelöscht.",
     "cl.label": "Änderungen",
     "cl.h2": "Versionshinweise",
     "cl.lead": "Versionen und Umfang der Releases von AccountQuote for WooCommerce (Kostenloser Core) und dem Pro-Add-on.",
@@ -2326,7 +2375,7 @@
     "cl.pro.h": "AccountQuote Pro · Add-on",
     "cl.pro.badge": "Freemius",
     "cl.v100.badge": "Veröffentlicht · jetzt im Verkauf (Freemius)",
-    "cl.v100.date": "Veröffentlicht am 27. Dezember 2026 · Freemius · erfordert Kostenlosen Core 0.1.0+ und WooCommerce",
+    "cl.v100.date": "Veröffentlicht am 27. Dezember 2026 · Freemius · erfordert Kostenlosen Core 0.1.1+ (empfohlen) und WooCommerce",
     "cl.v100.i1": "Angebotsstatus <code>accepted</code> / <code>expired</code> und Workflow für das Ablaufdatum.",
     "cl.v100.i2": "Umwandlung von <code>accepted</code>-Angeboten innerhalb der Gültigkeit in Aufträge, mit Schutz vor Doppelaufträgen.",
     "cl.v100.i3": "Versandbestätigung: <code>on-hold</code>-Auftrag mit Versandprüfungs-Flag und Auftragsnotiz; Zahlung gesperrt bis zur Bestätigung der Versandkosten; ausdrückliche FREE-Aktion bei kostenlosem Versand; gespeicherte Adresse für versandpflichtige Produkte erforderlich (virtuelle Produkte auch für Gäste umwandelbar).",
