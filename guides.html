@@ -32,7 +32,7 @@
         "description": "Source-checked guides for WooCommerce stores that sell to retail shoppers and trade accounts: quote requests without breaking checkout, shipping confirmed before a quote becomes an order, and how AccountQuote compares with WholesaleX, B2BKing and Wholesale Suite.",
         "inLanguage": "en",
         "datePublished": "2026-12-17",
-        "dateModified": "2026-12-27",
+        "dateModified": "2026-12-29",
         "url": "https://vmthis0307-boop.github.io/jwon-company/guides.html",
         "mainEntityOfPage": {
           "@type": "WebPage",
@@ -594,7 +594,7 @@
         <span><strong>Free Core 0.1.3</strong> — live on WordPress.org</span>
         <span><strong>Pro 1.1.5</strong> — on sale now · $29/yr (1 site) · $59/yr (5 sites)</span>
         <span><strong>Refunds</strong> — 14-day refund policy at Freemius checkout</span>
-        <span><strong>Last updated</strong> — December 27, 2026</span>
+        <span><strong>Last updated</strong> — December 29, 2026</span>
       </div>
       <div class="release-note">
         <p><strong>Free core 0.1.3 and Pro 1.1.5 are both live.</strong> The free core, version 0.1.3, is live on WordPress.org as <a href="https://wordpress.org/plugins/jwoncompany-account-pricing-quotes/" target="_blank" rel="noopener noreferrer">Jwoncompany Account Pricing and Quote Requests for WooCommerce</a>, so it can be installed and updated from WordPress.org today. Pro 1.1.5 is on sale now through Freemius checkout: <a href="https://checkout.freemius.com/plugin/49445/plan/87320/" target="_blank" rel="noopener noreferrer">Pro · 1 Site — $29/yr</a> or <a href="https://checkout.freemius.com/plugin/49445/plan/87333/" target="_blank" rel="noopener noreferrer">Pro · 5 Sites — $59/yr</a> (excl. VAT).</p>
@@ -648,7 +648,7 @@
         <article class="article" id="quote-request">
           <div class="article-meta">
             <span class="badge badge-accent">Guide 1</span>
-            <span>Updated December 27, 2026</span>
+            <span>Updated December 29, 2026</span>
           </div>
           <h3>How to Let B2B Customers Request a Quote in WooCommerce Without Breaking Checkout</h3>
           <div class="answer-box">
@@ -750,7 +750,7 @@
         <article class="article" id="shipping">
           <div class="article-meta">
             <span class="badge badge-accent">Guide 2</span>
-            <span>Updated December 27, 2026</span>
+            <span>Updated December 29, 2026</span>
           </div>
           <h3>How to Handle WooCommerce Shipping When Converting a B2B Quote to an Order</h3>
           <div class="answer-box">
@@ -890,7 +890,7 @@
         <article class="article" id="price-scope">
           <div class="article-meta">
             <span class="badge badge-accent">Guide 3</span>
-            <span>Updated December 27, 2026 · Vendor prices checked December 17, 2026</span>
+            <span>Updated December 29, 2026 · Vendor prices checked December 17, 2026</span>
           </div>
           <h3>AccountQuote vs. B2BKing vs. Wholesale Suite vs. WholesaleX: Lean Quoting Without Suite Bloat (2026)</h3>
           <div class="answer-box">
@@ -1010,8 +1010,8 @@
                   <td>Suite module (vendor-styled PDFs)</td>
                 </tr>
                 <tr>
-                  <td>CSV export</td>
-                  <td>Export only (Pro 1.1.5); no import</td>
+                  <td>CSV export &amp; ERP price import</td>
+                  <td>CSV export for quote requests (Pro 1.1.5); ERP/spreadsheet CSV import of per-account fixed prices included in Pro 1.1.5 (column mapping, dry-run, fail-closed, audit log); no quote or customer data import</td>
                   <td>Suite-dependent</td>
                 </tr>
                 <tr>
@@ -1203,7 +1203,7 @@
           </div>
 
           <h4>Where AccountQuote stops</h4>
-          <p>Not implemented, and not planned for this release: prices set by WordPress user role or order quantity, bulk order form, wallet, subaccounts, tax-exemption rules, cart-total or payment-method discount rules, and logos or terms blocks in the exported PDF. CSV is export only. If those are requirements rather than nice-to-haves, WholesaleX is the honest recommendation.</p>
+          <p>Not implemented, and not planned for this release: prices set by WordPress user role or order quantity, bulk order form, wallet, subaccounts, tax-exemption rules, cart-total or payment-method discount rules, and logos or terms blocks in the exported PDF. CSV export covers quote requests, and Pro 1.1.5 imports per-account fixed prices from an ERP or spreadsheet CSV (dry-run, fail-closed, audit log); importing quote or customer data from CSV is not implemented. If those are requirements rather than nice-to-haves, WholesaleX is the honest recommendation.</p>
 
           <h4>Who should choose which</h4>
           <ul class="plain-list">
@@ -1340,7 +1340,7 @@
           </div>
 
           <h4>Where AccountQuote stops</h4>
-          <p>AccountQuote has no customer groups, no business registration or approval flow, no tax-exemption handling, no multiple buyers per account, no invoice or NET-terms payment gateway, no bulk order form, no price levels by user role or order quantity, and no logo on exported PDFs. CSV is export only. A store that needs any two of those should look at B2BKing rather than try to assemble them around AccountQuote.</p>
+          <p>AccountQuote has no customer groups, no business registration or approval flow, no tax-exemption handling, no multiple buyers per account, no invoice or NET-terms payment gateway, no bulk order form, no price levels by user role or order quantity, and no logo on exported PDFs. CSV export covers quote requests, and Pro 1.1.5 imports per-account fixed prices from an ERP or spreadsheet CSV (dry-run, fail-closed, audit log); importing quote or customer data from CSV is not implemented. A store that needs any two of those should look at B2BKing rather than try to assemble them around AccountQuote.</p>
 
           <h4>Who should choose which</h4>
           <ul class="plain-list">
@@ -1490,7 +1490,7 @@
           </div>
 
           <h4>Where AccountQuote stops</h4>
-          <p>No wholesale price levels, no pricing by customer role, no tax exemption, no registration approval, no NET terms or invoices, no bulk order form, no qualification rules, no quote basket, no public quote share links, no built-in message thread, no multisite network-level license, and no logo on exported PDFs. CSV is export only. Note also that &ldquo;WooCommerce B2B quote&rdquo; search results mix three kinds of product — a quote-only plugin, a wholesale suite that includes quotes, and a quote add-on to a marketplace subscription (for example WPExperts' B2B Request a Quote on the WooCommerce.com Marketplace). Compare what each price includes before choosing.</p>
+          <p>No wholesale price levels, no pricing by customer role, no tax exemption, no registration approval, no NET terms or invoices, no bulk order form, no qualification rules, no quote basket, no public quote share links, no built-in message thread, no multisite network-level license, and no logo on exported PDFs. CSV export covers quote requests, and Pro 1.1.5 imports per-account fixed prices from an ERP or spreadsheet CSV (dry-run, fail-closed, audit log); importing quote or customer data from CSV is not implemented. Note also that &ldquo;WooCommerce B2B quote&rdquo; search results mix three kinds of product — a quote-only plugin, a wholesale suite that includes quotes, and a quote add-on to a marketplace subscription (for example WPExperts' B2B Request a Quote on the WooCommerce.com Marketplace). Compare what each price includes before choosing.</p>
 
           <h4>Who should choose which</h4>
           <ul class="plain-list">
