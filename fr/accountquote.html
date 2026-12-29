@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AccountQuote pour WooCommerce — Tarifs B2B par compte et conversion devis → commande</title>
+<meta name="description" content="Plugin WordPress et WooCommerce : remises et prix fixes par compte client, demandes de devis, et conversion des devis acceptés et non expirés en commandes WooCommerce. Noyau gratuit 0.1.3 sur WordPress.org, Pro 1.1.5 à 29 $/an (1 site) et 59 $/an (5 sites), hors TVA.">
+<link rel="canonical" href="https://vmthis0307-boop.github.io/jwon-company/fr/accountquote.html">
+<link rel="alternate" hreflang="en" href="https://vmthis0307-boop.github.io/jwon-company/accountquote.html">
+<link rel="alternate" hreflang="fr" href="https://vmthis0307-boop.github.io/jwon-company/fr/accountquote.html">
+<link rel="alternate" hreflang="x-default" href="https://vmthis0307-boop.github.io/jwon-company/accountquote.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="AccountQuote pour WooCommerce — Tarifs B2B par compte et conversion devis → commande">
+<meta property="og:description" content="Remises par compte, demandes de devis et conversion devis → commande pour WooCommerce. Noyau gratuit sur WordPress.org ; Pro 29 $/an (1 site) · 59 $/an (5 sites), hors TVA.">
+<meta property="og:url" content="https://vmthis0307-boop.github.io/jwon-company/fr/accountquote.html">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1a1d21;--muted:#5a6270;--card:#f6f7f9;--border:#dde1e7;--accent:#1d4ed8;--accent-fg:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#14171b;--fg:#e8eaed;--muted:#a7aeb8;--card:#1e2228;--border:#333a44;--accent:#7aa5ff;--accent-fg:#0b1220}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--fg);line-height:1.6}
+main,header nav,footer{max-width:960px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--border)}
+header nav{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px;gap:16px;flex-wrap:wrap}
+.brand{font-weight:700}
+a{color:var(--accent)}
+.lang a{text-decoration:none}
+section{padding:28px 0;border-bottom:1px solid var(--border)}
+h1{font-size:2rem;line-height:1.25;margin:.4em 0}
+h2{font-size:1.45rem;margin:.2em 0 .6em}
+h3{font-size:1.1rem;margin:1em 0 .4em}
+.lead{font-size:1.12rem;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px}
+.price{font-size:1.7rem;font-weight:700}
+.muted{color:var(--muted)}
+table{border-collapse:collapse;width:100%;margin:12px 0}
+th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--card)}
+code{background:var(--card);border:1px solid var(--border);border-radius:4px;padding:0 4px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-fg);text-decoration:none;font-weight:600;border-radius:8px;padding:10px 16px;margin:6px 8px 6px 0}
+.btn.secondary{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+details{border:1px solid var(--border);border-radius:8px;padding:10px 14px;margin:8px 0}
+summary{font-weight:600;cursor:pointer}
+footer{padding-top:22px;padding-bottom:34px;color:var(--muted);font-size:.95rem}
+ol.steps li{margin-bottom:10px}
+</style>
+</head>
+<body>
+<header>
+<nav aria-label="Navigation principale">
+<span class="brand">JWON Company — AccountQuote pour WooCommerce</span>
+<span class="lang"><a href="https://vmthis0307-boop.github.io/jwon-company/accountquote.html" hreflang="en" lang="en">English</a> · <strong aria-current="page">Français</strong></span>
+</nav>
+</header>
+<main>
+<section id="apercu">
+<p class="muted">Plugin WordPress et WooCommerce · Noyau gratuit + extension Pro</p>
+<h1>Tarifs B2B par compte et conversion devis → commande, sans toucher à votre tunnel d’achat grand public</h1>
+<p class="lead">Gardez votre boutique grand public intacte tout en offrant à vos acheteurs professionnels des remises propres à chaque compte et un parcours devis → commande clair. La plupart des boutiques assemblent des plugins de tarifs par rôle et de devis qui entrent en conflit, ou paient 199 à 299 $/an pour de lourdes suites de vente en gros. AccountQuote réunit tarifs et devis dans un seul parcours.</p>
+<p>
+<a class="btn" href="https://wordpress.org/plugins/jwoncompany-account-pricing-quotes/">Télécharger le noyau gratuit sur WordPress.org</a>
+<a class="btn secondary" href="#tarifs">Voir les tarifs Pro</a>
+</p>
+<h2>Comment fonctionne le parcours</h2>
+<ol class="steps">
+<li><strong>Définissez une remise par compte.</strong> Attribuez une remise de 0 à 90 % directement à un compte client. Pro ajoute aussi des prix fixes par compte.</li>
+<li><strong>Recueillez une demande de devis.</strong> L’acheteur envoie un produit, une quantité et un message via le formulaire de demande de devis. La demande est stockée comme devis dans la liste d’administration — pas comme article de panier. Le mode « devis uniquement » est un réglage global de la boutique : il masque les prix des produits et désactive l’achat, de sorte que les acheteurs demandent un devis au lieu de passer commande.</li>
+<li><strong>Répondez au devis.</strong> Faites évoluer chaque devis entre les statuts <code>new</code>, <code>replied</code> et <code>closed</code>, avec notifications par e-mail. Le noyau gratuit couvre les demandes et les réponses ; Pro ajoute les statuts <code>accepted</code> et <code>expired</code> ainsi qu’un flux de date d’expiration.</li>
+<li><strong>Convertissez-le en commande (Pro).</strong> Transformez les devis acceptés et non expirés en commandes WooCommerce depuis la liste d’administration, avec protection contre les commandes en double. Les frais de port sont confirmés séparément avant la demande de paiement.</li>
+</ol>
+<h2>En un coup d’œil</h2>
+<table>
+<tr><th scope="row">Produit</th><td>AccountQuote pour WooCommerce (sur WordPress.org : Jwoncompany Account Pricing and Quote Requests for WooCommerce)</td></tr>
+<tr><th scope="row">Format</th><td>Plugin WordPress et WooCommerce · Noyau gratuit + extension Pro</td></tr>
+<tr><th scope="row">Noyau gratuit</th><td>0.1.3 · en ligne sur WordPress.org</td></tr>
+<tr><th scope="row">Extension Pro</th><td>1.1.5</td></tr>
+<tr><th scope="row">Prix Pro</th><td>29 $/an (1 site) · 59 $/an (5 sites), hors TVA — en vente via le paiement Freemius · politique de remboursement de 14 jours</td></tr>
+<tr><th scope="row">Prérequis</th><td>WooCommerce · noyau gratuit 0.1.1 ou supérieur recommandé pour Pro</td></tr>
+<tr><th scope="row">Paiements</th><td>Freemius (marchand officiel / Merchant of Record)</td></tr>
+<tr><th scope="row">Assistance</th><td>Noyau gratuit — forum d’assistance WordPress.org · Pro — e-mail</td></tr>
+</table>
+<p>Non destructif : passez de la version gratuite à Pro sans déplacer les tables de base de données ni perdre vos devis existants.</p>
+</section>
+
+<section id="confidentialite-des-prix">
+<h2>Confidentialité des prix : vos tarifs négociés restent privés</h2>
+<p>Le point sensible d’une boutique B2B n’est pas d’afficher une remise, c’est d’éviter qu’elle fuite là où elle ne devrait pas. Pro 1.1.4 et versions ultérieures incluent un auditeur de fuites de prix (Price Leak Auditor) qui contrôle neuf surfaces, dont les flux RSS/XML produits, les e-mails de devis et de commande, les pages en cache et les données transitoires (transients), y compris les formats de devises sans décimales. Une surface laissée vide est signalée <code>INCOMPLETE</code> plutôt que <code>PASS</code>, et les prix des produits sont masqués dans les requêtes de flux lorsque le mode « devis uniquement » est activé.</p>
+<p class="muted">Précision importante : la couverture des e-mails, des pages en cache et des transients est un audit (détection, pas blocage), tout comme les fichiers de flux générés en dehors d’une requête de flux (par exemple par un plugin de flux marchand lancé par cron/CLI).</p>
+</section>
+
+<section id="fonctionnalites">
+<h2>Ce qui est inclus dans le noyau gratuit et dans Pro</h2>
+<p>Le noyau gratuit couvre les tarifs par compte et les demandes de devis. L’extension Pro ajoute l’automatisation devis → commande, les exports et la licence, sur les mêmes données.</p>
+<div class="grid">
+<div class="card">
+<h3>Noyau gratuit — 0.1.3 · WordPress.org</h3>
+<p>L’essentiel pour les tarifs B2B par compte et les demandes de devis. Téléchargement gratuit sur WordPress.org.</p>
+<ul>
+<li><strong>Remises par compte (0–90 %)</strong> — un pourcentage de remise par compte client, appliqué au prix que ce compte voit, sans codes promo ni rôles utilisateurs supplémentaires.</li>
+<li><strong>Formulaire de demande de devis et code court (<code>[jwonaq_quote_form]</code>)</strong> — ajoutez le formulaire avec <code>[jwonaq_quote_form]</code>, ou <code>[jwonaq_quote_form product_id="123"]</code> pour un produit précis ; <code>product_id</code> est le seul attribut et il n’existe pas de code court réservé à Pro. Les demandes sont stockées comme devis dans la liste d’administration, pas comme articles de panier.</li>
+<li><strong>Mode « devis uniquement »</strong> — gardez le catalogue visible tout en orientant les acheteurs vers les demandes de devis plutôt que vers le paiement.</li>
+<li><strong>Liste d’administration et statuts</strong> — suivez chaque devis : <code>new</code>, <code>replied</code>, <code>closed</code>.</li>
+<li><strong>Notifications par e-mail</strong> — alertes à l’arrivée d’une demande et à l’envoi d’une réponse.</li>
+<li><strong>Outils de confidentialité</strong> — prise en charge de l’export et de l’effacement des données personnelles WordPress pour les données de devis.</li>
+<li><strong>Prix régulier barré (depuis 0.1.1)</strong> — pour les produits simples et variables sans prix promotionnel, le prix régulier s’affiche barré à côté du prix remisé par compte.</li>
+</ul>
+</div>
+<div class="card">
+<h3>Extension Pro — 1.1.5 · en vente</h3>
+<p>Ajoute l’automatisation devis → commande, les exports et une licence. Requiert WooCommerce et le noyau gratuit AccountQuote (0.1.1 ou supérieur recommandé).</p>
+<ul>
+<li><strong>Statuts <code>accepted</code> / <code>expired</code> et date d’expiration</strong> — les états dont dépend l’étape de conversion.</li>
+<li><strong>Conversion devis → commande</strong> — convertissez les devis acceptés encore valides (date de validité non dépassée) en commandes WooCommerce depuis la liste d’administration. Les tentatives répétées ou simultanées ne créent pas de seconde commande. Les devis <code>new</code>, <code>replied</code>, <code>expired</code> et <code>closed</code> sont refusés, de même qu’un devis accepté après sa date d’expiration. Si vous convenez des conditions hors ligne, marquez d’abord le devis <code>accepted</code>.</li>
+<li><strong>Garde de confirmation des frais de port</strong> — les frais de port ne sont ni calculés ni ajoutés automatiquement. Pour les devis comportant des produits nécessitant une livraison, la commande est créée en attente (<code>on-hold</code>) avec un marqueur de révision des frais de port et une note de commande, et le paiement reste bloqué jusqu’à ce que vous saisissiez et confirmiez le coût de livraison. Si la livraison est gratuite, utilisez l’action explicite FREE. Les devis avec produits à livrer exigent une adresse client enregistrée ; les produits virtuels peuvent être convertis pour des invités.</li>
+<li><strong>Export PDF du devis</strong> — un PDF propre à envoyer à l’acheteur.</li>
+<li><strong>Prix fixes par compte</strong> — un prix fixe pour un compte client donné, en complément des remises en pourcentage du noyau gratuit.</li>
+<li><strong>Import de prix ERP par CSV (1.1.5)</strong> — importez des prix fixes par compte depuis un CSV d’ERP ou de tableur, avec correspondance des colonnes. L’aperçu en mode simulation classe chaque ligne (nouvelle, modifiée, inchangée ou erreur) avant toute écriture ; l’application est « fail-closed » : doublons, prix négatifs, devise incohérente et comptes ou produits inconnus bloquent tout le lot. Chaque lot appliqué est inscrit dans un journal d’audit chaîné par hachage.</li>
+<li><strong>Auditeur de fuites de prix</strong> — contrôle des flux, e-mails, pages en cache et transients (voir ci-dessus ; audit/détection pour les e-mails, le cache et les transients).</li>
+<li><strong>Export CSV</strong> — exportez vos données en CSV.</li>
+<li><strong>1 an de mises à jour et d’assistance par e-mail</strong> — à la fin de la licence, Pro reste en mode <code>allow</code> : les fonctions Pro installées et vos données continuent de fonctionner ; les mises à jour et l’assistance par e-mail prennent fin ; le renouvellement les rétablit.</li>
+<li><strong>Paiement et conditions Freemius</strong> — paiements, taxes et factures gérés par Freemius (Merchant of Record). Politique de remboursement de 14 jours, selon les conditions affichées au paiement Freemius et dans votre reçu d’achat.</li>
+</ul>
+</div>
+</div>
+<h3>Comparatif des fonctionnalités</h3>
+<table>
+<thead><tr><th>Fonctionnalité</th><th>Noyau gratuit</th><th>Extension Pro</th></tr></thead>
+<tbody>
+<tr><td>Remises par compte (0–90 %)</td><td>Inclus</td><td>Inclus</td></tr>
+<tr><td>Formulaire de demande de devis et code court (<code>[jwonaq_quote_form]</code>)</td><td>Inclus</td><td>Inclus</td></tr>
+<tr><td>Mode « devis uniquement »</td><td>Inclus</td><td>Inclus</td></tr>
+<tr><td>Liste d’administration et statuts (<code>new</code>, <code>replied</code>, <code>closed</code>)</td><td>Inclus</td><td>Inclus</td></tr>
+<tr><td>Statuts <code>accepted</code> / <code>expired</code> et date d’expiration</td><td>—</td><td>Inclus</td></tr>
+<tr><td>Notifications par e-mail</td><td>Inclus</td><td>Inclus</td></tr>
+<tr><td>Outils de confidentialité (export / effacement des données personnelles)</td><td>Inclus</td><td>Inclus</td></tr>
+<tr><td>Prix régulier barré (0.1.1, produits simples et variables sans prix promotionnel)</td><td>Inclus</td><td>Inclus</td></tr>
+<tr><td>Conversion devis → commande (devis acceptés, non expirés)</td><td>—</td><td>Inclus</td></tr>
+<tr><td>Protection contre les commandes en double lors de la conversion</td><td>—</td><td>Inclus</td></tr>
+<tr><td>Garde de confirmation des frais de port (<code>on-hold</code> jusqu’à confirmation)</td><td>—</td><td>Inclus</td></tr>
+<tr><td>Export PDF du devis</td><td>—</td><td>Inclus</td></tr>
+<tr><td>Prix fixes par compte</td><td>—</td><td>Inclus</td></tr>
+<tr><td>Import de prix ERP par CSV (1.1.5)</td><td>—</td><td>Inclus</td></tr>
+<tr><td>Auditeur de fuites de prix (flux, e-mails, cache, transients)</td><td>—</td><td>Inclus</td></tr>
+<tr><td>Export CSV</td><td>—</td><td>Inclus</td></tr>
+<tr><td>Mises à jour, assistance par e-mail et mode <code>allow</code> après la licence</td><td>—</td><td>1 an</td></tr>
+</tbody>
+</table>
+</section>
+
+<section id="tarifs">
+<h2>Tarifs simples et transparents</h2>
+<p>Commencez par le noyau gratuit (gratuit sur WordPress.org). Pro 1.1.5 est en vente via le paiement Freemius : 29 $/an pour 1 site et 59 $/an pour 5 sites, hors TVA. Paiements, taxes et factures sont gérés par Freemius (Merchant of Record) et une politique de remboursement de 14 jours s’applique selon les conditions affichées au paiement.</p>
+<div class="grid">
+<div class="card">
+<h3>Noyau gratuit</h3>
+<p class="price">0 $</p>
+<p class="muted">Gratuit · téléchargement WordPress.org</p>
+<ul>
+<li>Remises par compte (0–90 %)</li>
+<li>Formulaire de demande de devis et code court (<code>[jwonaq_quote_form]</code>)</li>
+<li>Mode « devis uniquement »</li>
+<li>Liste d’administration et statuts (<code>new</code>, <code>replied</code>, <code>closed</code>)</li>
+<li>Notifications par e-mail</li>
+<li>Outils de confidentialité (export / effacement)</li>
+</ul>
+<p><a class="btn secondary" href="https://wordpress.org/plugins/jwoncompany-account-pricing-quotes/">Télécharger le noyau gratuit</a></p>
+</div>
+<div class="card">
+<h3>Pro · 1 site</h3>
+<p class="price">29 $ / an</p>
+<p class="muted">Hors TVA · en vente · politique de remboursement de 14 jours</p>
+<ul>
+<li>Tout le noyau gratuit</li>
+<li>Statuts <code>accepted</code> / <code>expired</code> et date d’expiration</li>
+<li>Conversion devis → commande (devis acceptés, non expirés)</li>
+<li>Garde de confirmation des frais de port (<code>on-hold</code>)</li>
+<li>Export PDF du devis</li>
+<li>Prix fixes par compte et import ERP par CSV</li>
+<li>Export CSV</li>
+<li>1 an de mises à jour et d’assistance par e-mail</li>
+<li>Pro reste en mode <code>allow</code> après la fin de la licence</li>
+</ul>
+<p><a class="btn" href="https://checkout.freemius.com/plugin/49445/plan/87320/">Acheter Pro · 1 site — 29 $/an</a></p>
+</div>
+<div class="card">
+<h3>Pro · 5 sites</h3>
+<p class="price">59 $ / an</p>
+<p class="muted">Hors TVA · en vente · politique de remboursement de 14 jours</p>
+<p>Pour les agences et les exploitants multi-boutiques. Jusqu’à 5 sites · 59 $/an, hors TVA. 1 an de mises à jour et d’assistance par e-mail ; politique de remboursement de 14 jours.</p>
+<ul>
+<li>Tout Pro · 1 site</li>
+<li>Jusqu’à 5 sites WooCommerce</li>
+<li>1 an de mises à jour et d’assistance par e-mail</li>
+<li>Pro reste en mode <code>allow</code> après la fin de la licence</li>
+</ul>
+<p><a class="btn" href="https://checkout.freemius.com/plugin/49445/plan/87333/">Acheter Pro · 5 sites — 59 $/an</a></p>
+</div>
+</div>
+<p>Pro 1.1.5 est en vente via les liens de paiement Freemius de cette page (1 site : 29 $/an · 5 sites : 59 $/an, hors TVA). Le téléchargement gratuit sur WordPress.org reste ouvert comme avant. Assistance : noyau gratuit — forum d’assistance WordPress.org ; Pro — assistance par e-mail.</p>
+<p>Paiements, taxes et factures sont gérés par Freemius, notre Merchant of Record. Une politique de remboursement de 14 jours s’applique selon les conditions affichées au paiement Freemius et dans votre reçu d’achat. La TVA est ajoutée au paiement.</p>
+<p>Chaque formule Pro comprend 1 an de mises à jour et d’assistance par e-mail. À la fin de la licence, Pro reste en mode <code>allow</code> — les fonctions Pro installées et vos données continuent de fonctionner ; les mises à jour du plugin et l’assistance par e-mail prennent fin. Le renouvellement les rétablit. Le tarif de renouvellement suit les conditions du paiement Freemius. Les sites de préproduction (staging) sont autorisés : les domaines correspondant aux motifs de staging et de développement reconnus par Freemius ne comptent pas dans votre limite de sites ; tout autre domaine compte. L’activation à l’échelle d’un réseau WordPress Multisite (activation en masse sur un réseau, ou contournement sur un seul site) n’est pas officiellement prise en charge ni vérifiée dans la version 1.1.5 — la limite de sites de la formule s’applique à chaque boutique ou site activé.</p>
+</section>
+
+<section id="comparaison">
+<h2>Des tarifs honnêtes face aux alternatives B2B WooCommerce</h2>
+<p class="muted">Prix annuels publics pour 1 site, en USD, hors taxes, en décembre 2026. AccountQuote Pro : 29 $/an pour 1 site, en vente.</p>
+<table>
+<thead><tr><th>Plugin</th><th>1 site / an</th><th>Noyau gratuit</th><th>Ce que vous obtenez</th></tr></thead>
+<tbody>
+<tr><td>AccountQuote Pro</td><td>29 $ hors TVA</td><td>Oui</td><td>Remises et prix fixes par compte + conversion devis → commande + devis PDF + export CSV</td></tr>
+<tr><td>WebToffee Request a Quote</td><td>69 $</td><td>Non</td><td>Demandes de devis et PDF (sans remises par compte)</td></tr>
+<tr><td>WholesaleX</td><td>129 $</td><td>Oui</td><td>Suite de vente en gros tout-en-un</td></tr>
+<tr><td>B2BKing</td><td>199 $ (1<sup>re</sup> année, offre de lancement)</td><td>Oui</td><td>Suite de vente en gros complète pour entreprises</td></tr>
+<tr><td>Wholesale Suite (bundle)</td><td>299 $ (1<sup>re</sup> année, offre de lancement)</td><td>Oui (Lite)</td><td>Bundle multi-plugins de vente en gros</td></tr>
+</tbody>
+</table>
+<p class="muted">Sources : pages tarifaires des éditeurs sur webtoffee.com, getwholesalex.com, b2bkingplugin.com et wholesalesuiteplugin.com (consultées en décembre 2026). Les chiffres de B2BKing et Wholesale Suite sont des prix de lancement de première année ; les renouvellements se font au tarif normal. Le tarif de renouvellement d’AccountQuote Pro suit les conditions du paiement Freemius.</p>
+</section>
+
+<section id="faq">
+<h2>Questions fréquentes</h2>
+<p class="muted">Des réponses directes sur les fonctionnalités, les tarifs, les licences et l’assistance.</p>
+
+<details><summary>Qu’est-ce qu’AccountQuote pour WooCommerce ?</summary>
+<p>C’est un plugin WordPress et WooCommerce pour les boutiques qui vendent à la fois au grand public et à des comptes professionnels B2B. Le noyau gratuit ajoute des remises par compte (0–90 %) et un flux de demandes de devis sans modifier votre tunnel d’achat B2C habituel. L’extension Pro facultative ajoute la conversion devis → commande pour les devis acceptés et non expirés, une garde de confirmation des frais de port, l’export PDF des devis, les prix fixes par compte et l’export CSV.</p></details>
+
+<details><summary>Que comprend le noyau gratuit ?</summary>
+<p>Remises par compte (0–90 %), formulaire de demande de devis et code court (<code>[jwonaq_quote_form]</code>, ou <code>[jwonaq_quote_form product_id="123"]</code> pour un produit précis), mode « devis uniquement », liste d’administration avec statuts (<code>new</code>, <code>replied</code>, <code>closed</code>), notifications par e-mail et outils de confidentialité WordPress (export et effacement des données personnelles liées aux devis). Le noyau gratuit 0.1.3 — la version disponible aujourd’hui sur WordPress.org — inclut l’affichage du prix régulier barré pour les produits simples et variables sans prix promotionnel. Pro ajoute les statuts <code>accepted</code> et <code>expired</code> ainsi que le flux de date d’expiration.</p></details>
+
+<details><summary>Que comprend l’extension Pro ?</summary>
+<p>Les statuts <code>accepted</code> et <code>expired</code> et le flux de date d’expiration ; la conversion devis → commande pour les devis acceptés encore valides, avec protection contre les commandes en double ; la garde de confirmation des frais de port en <code>on-hold</code> ; l’export PDF des devis ; les prix fixes par compte ; l’import de prix ERP par CSV ; l’auditeur de fuites de prix ; l’export CSV ; et la licence Freemius avec 1 an de mises à jour et d’assistance par e-mail. Pro requiert le noyau gratuit AccountQuote (0.1.1 ou supérieur recommandé) et WooCommerce.</p></details>
+
+<details><summary>Comment installer Pro après l’achat ?</summary>
+<ol>
+<li>Installez et activez WooCommerce et le noyau gratuit AccountQuote depuis WordPress.org (0.1.1 ou supérieur recommandé).</li>
+<li>Dans wp-admin, allez dans Extensions &gt; Ajouter &gt; Téléverser une extension, téléversez le ZIP Pro reçu dans votre confirmation d’achat Freemius, puis activez-le. Gardez le noyau gratuit actif — Pro est une extension, pas un remplacement.</li>
+<li>Activez votre licence lorsque vous y êtes invité, ou plus tard sous Account Pricing &amp; Quotes &gt; Pro account, avec la clé de licence de votre confirmation d’achat (compte administrateur requis).</li>
+<li>Utilisez Account Pricing &amp; Quotes &gt; Convert to order (Pro) pour les statuts de devis, l’expiration, l’export CSV, les PDF de devis et la conversion, et &gt; Fixed prices (Pro) pour les prix fixes par compte.</li>
+</ol>
+<p>Vos devis, remises et réglages existants sont conservés — rien n’est déplacé ni supprimé lorsque vous ajoutez Pro.</p></details>
+
+<details><summary>Quels devis peuvent être convertis en commande ?</summary>
+<p>Avec l’extension Pro, uniquement les devis au statut <code>accepted</code> dont la date de validité n’est pas dépassée. Les devis <code>new</code>, <code>replied</code>, <code>expired</code> ou <code>closed</code> sont refusés, de même qu’un devis accepté dont la date d’expiration est passée. Si vous convenez des conditions hors ligne, marquez d’abord le devis <code>accepted</code> — ce marquage est le point d’audit. Chaque devis produit une seule commande ; une tentative répétée ou simultanée est rejetée et la commande existante est conservée.</p></details>
+
+<details><summary>Les frais de port sont-ils calculés ou ajoutés automatiquement ?</summary>
+<p>Non. Les frais de port ne sont ni calculés ni ajoutés automatiquement. Lorsqu’un devis comporte des produits nécessitant une livraison, la commande est créée en <code>on-hold</code> avec un marqueur de révision des frais de port et une note de commande, et le paiement reste bloqué jusqu’à ce que vous saisissiez et confirmiez le coût de livraison. Si la livraison est gratuite, utilisez l’action explicite FREE. Les devis avec produits à livrer exigent une adresse client enregistrée ; les produits virtuels peuvent être convertis pour des invités. Une fois les frais de port confirmés, la commande passe en <code>pending</code> et le paiement devient possible.</p></details>
+
+<details><summary>Que se passe-t-il à la fin de la licence ?</summary>
+<p>Pro est réglé sur <code>allow</code>. Les fonctions Pro déjà installées sur votre site continuent de fonctionner et vos devis, tarifs et autres données restent en place. Les mises à jour du plugin et l’assistance par e-mail prennent fin à l’échéance de la licence ; le renouvellement les rétablit. Le tarif de renouvellement suit les conditions du paiement Freemius.</p></details>
+
+<details><summary>Quelle est la politique de remboursement ?</summary>
+<p>Pro est assorti d’une politique de remboursement de 14 jours. Paiements, taxes, factures et éligibilité au remboursement sont gérés par Freemius, notre Merchant of Record, selon les conditions affichées au paiement Freemius et dans votre reçu d’achat.</p></details>
+
+<details><summary>Combien coûte Pro ?</summary>
+<p>29 $ par an pour une licence 1 site et 59 $ par an pour une licence 5 sites, en USD, hors TVA — en vente. Pro 1.1.5 est disponible via les liens de paiement Freemius de cette page. La TVA est ajoutée au paiement. Une politique de remboursement de 14 jours s’applique. Le téléchargement gratuit sur WordPress.org reste ouvert comme avant.</p></details>
+
+<details><summary>Une licence couvre-t-elle un réseau WordPress Multisite ?</summary>
+<p>Dans la version 1.1.5, l’activation à l’échelle d’un réseau — activation en masse sur un réseau Multisite, ou contournement sur un seul site — n’est pas officiellement prise en charge ni vérifiée. La limite de sites de la formule s’applique à chaque boutique ou site activé.</p></details>
+
+<details><summary>Les sites de préproduction comptent-ils dans la limite de sites ?</summary>
+<p>La préproduction (staging) est autorisée. Les domaines correspondant aux motifs de staging et de développement reconnus par Freemius sont exclus de votre compteur de sites : les TLD <code>*.dev</code>, <code>*.dev.cc</code>, <code>*.test</code>, <code>*.local</code>, <code>*.staging</code>, <code>*.example</code>, <code>*.invalid</code> ; les sous-domaines <code>local.*</code>, <code>dev.*</code>, <code>test.*</code>, <code>stage.*</code>, <code>staging.*</code>, <code>stagingN.*</code> ; une vingtaine de motifs propres à des hébergeurs comme <code>*.wpengine.com</code>, <code>staging-*.kinsta.com</code>, <code>*.myftpupload.com</code>, <code>*.cloudwaysapps.com</code> ; et <code>localhost</code> sur tout port. Tout autre domaine compte dans la limite de sites de votre formule.</p></details>
+
+<details><summary>Une agence peut-elle utiliser la licence sur les sites de ses clients ?</summary>
+<p>Oui — avec le consentement de chaque client et dans la limite de vos sites, pour une activation de gestion. Le partage de votre clé de licence avec des clients, la revente ou le transfert de propriété ne sont pas inclus par défaut.</p></details>
+
+<details><summary>Le passage de la version gratuite à Pro fait-il perdre mes données ?</summary>
+<p>Non. AccountQuote est non destructif : passez de la version gratuite à Pro sans déplacer les tables de base de données ni perdre vos devis existants.</p></details>
+
+<details><summary>Le noyau gratuit affiche-t-il le prix régulier barré ?</summary>
+<p>Depuis le noyau gratuit 0.1.1, oui — pour les produits simples et variables sans prix promotionnel, le prix régulier s’affiche barré à côté du prix remisé par compte. La version publiée sur WordPress.org est la 0.1.3, qui inclut cet affichage.</p></details>
+
+<details><summary>Puis-je exporter ou supprimer les données de devis d’un client pour une demande de confidentialité ?</summary>
+<p>Oui. Le noyau gratuit inclut la prise en charge de l’export et de l’effacement des données personnelles WordPress, de sorte que les données de devis liées à un client peuvent être traitées via les outils de confidentialité standard de WordPress.</p></details>
+
+<details><summary>Où sont stockées mes données ?</summary>
+<p>Les données de devis et de tarifs restent dans votre propre base de données WordPress. L’activation de la licence, les mises à jour et les statistiques d’utilisation facultatives communiquent avec Freemius (freemius.com) ; vous pouvez refuser ou révoquer le consentement aux statistiques à tout moment.</p></details>
+
+<details><summary>Quelle assistance est incluse ?</summary>
+<p>L’assistance du noyau gratuit passe par le forum d’assistance WordPress.org. Les licences Pro payantes incluent une assistance par e-mail pendant 1 an, tant que la licence est active. Un problème de compatibilité ? L’assistance par e-mail est incluse avec chaque licence Pro active. Assistance Pro par e-mail : <a href="mailto:hello.jwoncompany@gmail.com">hello.jwoncompany@gmail.com</a>.</p></details>
+</section>
+
+<section id="assistance">
+<h2>Assistance et téléchargement</h2>
+<ul>
+<li>Noyau gratuit 0.1.3 : <a href="https://wordpress.org/plugins/jwoncompany-account-pricing-quotes/">Jwoncompany Account Pricing and Quote Requests for WooCommerce sur WordPress.org</a> — assistance via le forum WordPress.org.</li>
+<li>Pro 1.1.5 : 29 $/an (1 site) · 59 $/an (5 sites), hors TVA, via Freemius — <a href="https://checkout.freemius.com/plugin/49445/plan/87320/">acheter 1 site</a> · <a href="https://checkout.freemius.com/plugin/49445/plan/87333/">acheter 5 sites</a>.</li>
+<li>Assistance Pro par e-mail : <a href="mailto:hello.jwoncompany@gmail.com">hello.jwoncompany@gmail.com</a></li>
+<li><a href="https://vmthis0307-boop.github.io/jwon-company/accountquote.html" hreflang="en" lang="en">English version</a></li>
+</ul>
+</section>
+</main>
+<footer>
+<p>AccountQuote pour WooCommerce — plugin WordPress et WooCommerce pour les tarifs B2B par compte et la conversion devis → commande. Noyau gratuit (téléchargement gratuit sur WordPress.org) : remises par compte et formulaire de demande de devis ; extension Pro : conversion des devis acceptés et non expirés en commandes, devis PDF, prix fixes par compte et export CSV.</p>
+<p>JWON Company · <a href="mailto:hello.jwoncompany@gmail.com">hello.jwoncompany@gmail.com</a> · <a href="https://vmthis0307-boop.github.io/jwon-company/accountquote.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</body>
+</html>
