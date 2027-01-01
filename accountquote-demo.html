@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AccountQuote for WooCommerce — Interactive Demo</title>
+<meta name="description" content="Try the quote request, account pricing, approval and quote-to-order flow in your browser. No login, no install.">
+<style>
+:root{--ink:#17202b;--mut:#5b6b7c;--line:#d9e2ec;--acc:#0b6e4f;--acc2:#095c42;--bg:#f4f7fa;--card:#fff;--warn:#8a5a00;--warnbg:#fff6e0}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{max-width:880px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:28px;margin:8px 0 4px}.sub{color:var(--mut);margin:0 0 8px}
+.badge{display:inline-block;background:var(--warnbg);color:var(--warn);border:1px solid #ecd9a0;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin:18px 0}
+.step{flex:1;min-width:130px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;color:var(--mut)}
+.step b{display:block;color:var(--ink);font-size:15px}.step.on{border-color:var(--acc);box-shadow:0 0 0 2px rgba(11,110,79,.15)}.step.done{color:var(--acc)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:14px 0}
+.panel h2{margin:0 0 6px;font-size:20px}.hint{color:var(--mut);font-size:14px;margin:0 0 14px}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left}
+th{color:var(--mut);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+td.r,th.r{text-align:right}.hidden-price{color:var(--mut);font-style:italic}
+.qty{width:64px;padding:6px;border:1px solid var(--line);border-radius:8px;font:inherit}
+label{display:block;font-size:14px;font-weight:600;margin:12px 0 4px}
+input[type=text],input[type=email],textarea,select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;font:inherit}
+.btn{display:inline-block;background:var(--acc);color:#fff;border:0;border-radius:10px;padding:12px 20px;font:inherit;font-weight:700;cursor:pointer;margin-top:16px}
+.btn:hover{background:var(--acc2)}.btn.ghost{background:#fff;color:var(--acc);border:1px solid var(--acc)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.toggle{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.toggle button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font:inherit;cursor:pointer}
+.toggle button.on{border-color:var(--acc);color:var(--acc);font-weight:700}
+.note{background:#eef7f2;border:1px solid #cfe8da;border-radius:10px;padding:12px 14px;font-size:14px;margin-top:14px}
+.total{font-size:18px;font-weight:800;text-align:right;margin-top:12px}
+.status{display:inline-block;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700;background:#e8eef4;color:var(--ink)}
+.status.ok{background:#dff2e6;color:var(--acc2)}
+.foot{color:var(--mut);font-size:14px;margin-top:28px}.foot a{color:var(--acc)}
+[hidden]{display:none!important}
+@media(max-width:560px){h1{font-size:23px}.panel{padding:16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<span class="badge">Interactive demo — sample data, nothing is sent or stored</span>
+<h1>AccountQuote for WooCommerce</h1>
+<p class="sub">Account-based pricing and quote requests for B2B WooCommerce stores. Walk through the whole flow: hidden prices &rarr; quote request &rarr; approval &rarr; order.</p>
+
+<div class="steps" id="steps">
+<div class="step on" data-s="1"><b>1. Storefront</b>Who sees which price</div>
+<div class="step" data-s="2"><b>2. Quote request</b>Buyer asks</div>
+<div class="step" data-s="3"><b>3. Approval</b>You price &amp; approve</div>
+<div class="step" data-s="4"><b>4. Order</b>Quote becomes an order</div>
+</div>
+
+<section class="panel" id="p1">
+<h2>1. The same product, three viewers</h2>
+<p class="hint">Switch the viewer. Guests never see your B2B prices. Each approved account sees only its own price.</p>
+<div class="toggle" id="viewer">
+<button data-v="guest" class="on">Guest (not logged in)</button>
+<button data-v="acme">Acme Industrial (account price)</button>
+<button data-v="globex">Globex GmbH (account price)</button>
+</div>
+<table><thead><tr><th>Product</th><th class="r">Price shown</th></tr></thead>
+<tbody id="catalog"></tbody></table>
+<div class="note" id="viewer-note"></div>
+<button class="btn" data-go="2">Continue: request a quote &rarr;</button>
+</section>
+
+<section class="panel" id="p2" hidden>
+<h2>2. Buyer requests a quote</h2>
+<p class="hint">A buyer who needs volume pricing sends a request instead of checking out. Try changing quantities.</p>
+<table><thead><tr><th>Product</th><th class="r">Qty</th></tr></thead><tbody id="quote-lines"></tbody></table>
+<label for="q-name">Company</label><input type="text" id="q-name" value="Acme Industrial">
+<label for="q-email">Work email</label><input type="email" id="q-email" value="purchasing@acme.example">
+<label for="q-msg">Message</label><textarea id="q-msg" rows="2">Monthly recurring order. Can you do better on the valve kits at this volume?</textarea>
+<button class="btn" id="send-quote">Send quote request</button>
+<button class="btn ghost" data-go="1">&larr; Back</button>
+</section>
+
+<section class="panel" id="p3" hidden>
+<h2>3. You review and approve</h2>
+<p class="hint">The request lands in your WooCommerce admin. Set the agreed unit prices and an expiry date, then approve.</p>
+<p>Quote <b>#Q-1042</b> · Acme Industrial · <span class="status" id="q-status">New</span></p>
+<table><thead><tr><th>Product</th><th class="r">Qty</th><th class="r">Unit price ($)</th><th class="r">Line total</th></tr></thead>
+<tbody id="approve-lines"></tbody></table>
+<label for="q-expiry">Quote valid until</label>
+<input type="text" id="q-expiry" value="2027-01-31">
+<div class="total" id="approve-total"></div>
+<button class="btn" id="approve">Approve &amp; send to buyer</button>
+<button class="btn ghost" data-go="2">&larr; Back</button>
+</section>
+
+<section class="panel" id="p4" hidden>
+<h2>4. Buyer accepts — quote becomes an order</h2>
+<p class="hint">The buyer accepts from their account page. The approved prices carry into a normal WooCommerce order — no re-typing, no price mismatch.</p>
+<p>Quote <b>#Q-1042</b> · <span class="status ok">Accepted</span> &rarr; Order <b>#1043</b> · <span class="status ok">Processing</span></p>
+<table><thead><tr><th>Product</th><th class="r">Qty</th><th class="r">Unit price</th><th class="r">Line total</th></tr></thead>
+<tbody id="order-lines"></tbody></table>
+<div class="total" id="order-total"></div>
+<div class="note">That is the full loop. In the real plugin, account prices, quote expiry, PDF quotes and quote-to-order conversion run inside your own WooCommerce store.</div>
+<button class="btn" id="restart">Run the demo again</button>
+</section>
+
+<p class="foot">Free core on WordPress.org: <a href="https://wordpress.org/plugins/jwoncompany-account-pricing-quotes/">Account Pricing and Quote Requests for WooCommerce</a> · Pro from $29/year (1 site) / $59/year (5 sites), 14-day refund. Questions: hello.jwoncompany@gmail.com</p>
+</div>
+
+<script>
+"use strict";
+var PRODUCTS=[
+ {name:"Industrial Valve Kit VK-200",guest:null,acme:42.00,globex:45.50,quote:38.00,qty:50},
+ {name:"Stainless Fitting Set SF-12 (box of 12)",guest:null,acme:18.75,globex:19.20,quote:16.90,qty:120},
+ {name:"Pressure Gauge PG-80",guest:null,acme:27.40,globex:26.80,quote:24.50,qty:40}
+];
+var NOTES={
+ guest:"As a guest you see no prices at all — only a \u201CRequest a quote\u201D path. Your B2B price list stays private.",
+ acme:"Acme sees Acme's negotiated prices everywhere in the store — product pages, cart and checkout. Globex's prices are never exposed to them.",
+ globex:"Globex sees its own prices, which differ per product. One store, many price lists, no leaks between accounts."
+};
+function money(n){return "$"+n.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});}
+function renderCatalog(viewer){
+ var tb=document.getElementById("catalog");tb.innerHTML="";
+ PRODUCTS.forEach(function(p){
+  var tr=document.createElement("tr");
+  var price=p[viewer]===null?'<span class="hidden-price">Price on request</span>':money(p[viewer]);
+  tr.innerHTML="<td></td><td class='r'>"+price+"</td>";
+  tr.firstChild.textContent=p.name;tb.appendChild(tr);
+ });
+ document.getElementById("viewer-note").textContent=NOTES[viewer];
+}
+document.getElementById("viewer").addEventListener("click",function(e){
+ var b=e.target.closest("button");if(!b)return;
+ this.querySelectorAll("button").forEach(function(x){x.classList.toggle("on",x===b);});
+ renderCatalog(b.dataset.v);
+});
+function renderQuoteLines(){
+ var tb=document.getElementById("quote-lines");tb.innerHTML="";
+ PRODUCTS.forEach(function(p,i){
+  var tr=document.createElement("tr");
+  tr.innerHTML="<td></td><td class='r'><input class='qty' type='number' min='1' value='"+p.qty+"' data-i='"+i+"' aria-label='Quantity'></td>";
+  tr.firstChild.textContent=p.name;tb.appendChild(tr);
+ });
+ tb.querySelectorAll(".qty").forEach(function(inp){
+  inp.addEventListener("change",function(){
+   var v=parseInt(inp.value,10);PRODUCTS[+inp.dataset.i].qty=(isNaN(v)||v<1)?1:v;inp.value=PRODUCTS[+inp.dataset.i].qty;
+  });
+ });
+}
+function renderApprove(){
+ var tb=document.getElementById("approve-lines");tb.innerHTML="";var total=0;
+ PRODUCTS.forEach(function(p,i){
+  var line=p.qty*p.quote;total+=line;
+  var tr=document.createElement("tr");
+  tr.innerHTML="<td></td><td class='r'>"+p.qty+"</td><td class='r'><input class='qty' type='number' min='0' step='0.01' value='"+p.quote.toFixed(2)+"' data-i='"+i+"' aria-label='Unit price'></td><td class='r'>"+money(line)+"</td>";
+  tr.firstChild.textContent=p.name;tb.appendChild(tr);
+ });
+ document.getElementById("approve-total").textContent="Quote total: "+money(total);
+ tb.querySelectorAll(".qty").forEach(function(inp){
+  inp.addEventListener("change",function(){
+   var v=parseFloat(inp.value);PRODUCTS[+inp.dataset.i].quote=(isNaN(v)||v<0)?0:v;renderApprove();
+  });
+ });
+}
+function renderOrder(){
+ var tb=document.getElementById("order-lines");tb.innerHTML="";var total=0;
+ PRODUCTS.forEach(function(p){
+  var line=p.qty*p.quote;total+=line;
+  var tr=document.createElement("tr");
+  tr.innerHTML="<td></td><td class='r'>"+p.qty+"</td><td class='r'>"+money(p.quote)+"</td><td class='r'>"+money(line)+"</td>";
+  tr.firstChild.textContent=p.name;tb.appendChild(tr);
+ });
+ document.getElementById("order-total").textContent="Order total: "+money(total);
+}
+function go(n){
+ [1,2,3,4].forEach(function(i){document.getElementById("p"+i).hidden=i!==n;});
+ document.querySelectorAll("#steps .step").forEach(function(s){
+  var i=+s.dataset.s;s.classList.toggle("on",i===n);s.classList.toggle("done",i<n);
+ });
+ if(n===2)renderQuoteLines();
+ if(n===3)renderApprove();
+ if(n===4)renderOrder();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+document.querySelectorAll("[data-go]").forEach(function(b){
+ b.addEventListener("click",function(){go(+b.dataset.go);});
+});
+document.getElementById("send-quote").addEventListener("click",function(){go(3);});
+document.getElementById("approve").addEventListener("click",function(){
+ document.getElementById("q-status").textContent="Approved";
+ document.getElementById("q-status").classList.add("ok");
+ go(4);
+});
+document.getElementById("restart").addEventListener("click",function(){go(1);});
+renderCatalog("guest");
+</script>
+</body>
+</html>
